@@ -44,3 +44,7 @@ Ket, newly level 5, and rallied students battle Antha-aligned professors and the
 
 ## Proposed encounter direction — NOT canon
 - DM intends Ket to personally face faculty **only one more time**, in a last stand by **two teamed-up professors**; other faculty need not each be individual Ket encounters.
+
+## Antha's airships (newly confirmed)
+- Antha owns **several airships** positioned closer to her headquarters, not expected to participate directly in the imminent cavalry battle.
+- One airship contains a **laboratory holding Olliander Regallia's preserved brain**. This provides a concrete location for the ongoing recovery objective; exact ship and security arrangements are unknown.
