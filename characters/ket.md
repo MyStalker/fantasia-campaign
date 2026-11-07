@@ -31,3 +31,8 @@ Scores, HP, AC, saves, BAB, feats, ninja tricks, skills, spells, caster level, f
 - He must have the curse broken by **true love's kiss before the end of tonight**; otherwise the full moon will turn him into a monster who rampages until dawn.
 - Ket and **Solaris** have fallen in love. Both presently have griffon forms lacking lips, creating an obstacle to the kiss.
 - **Pumpkin** is expected to return with a magic item intended to solve the anatomical problem; the item's actual properties and the eventual result are not yet confirmed.
+
+## Character sheet supplied
+The authoritative level-5 sheet has been transcribed (excluding one adult custom spell) into [Ket's level-5 sheet](ket-level-5-sheet.md). Detailed custom equipment is in [Custom equipment](../mechanics/custom-equipment.md).
+**Current curse clarification:** Ket remains a were-gryphon; retains virtually all his usual statistics but cannot use his Kitsune/fox forms. He can instead switch between eagle and griffon forms. The source document lists the old fox form and an eagle form but no distinct current griffon form block.
+**Chimeric Regeneration clarified from sheet:** standard action Heal check to treat deadly wounds, including self; each target can benefit up to **Ket's Charisma modifier times per day** (currently five), not a global daily treatment limit.
