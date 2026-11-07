@@ -37,3 +37,9 @@
 - What is Pumpkin's proposed magic item's precise effect, and when will Pumpkin arrive?
 - Which of Antha's airships contains Olliander's brain, and how can Ket reach the lab?
 - Ket's character sheet was linked as a Google Doc, but its contents could not yet be retrieved here; obtain document access or upload an export before making stat-specific judgments.
+
+## Latest mechanics clarifications to resolve
+- Confirm whether Triumph's feeding leaves Ariadne **fatigued for 2 hours** (DM's latest ruling) instead of **exhausted** (source sheet), and how this affects her daily contributions.
+- Define exactly what 'give up one of his attacks' means for Triumph: replacing an attack in a full attack only, or also a standard-action attack, and any movement/action to reposition.
+- Confirm Sha'ir's '2/2' is two spell barters **per day**; Ket has not yet used the feature.
+- Decide whether Nightowl's ki maximization stays across **every attack that turn** or is restricted to a single attack; currently all attacks is canon.
