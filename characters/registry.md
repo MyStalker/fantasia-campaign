@@ -29,3 +29,11 @@
 - **Sundance:** Beatrice's closest friend, fellow war veteran.
 - **Olliander Regallia:** Former Nightvale headmistress; mind removed, replaced with Lavender's.
 - **Shining Diamond:** Therapist in Gallopoli; met Ket once; sent him to Nightvale.
+
+## Additions and clarifications
+- **Olliander Regallia:** Original Nightvale headmistress; wounded and noncombatant during Clan Swiftclaw's desertion in the failed unification war; Antha preserved most of her brain and replaced it with Lavender's; body now comatose.
+- **Lavender:** Dark paladin devoted to Antha; their brain was placed in Olliander's body. Ket and Triumph removed Lavender's mind, now contained in Ket's magic sword. Gender of the original dark paladin not established.
+- **Sundance:** Gun-using enchantress and Nightvale professor with a Darwinistic outlook. Briefly taught Ket; he has defeated her. Beatrice's closest friend and former war comrade.
+- **Unnamed illusion professor:** Anthropomorphic peacock griffoness; not yet designed beyond these details.
+- **Triumph:** Companion whose powers Ket used to remove Lavender's mind.
+- **Clan Swiftclaw:** Olliander's clan, imprisoned for life after deserting a hopeless battle in the failed Cindaran unification war.
