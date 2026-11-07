@@ -41,3 +41,8 @@ The authoritative level-5 sheet has been transcribed (excluding one adult custom
 - **Golden Sting is temporarily in Pumpkin's possession**, not currently available to Ket.
 - Ket is presently wielding/using **Lavender**, which he is expected to use for the next faculty battle.
 - DM recalls that during the Silvertail duel at level 4, Ket made three eagle-form natural attacks, each for about **1d4 + 2d6 sneak attack + 7** when applicable; exact enemy HP unknown. This is a retrospective recollection, not a confirmed level-5 damage figure.
+
+## Further combat and resource clarification
+- Ket has **Blade of Mercy**; per DM his slashing attacks deal **nonlethal damage**. Exact mechanism and scope to clarify (not independently listed in original uploaded sheet).
+- He has the **Merciful Spell** metamagic feat; its spells can be made nonlethal where mechanically applicable.
+- **All three of his prepared 3rd-level spell slots have already been used** before the upcoming two-professor encounter. Actual remaining 0th–2nd-level spells, HP, ki, and Hero Points are unknown.
