@@ -30,3 +30,7 @@ Update specific records with confirmed information; preserve established history
 
 - [Ket's level-5 sheet](characters/ket-level-5-sheet.md)
 - [Custom equipment and feat](mechanics/custom-equipment.md)
+
+- [Silverspoon's level-5 working sheet](characters/silverspoon-level-5-sheet.md)
+- [Professors' encounter running sheet](encounters/nightvale-professors-running-sheet.md)
+- [Professors' future loot planning (no ward transfer)](encounters/nightvale-professors-loot-planning.md)
