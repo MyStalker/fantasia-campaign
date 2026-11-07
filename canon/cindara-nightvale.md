@@ -19,3 +19,28 @@
 
 ## Present
 Ket, newly level 5, and rallied students battle Antha-aligned professors and their enslaved forces. Professors must be apprehended before cavalry arrives or the school will not survive. Holding the academy and routing cavalry would virtually eliminate Antha's influence in Cindara, not elsewhere. **Outcome not yet established.**
+
+## Olliander Regallia: corrected account
+- Original headmistress/professor of Nightvale Academy.
+- In the last Cindaran war, a **failed unification war**, her **Clan Swiftclaw** deserted a hopeless battle. Olliander was wounded and not fighting at that time.
+- The rest of Clan Swiftclaw was captured and sentenced to life imprisonment. Olliander desperately wanted to free them.
+- Antha offered to use her extraordinary psychic power to erase the world's memory of the clan's crimes, in return for Olliander taking part in an experiment.
+- Without Olliander's knowledge, the experiment involved removing and preserving most of her brain and replacing it with the brain of a **dark paladin devoted to Antha's cause**, who became Headmistress Lavender.
+- Ket has **already used Triumph's powers** to remove Lavender's mind, leaving Olliander's body comatose.
+- Lavender's mind is currently **confined in a magic sword that Ket is using**.
+- Ket knows he must retrieve Olliander's preserved brain and use his **Chimera biological powers** to restore her. **Not yet accomplished.**
+
+## Nightvale faculty
+- One professor per school of magic.
+- **Sundance:** gun-using enchantress, Darwinistic personality. Taught Ket briefly over his week-long mission. Ket has already defeated her. Sundance is Beatrice's closest friend and served with her in a war.
+- **Beatrice:** necromancer-artificer, doctor, beloved by students; exception to Antha-aligned faculty.
+- **Illusion professor:** unnamed anthropomorphic peacock griffoness; no further design confirmed.
+- Remaining professors have not been designed; all except Beatrice are considered loyal to Antha (the DM said 'her', read here in context as Antha; verify if needed).
+
+## Cavalry threat
+- Approximately **30 combatants**, riding **true gryphons** (quadrupedal, powerful, limited-intelligence creatures), not the anthropomorphic griffon people.
+- Force combines potent staffs and spellcasting with a frontline of knightlike defenders.
+- Expected to retain the advantage against students even if all professors have been defeated.
+
+## Proposed encounter direction — NOT canon
+- DM intends Ket to personally face faculty **only one more time**, in a last stand by **two teamed-up professors**; other faculty need not each be individual Ket encounters.
