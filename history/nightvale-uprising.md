@@ -35,3 +35,9 @@ Ket and students are battling Antha-aligned professors and their enslaved forces
 
 ## DM's future encounter intention (proposed, not canon)
 Ket should personally fight **two cooperating professors** in one last-stand encounter, rather than every professor separately.
+
+## Additional current complications (confirmed)
+- Antha owns several airships closer to her headquarters, not directly essential to the cavalry fight. **One is a laboratory housing Olliander's preserved brain**, which Ket needs to restore her.
+- To infiltrate Nightvale, Shining Diamond arranged Ket's were-gryphon peck. His red Communion mutation made his transformed appearance resemble the local sacred phoenix imagery.
+- **Tonight's second deadline:** Ket must break the were-gryphon curse with true love's kiss before the full moon produces a monstrous rampage until dawn.
+- Ket is in love with Solaris, but both are in griffon forms and lack lips. Pumpkin is expected to bring a magical solution; outcome pending.
