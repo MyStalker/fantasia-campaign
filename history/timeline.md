@@ -22,3 +22,8 @@
 - **During Nightvale week's mission:** Sundance taught Ket briefly; Ket later defeated her.
 - **Already during Nightvale chapter:** Ket used Triumph's powers to remove Lavender's mind from Olliander's body. Lavender's mind is now in Ket's magic sword; Olliander's body is comatose.
 - **Pending:** find Olliander's brain, restore her with Chimera powers, defeat remaining opposition, and hold academy against the cavalry.
+
+## More anchors from Nightvale chapter
+- Shining Diamond arranged for Ket to be pecked by a were-gryphon as part of his academy infiltration. His pre-existing red coloration was caused by a Communion mutation and made his griffon-like form resemble a Cindaran phoenix.
+- Current Nightvale chapter has a **full-moon deadline tonight**: true love's kiss must break the curse before Ket's monstrous transformation; Solaris is his love, and Pumpkin is expected with a helpful magic item.
+- Antha's airship laboratory holds Olliander's preserved brain; retrieval not yet accomplished.
