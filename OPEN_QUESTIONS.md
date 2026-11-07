@@ -59,3 +59,13 @@
 - Does Nightowl maximize **Lavender's flaming 1d6**, or only her base weapon die and sneak dice?
 - Is Ket currently able to reliably qualify for sneak attack through Triumph flanking while wielding Lavender? Confirm poison mechanics: Ki Venom DC17, action economy, doses and effect.
 - The DM recalls Silvertail fight as 3 eagle natural attacks at roughly 1d4+2d6+7 each at level 4; precise damage/hits unknown.
+
+## Clarified
+- Yes, the supplied sheet includes **Kunai of Truth**; Ket favors it for applying poison.
+- Nightowl one-hit damage maximization includes the flaming die.
+- DM explicitly allows an extra ki-granted natural attack in eagle form.
+- Ki Venom is believed to follow usual PF1e rules; source describes DC17 at level 5, 1d4 ability damage base and 1d6 after +1 ki, round-by-round saving throws, cure 1 success.
+
+## Still open
+- Is the Kunai's guaranteed 20 spent on the first **attack with that item** each day or the character's first attack overall? The sheet says 'first attack made each day', which is ambiguous.
+- Confirm whether ordinary poison rules are being used versus the optional Unchained poison track.
