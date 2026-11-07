@@ -22,3 +22,29 @@
 - Resist granting permanent wards as defeated-enemy loot. Do not quietly grant items before the professors' final disposition is known.
 - If Ket enters cavalry battle with low ki, consider adding a **separate, specifically limited ki recovery reward** later, only after deliberate balance approval; do not assume this drops.
 - The professors' 14/20-temp-HP shields are not automatically lootable, transferable, or functional off the academy's faculty network. **Actual reason for non-transfer must be narratively established if questioned.**
+
+
+## Three proposed headline treasures — 2026-11-07 (DM request, NOT YET APPROVED OR AWARDED)
+**Design objective:** a high-reward boss cache consistent with Ket's generous prior magic-item economy, while **not** awarding Veyra's or Bastion's wards. The following items are proposals only. More general resource recovery ideas above remain separate and are not automatically granted.
+
+### 1) The Phoenix's Favor — companion-only blessing
+**Appearance:** golden liquid with a tiny sleeping phoenix in a glass vessel, dissolving into luminous feathers upon use.
+**One-use effect:** a willing **griffon companion other than Ket** chooses an ability score and gains a permanent **+2 inherent bonus** (Wish-like, subject to PF1e inherent stacking rules, +5 total ceiling). Recipient also permanently gains **+10 maximum HP**, and current HP increases by 10 at the moment of receiving the boon. Not dispellable; no regeneration or health-condition cure implied. Effects cannot be taken by Ket even in griffon form.
+**Eligibility clarification:** hippogryph Silverspoon might be eligible as culturally/biologically griffon-kin but this is not explicitly defined; ask DM rather than silently ruling. Princess Solaris's existing illness is not automatically cured. Inherent bonuses in the same ability do not stack; only highest applies. This custom one-use item packages two Wish-equivalent inherent points in a single dose, plus an independent custom HP increase.
+
+### 2) Ring of Lesser Wonders — deliberate resource tradeoff
+**Appearance:** three luminous motes orbit a small revolving crystal in a silver ring.
+**Suggested attunement:** ring reserves **three 1st-level prepared spell slots** throughout use (not simply spending three slots once a day); they cannot hold normal prepared spells or be used for barter. One eligible 1st-level spell personally accessible to Ket is bound to the ring and cast **at will** with ordinary casting time, duration and targeting. The selected spell can be changed only by **eight hours' uninterrupted reattunement**; cannot select spells outside Ket's actually learned/accessible list. Removing ring stops power; reserved slots return only on next normal preparation, not as freshly restored magic.
+**Eligibility safety rules:** exclude HP/ability healing and restoration, permanent item/resource creation, spammy instant permanent effects, and spells functioning as unlimited immediate-action counters. Permitted utility examples: **silent image**, floating disk, vanish **if later acquired**. Do not assume Magic Missile / Vanish are currently learned; neither appears on Ket's provided initial prepared or barter list. Restrict damage selection to a very weak special ring mode if desired: *Magic Missile*, once available, produces **one missile only (1d4+1)** independent of caster level, not the standard full scaling spell. Consider similarly controlling recurring buffs like shield. **Intent:** a single familiar utility trick at will, not full first-level repertoire at will and not an infinite healing wand.
+**Design critique:** ring can still greatly change stealth, social deception and exploratory puzzles, even with noncombat restrictions. Eight-hour rebinding keeps the remaining first-level slots tactically meaningful. Exact ring-selected spell whitelist is an open approval decision.
+**Simpler optional replacements** (choose *instead* of ring if DM wants less complexity): Lantern of Honest Shadows (once/scene sheds light revealing seams of visual illusions but not true seeing); Featherstep Brooch (constant fall-protection / gently lowers wearer while conscious, no fly-speed increase); Archivist's Lens (+2 competence on Spellcraft checks to identify magical apparatus, no activation tracking). All details and prices provisional.
+
+### 3) The Last Chancellor's Sunmark — valuable resale treasure
+**Appearance:** a heavy ceremonial Cindaran gold-and-enamel academic medallion with stylized phoenix, inlaid garnets, velvet-lined coffer, maker's seal and numbered provenance.
+**Appraised resale value:** **1,800 gp**, **nonmagical** and providing **no combat or exploration ability**. Its primary purpose is sale; market and availability may matter if the DM wants an appraisal/collector scene. Origin as a faculty artifact is a suggested flavor, not confirmed history.
+**Notably:** not an enemy's ward or a permanent defensive upgrade.
+
+### Treasure placement and preservation
+- Put these three proposed objects in a locked professorial archive/display case or as surrendering faculty's negotiable property **only if DM confirms placement**; do not invent an accomplished looting event.
+- The upcoming cavalry fight makes an additional separately selected mana recovery potion plausible, but do not quietly bundle it in this specific three-item list.
+- **Open decisions:** accept ring's filter and rebind terms; whether Silverspoon qualifies as a griffon companion for boon; whether the +10 HP interacts with max-HP features; exact loot acquisition method after nonlethal victory.
