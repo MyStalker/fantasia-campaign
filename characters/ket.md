@@ -23,3 +23,11 @@ Scores, HP, AC, saves, BAB, feats, ninja tricks, skills, spells, caster level, f
 - Healing is limited by **the number of times a particular target has been healed**, not by a daily-use pool. Exact numerical limits and costs pending.
 - Further Chimera abilities may develop in later adventures; no additional abilities are currently canon.
 - His Chimera powers are intended for restoring Olliander after recovering her preserved brain.
+
+## Forms, Communion and night deadline (newly confirmed)
+- Ket has an ordinary **fox form** by virtue of his Kitsune heritage.
+- To infiltrate Nightvale, Shining Diamond arranged for Ket to be **pecked by a were-gryphon**. This afflicted him with a transformation curse and gave him a gryphon/eagle-like form.
+- Ket's natural **red coloration** comes from a mutation resulting from his **Communion**. In the new form, the coloration makes him strongly resemble the **phoenixes worshipped in Cindara**.
+- He must have the curse broken by **true love's kiss before the end of tonight**; otherwise the full moon will turn him into a monster who rampages until dawn.
+- Ket and **Solaris** have fallen in love. Both presently have griffon forms lacking lips, creating an obstacle to the kiss.
+- **Pumpkin** is expected to return with a magic item intended to solve the anatomical problem; the item's actual properties and the eventual result are not yet confirmed.
