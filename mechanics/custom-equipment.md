@@ -47,3 +47,9 @@ Alchemical fuse bomb (double damage), fungal stun grenade, bell of silence 2/wee
 - Golden Sting's reach and cone features change usual single-target whip behavior, and its nonlethal drain matters for extended encounters.
 - Kunai natural 20 on first daily attack raises reliability of opening strike.
 - Clarify action economy, target eligibility, attack repetition, and contested homebrew interpretations before finalizing encounter threats.
+
+## Approved Nightowl balance revision (supersedes earlier wording)
+When the wearer spends ki to gain an additional attack, **one successful attack that turn** can have all its weapon and sneak attack damage dice maximized. Choose the qualifying attack after determining that it hits, but before damage is rolled. **This is the current approved house rule**, superseding the sheet's earlier all-attacks maximization. Other Nightowl features are unchanged.
+
+## Triumph action substitution clarification
+Triumph's flying strike can **replace Ket's normal standard-action attack OR replace one attack within his full-attack action**. It costs the corresponding attack; it is not an additional free attack. Triumph continues threatening between attacks and can provide flanking.
