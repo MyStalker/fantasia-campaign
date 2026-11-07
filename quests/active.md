@@ -24,3 +24,8 @@
 - **Already accomplished:** Ket defeated Sundance.
 - **Still approaching:** about 30 cavalry riders on quadrupedal true gryphons, equipped with powerful staffs, magic, and a knightlike frontline. Expected to overpower students even without professors.
 - **DM intention, not canon:** one final Ket-versus-two-professors encounter.
+
+## Airship and lycanthropic curse
+- Find and recover Olliander's preserved brain from **a laboratory aboard one of Antha's airships**, closer to her headquarters than the academy. Airships are not expected to take part directly in the impending cavalry battle.
+- **By tonight:** break Ket's were-gryphon curse with true love's kiss or the full moon will make him rampage as a monster until dawn.
+- Solaris and Ket are in love, but neither currently has lips in griffon form. Pumpkin is expected to bring a magic item that could enable the kiss; success not yet established.
