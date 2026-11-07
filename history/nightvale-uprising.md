@@ -23,3 +23,15 @@ Ket and students are battling Antha-aligned professors and their enslaved forces
 4. If cavalry is routed, Antha's influence in Cindara would become negligible; her wider influence remains.
 
 **Unknown:** Professors' identities and current statuses, cavalry capabilities, precise stage, how to cure Olliander, eventual outcome.
+
+## Further confirmed details
+- Olliander's Clan Swiftclaw was imprisoned for desertion in Cindara's failed unification war. Antha manipulated Olliander's wish to free them by promising to erase the world's memory of the alleged crimes in exchange for an experiment.
+- Antha removed/preserved most of Olliander's brain and inserted that of a dark paladin loyal to her, known as Lavender.
+- **Already completed:** Ket used Triumph's powers to remove Lavender's mind. Olliander's body is in a coma; Lavender's mind is contained within a magic sword Ket now uses.
+- **Still required:** Ket must obtain Olliander's preserved brain and use Chimera powers to restore her.
+- **Already completed:** Ket defeated Sundance, the gun-wielding enchantment professor who taught him during the week's mission.
+- Faculty: one per school of magic. Illusion professor is an as-yet unnamed anthropomorphic peacock griffoness; Beatrice is not aligned with Antha.
+- Approaching cavalry: roughly 30 riders mounted on powerful, limited-intellect quadrupedal true gryphons, with strong staffs/spellcasting and knightly defenders. They are expected to outmatch the students even without surviving professors.
+
+## DM's future encounter intention (proposed, not canon)
+Ket should personally fight **two cooperating professors** in one last-stand encounter, rather than every professor separately.
