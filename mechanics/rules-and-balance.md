@@ -20,3 +20,10 @@ Actual sheet: ability scores, HP, AC, saves, BAB, attacks, damage, skills, feats
 - Examine action economy, attack accuracy, damage, defenses, saves, mobility, spell access, control, and counters.
 - Use tested performance rather than CR alone; avoid solo-character save-or-lose traps.
 - Prioritize objectives, terrain, counterplay and nonlethal solutions over bloated enemy statistics.
+
+## Confirmed additional rules and medium
+- This is a **text-based campaign**: encounter materials should prioritize readable, copyable descriptions, turn/state trackers, and concise combat summaries over tabletop-map dependencies.
+- The optional **Pathfinder 1e Hero Points** system is in use. Current totals and house rules pending; do not assume exact values.
+- Ket is a **Chimera**, a nonmagical biological manipulator. Current powers: spend ki to escape most restraints, heal individuals, and learn detailed health information through touch. Healing is restricted per-target by how many times that target has been healed, **not** by daily uses. Numerical costs, ceilings and action requirements unrecorded.
+- The two-professor last stand is a **proposed encounter**, not completed canon.
+- Cavalry consists of ~30 powerful mounted enemies with spellcasters/staff users and knightly frontline; encounter should reflect major force disparity and meaningful strategic options.
