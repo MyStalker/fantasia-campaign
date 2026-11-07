@@ -76,3 +76,7 @@ Wards are common among Cindaran griffons, part of their strong item-based magic 
 - **DM-approved timing:** at the **start of each of the wearer's turns while active**, spend the ward's HP cost and renew its shield. Ward temporary HP **does not accumulate across turns**: the refreshed shield replaces the prior ward balance rather than adding to it.
 - **DM-approved cost interaction:** the HP paid to power the ward **bypasses all ward protection** and directly reduces the user's real HP.
 - **Still unresolved:** first activation after the start-of-turn timing point, the exact treatment of other temporary HP sources, what happens if the user lacks sufficient HP to pay, and whether attunement itself forces a toggle.
+
+
+## Ward versus poison — DM-confirmed (2026-11-07)
+An active ward **protects against poison until its protection is broken**. For injury-delivered Ki Venom, the poisoned attack must genuinely get past the relevant ward protection before poison can affect the wearer. Whether a single strike that breaks the final shield HP and also penetrates is sufficient, versus a required prior breaking attack, is not yet separately specified; use a consistent ruling. This protection is ward-specific homebrew, not a blanket official PF1e poison immunity.
