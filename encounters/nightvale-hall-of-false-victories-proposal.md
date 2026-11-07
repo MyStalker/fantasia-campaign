@@ -1,20 +1,40 @@
-# Proposed Encounter: The Hall of False Victories
+# The Hall of False Victories — DM-approved encounter plan (NOT yet played)
 
-**NOT CANON.** Draft for DM review; no names, appearances, numbers, dialogue, or events below are established.
+**Approval:** DM approves the general encounter, room, two professors, and boss approach. Names Veyra/Bastion, exact abilities and statistics, and resource potion remain **proposals** unless separately confirmed. No battle outcome is canon.
 
 ## Scene Compass
-- Intent: culminating duel against two cooperating Antha-aligned professors, just before cavalry arrives.
-- Experience: Ket feels powerful but must overcome deceptive positioning and a defensive specialist.
-- Agency: attacks, stealth, poison, flight, sabotage conduits, bargain/surrender, nonlethal choices.
-- Consequences: prisoners apprehended or escape; defensive preparations and student morale before cavalry.
+- **Intent:** Final personal faculty showdown before approaching Cindaran cavalry arrives.
+- **Experience:** A tense but survivable boss fight where Ket can exploit cleverness, stealth, poison, flight, and his powerful homebrew items.
+- **Agency:** Attack, sneak, fly, disable conduits, split enemies, negotiate surrender, or apprehend them nonlethally.
+- **Consequences:** Whether Antha-aligned professors are apprehended before cavalry arrives affects the academy's survival and the ensuing defense.
 
-## Proposed professors
-- **Veyra**, unnamed canon peacock-griffoness illusion professor; proposed name. HP 85 AC 19, Init +7, Fort +5 Ref +8 Will +9; speed 30 ft. Feather blade +8 (1d6+3 nonlethal), illusory lance +8 ranged touch (2d6 force, 40 ft; custom). CL6 concentration +10 DC14+spell level; mirror image x2, silent image x3, invisibility x2, major image x1, disguise self at will. Mirror Step move action 3/encounter teleports between dais/conduit within 40 ft while conduit active. False Wounds immediate 2/encounter reduce hit damage by 15 while conduit active. Both abilities disabled when conduits gone. May surrender at 15 HP if isolated.
-- **Bastion**, proposed anthropomorphic crane abjuration professor; entirely proposed character. HP 105 AC 23, Init +2, Fort +9 Ref +5 Will +8; speed 25 ft. Staff +9 (1d8+4), force bolt +7 ranged touch (2d6 force, 40 ft; custom). CL6 concentration +9 DC13+spell level; shield x2, protection from energy x1, dispel magic x2, resist energy x2. Interpose immediate 2/encounter splits damage from hit on adjacent ally in half; Warding Line standard 2/encounter creates 20-ft barrier, three rounds, blocks movement but not sight, AC10 hardness5 HP20, can fly over. +2 AC adjacent to active conduit (not already in AC23). May surrender if isolated and students safe.
-- Each has one standard attack per turn; custom spell and ability limits are encounter abstractions, not full class spell-slot reconstruction.
+## Participants and rules
+- **Veyra** (proposed name), confirmed **pink, flamingo-like anthropomorphic griffoness** and illusion-school professor. **Fly speed 30 ft**. Proposed HP 85, AC 19, init +7, Fort +5, Ref +8, Will +9; land speed 30 ft. Feather blade +8 melee (1d6+3 nonlethal), illusory lance +8 ranged touch (2d6 force as homebrew attack, 40 ft). CL 6, concentration +10, spell DC 14 + spell level; mirror image 2 uses, silent image 3, invisibility 2, major image 1, disguise self at will. **Mirror Step:** move action, 3/encounter, teleport between dais and active conduit within 40 ft. **False Wounds:** immediate action, 2/encounter, reduce one incoming hit by 15 damage while a conduit is active. Both effects cease with both conduits disabled. May surrender near 15 HP if isolated.
+- **Bastion** (proposed name), confirmed **griffon abjuration professor** (crane-like appearance proposed). **Fly speed 30 ft**. Proposed HP 105, AC 23, init +2, Fort +9, Ref +5, Will +8; land speed 25 ft. Staff +9 (1d8+4), force bolt +7 ranged touch (2d6 force as homebrew attack, 40 ft). CL6, concentration +9, spell DC 13 + spell level; shield 2 uses, protection from energy 1, dispel magic 2, resist energy 2. **Interpose:** immediate action, 2/encounter, when adjacent ally hit divide incoming damage equally between them. **Warding Line:** standard action, 2/encounter, 20-ft barrier blocking movement but not sight, lasts three rounds, AC10 hardness5 HP20; flyers can go over. +2 AC while adjacent to active conduit (not included in AC23). May yield if isolated and students safe.
+- Abilities are **homebrew encounter abstractions**, not full class builds. Only one standard attack per professor per turn unless using other actions.
 
-## Room
-60x40 ft academic hall; raised dais 10ft above floor; two enchanted conduits; mirror apparatus; cover. Each conduit AC15 hardness5 HP15 or full-round DC20 Disable Device/Spellcraft to disable. Failure wastes action. Ariadne can contribute if her established capabilities permit.
+## Arena
+60 x 40-ft academy hall; 10-ft raised dais; two magical conduits, mirror apparatus, scattered cover. Each conduit AC15 hardness5 HP15; full-round DC20 Disable Device/Spellcraft can shut one down. Failed attempt costs action, not damage. At 30-ft fly speed, professors can use vertical space but Ket has **80-ft fly speed in eagle form**, an advantage worth rewarding rather than countering.
 
-## Dials and cautions
-Together 190 HP. Ket with Lavender +10 hits AC19 on 60% and AC23 on 40%, ignoring other modifiers; against Bastion near conduit AC25 30%. His two successful ki-boosted Lavender sneak hits average ~61.5 under current one-hit Nightowl rule, but not all attacks hit. Ki Venom DC17 should be allowed. Target 5-7 rounds but playtest actual damage and effects. Avoid overusing no-save disables or high boss DPR. Conduits provide meaningful alternatives; escaping, diplomacy and capture are valid outcomes. Spell descriptions and homebrew abilities require DM review before play. **No established outcome.**
+## Ket at encounter start: recent clarifications
+- Level 5 Ninja/Sha'ir gestalt; HP max71; current HP and ki **unknown**.
+- **All three 3rd-level spell slots already expended**. Do not assume Fireball or Merciful Fireball is available without recovery.
+- Ket has **Blade of Mercy**, so his slashing attacks are dealt as nonlethal (precise item/ability scope to confirm). **Merciful Spell** supplies a way for spell damage to be nonlethal where eligible, with relevant PF1e metamagic slot implications. Do not assume every spell is automatically merciful.
+- Golden Sting is with Pumpkin; Ket is expected to fight with Lavender (+10, 1d6+7 plus 1d6 flaming, 3d6 sneak if eligible), summon Triumph for flanking at cost of one attack, and/or use Ki Venom and Kunai of Truth.
+- Nightowl's approved ki-extra-attack effect maximizes weapon, flaming and sneak dice on **one successful attack that turn**.
+- Hero Points optional system enabled; current tally unknown.
+
+## Balance notes
+- Two bosses total 190 HP, damage reduction and images can prolong; check actual depleted resources and any assisting ally before use. Boss HP isn't a requirement to fight to death; surrender/apprehension are valid.
+- Avoid hard lockdown on the only PC. Don't negate Ket's stealth, flying, nonlethal options and poison through arbitrary blanket immunities.
+- Veyra AC19 with Ket +10 => 60% standard hit chance; Bastion AC23 => 40%; near conduit AC25 => 30%, ignoring other conditions.
+- Expect changing results if another companion joins. Re-evaluate enemy action economy, HP and targets **before** encounter if that happens.
+- No guaranteed 5–7-round duration; this is only a pacing aspiration. Enemy flight changes positioning choices.
+
+## Between-encounter reward — proposed, NOT yet canon
+**Sha'ir's Bottled Recollection**: single-use potion, standard action to drink, recovers **one spent spell slot up to 3rd level, with its previously prepared spell restored**. Does **not** refresh HP, ki, Hero Points, or other once/day resources. Propose one vial as loot from confiscated professor supplies after victory; consider a second only if insufficient spells remain for cavalry. DM has said limited mana potions are acceptable, but has not approved exact item, count, location, or final mechanics.
+
+Potential later resource recovery via student/Beatrice medical support, access to ordinary equipment and prepared supplies, or justified recovery opportunities, not a full rest. Do not automatically reset resources.
+
+## Text-play guidance
+Run as spatial zones: entrance, central mirrors, left/right conduit, dais, upper gallery; track elevation and approximate distances without grid micromanagement. Describe illusions as observations; preserve fair checks and clues. Telegraph counterplay and possible surrender. The military cavalry remains the next major combat.
