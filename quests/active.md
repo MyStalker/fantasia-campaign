@@ -17,3 +17,10 @@
 
 ## Resolved
 - Nectar survived an apparently hopeless condition after Ariadne objected to a mercy killing.
+
+## Nightvale objective refinement
+- **Recover Olliander's preserved brain** (Antha surgically removed most of it) and use Ket's **nonmagical Chimera powers** to restore the comatose former headmistress.
+- **Already accomplished:** Triumph's powers removed Lavender's mind, now confined to the magical sword Ket uses.
+- **Already accomplished:** Ket defeated Sundance.
+- **Still approaching:** about 30 cavalry riders on quadrupedal true gryphons, equipped with powerful staffs, magic, and a knightlike frontline. Expected to overpower students even without professors.
+- **DM intention, not canon:** one final Ket-versus-two-professors encounter.
