@@ -56,3 +56,12 @@ The DM supplied a level-5 DOCX character sheet. See [mechanical transcription](.
 - The **Kunai of Truth** (+1 adamantine, first attack each day natural 20) is Ket's preferred poison applicator.
 - **Ki Venom:** DM believes normal PF1e ninja trick rules apply. Official mechanics: 1 ki to craft, injury poison, DC 10 + half ninja level + Cha modifier (**17** at Ket's level 5/Cha 20), frequency once per round for Cha modifier rounds (5), 1d4 Str or Dex ability damage, 1 extra ki to increase damage to 1d6, 1 extra ki to shift to mental stat, 1 extra ki to increase number of successful saves required for cure to two. Normally cure one save, so it does NOT necessarily continue once each round through its duration. Nightowl permits crafting with a move action. Reference: https://www.d20pfsrd.com/classes/alternate-classes/ninja/ninja-tricks/paizo-ninja-tricks/ki-venom-ex/
 - DM recalls 1d6 ability damage on enemies in earlier combats and considers successful poisoning potentially boss-ending. In encounter design, use clear save odds and counterplay; do not infer automatic 5-round poison damage.
+
+## New DM rulings / current depletion
+- **Blade of Mercy:** Ket's slashing attacks deal **nonlethal damage**; item/ability details pending.
+- **Merciful Spell:** Ket possesses the feat and can use it for suitable spells, respecting spell-slot and spell-type constraints; not all magic is inherently nonlethal.
+- **All three 3rd-level spell slots are spent** before the final faculty encounter. Never assume 3rd-level fireball available without explicit slot recovery. Current HP, ki, Hero Points and remaining lower-level slots need confirmation.
+- Typical anthropomorphic griffons **fly 30 ft**, excluding Ket. Ket's eagle form flies **80 ft**.
+- DM accepts limited **mana potions restoring one or two spell slots**, but does not want long-rest-style resets. Proposed details in [Recovery options](recovery-options-proposal.md).
+- The two-professor room and boss design is broadly **approved as a future encounter plan**, not an event already played; pink flamingo-like illusion griffoness and griffon abjurer. Proposed detailed stats in [encounter plan](../encounters/nightvale-hall-of-false-victories-proposal.md).
+- If Ket enters with an ally, re-evaluate boss balance rather than simply using solo-tuned numbers.
