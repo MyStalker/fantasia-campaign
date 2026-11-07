@@ -32,3 +32,9 @@ Actual sheet: ability scores, HP, AC, saves, BAB, attacks, damage, skills, feats
 The DM supplied a level-5 DOCX character sheet. See [mechanical transcription](../characters/ket-level-5-sheet.md) and [custom items](custom-equipment.md). Sheet lists Ket at 71 hp, AC 20, +10 melee Golden Sting, Cha 20, Dex 20, sneak attack +3d6, ki 7/7, Hero Points enabled but current count unknown.
 **Correction to earlier vague Chimera description:** Chimeric Regeneration is a **standard action** touch-based treatment of deadly wounds by Heal skill, with each target eligible **Cha modifier times per day**, not a total pool or a permanent lifetime quota.
 **Sha'ir list expansion:** Ket can unlock extra barterable spells from special Sha'ir spellbooks; exact acquisition and use mechanics to confirm.
+
+## Latest DM clarifications
+- Triumph **does not gain a free attack**. Her flying strike requires Ket to give up one of his attacks for the turn; remains threatening between attacks and flanks accordingly. Sentient demon, summonable as Ariadne, sunderable and repairable but indestructible.
+- Triumph's contract demands hours daily absorbing Ariadne's essence, causing **two hours of fatigue** afterward; source sheet says donor is **exhausted** following two-hour feeding. Resolve conflicting severity before mechanical application.
+- Nightowl currently maximizes **all qualifying damage dice for all attacks that turn**, not just one. Limiting to one attack is **under discussion only**.
+- Ket's spell bartering is **believed to permit two spells/day** (2/2), but DM is not completely certain. Ket has **not yet bartered for any spells**.
