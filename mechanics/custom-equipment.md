@@ -56,3 +56,6 @@ Triumph's flying strike can **replace Ket's normal standard-action attack OR rep
 
 ## Current weapon availability
 Golden Sting is presently **with Pumpkin**, and Ket is currently using Lavender. Do not assume Golden Sting is available for his imminent fight until returned.
+
+## Kunai of Truth: confirmed tactical use
+DM confirms **Kunai of Truth** (+1 adamantine kunai, first attack each day treated as natural 20) is Ket's preferred **poison delivery weapon**. Do not assume the guaranteed 20 automatically confirms a critical hit. This is the first attack with the item per the source description; exact handling of 'first attack each day' against other attacks can be clarified if needed.
