@@ -25,6 +25,11 @@ This archive reconstructs the DM's chat accounts, not a verified transcript. Nig
 - [Mechanics](mechanics/rules-and-balance.md)
 - [Open questions](OPEN_QUESTIONS.md)
 
+## Live RP and continuity workflows
+- [Roleplay protocol](RP_PROTOCOL.md): [RP]/[OOC], draft-versus-canon rules, checks, and interruptions
+- [Active RP context](RP_ACTIVE_CONTEXT.md): compact current scene and latest verified exchange
+- [Archival and recovery protocol](ARCHIVAL_PROTOCOL.md): confirmed-turn recording, canon maintenance, and cross-chat recovery
+
 ## Archival workflow
 Update specific records with confirmed information; preserve established history. Separate proposals from canon. Scene Compass: **Intent, Experience, Agency, Consequences**.
 
