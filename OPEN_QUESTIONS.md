@@ -20,3 +20,13 @@
 11. Other five Celestia and divine constraints.
 12. Kingdom vs. empire political terminology in Cindara.
 13. Arrest's church structure, doctrine and Antha's plans.
+
+## Newly clarified / outstanding
+- Olliander: Where is the **preserved brain**? What exact Chimera operation restores her? Did Antha actually erase memories or merely promise it?
+- Faculty: Who are the remaining professors and what are their schools, capabilities and loyalties? Name of peacock illusionist?
+- Cavalry: named commander, timetable, formation, tactics and exact composition beyond ~30 riders?
+- Chimera: ki costs to escape restraints; healing action/cost/per-target maximum; precise diagnostic ability; any other limits?
+- Hero Points: current Ket total, whether standard PF1e optional rules are used unchanged.
+- Sword: item's powers, restrictions, and fate of Lavender's imprisoned mind.
+- War: timeline and causes of failed unification war; fate of imprisoned Clan Swiftclaw.
+- Confirm that the historical significant-character reference “Lavender” is Headmistress Lavender.
