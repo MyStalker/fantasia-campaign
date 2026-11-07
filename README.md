@@ -1,0 +1,29 @@
+# Fantasia: Portia's Pathfinder Campaign
+
+Canon-first archive for Portia's **solo Pathfinder First Edition** campaign in the DM's original world **Fantasia**, entirely separate from Mystaria.
+
+## Canon labels
+- **Confirmed canon:** explicitly stated by the DM.
+- **Uncertain recollection:** incomplete recollection, needs verification.
+- **Proposed addition:** idea, NOT canon until DM approves.
+- **Open question:** unknown; do not invent answers.
+
+This archive reconstructs the DM's chat accounts, not a verified transcript. Nightvale's climax is **in progress**; do not record planned outcomes as accomplished.
+
+## Index
+- [World and magic](canon/world-and-magic.md)
+- [Arrest and church](canon/arrest-and-church.md)
+- [Cindara and Nightvale](canon/cindara-nightvale.md)
+- [Ket](characters/ket.md)
+- [Ariadne](characters/ariadne.md)
+- [Silvertail](characters/silvertail.md)
+- [Beatrice](characters/beatrice.md)
+- [Character registry](characters/registry.md)
+- [Timeline](history/timeline.md)
+- [Nightvale uprising](history/nightvale-uprising.md)
+- [Quest tracker](quests/active.md)
+- [Mechanics](mechanics/rules-and-balance.md)
+- [Open questions](OPEN_QUESTIONS.md)
+
+## Archival workflow
+Update specific records with confirmed information; preserve established history. Separate proposals from canon. Scene Compass: **Intent, Experience, Agency, Consequences**.
