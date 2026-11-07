@@ -62,3 +62,15 @@ DM confirms **Kunai of Truth** (+1 adamantine kunai, first attack each day treat
 
 ## Kunai of Truth daily 20 (confirmed)
 The guaranteed natural 20 applies to the **first attack with the kunai each day**, even if Ket has used other weapons beforehand. One use per day, not his first attack overall.
+
+
+## Cindaran wards — DM-confirmed homebrew (2026-11-07)
+Wards are common among Cindaran griffons, part of their strong item-based magic tradition rather than necessarily innate Herald spellcasting.
+- Toggle **on or off as a swift action**; remain in the selected state until toggled again.
+- While active, a ward consumes the user's **actual HP** every turn, converting vitality/mana into temporary HP protection, with renewal each turn for ordinary wards.
+- **Basic ward:** user loses **4 HP per turn**, gains **8 temporary HP per turn**. Ket owns one; Silverspoon's is **identical**.
+- Wards must be **attuned either to physical damage or to magical/energy damage**. Attunement takes **10 minutes and a DC 15 Use Magic Device check**. How broadly these categories handle hybrid attacks needs adjudication.
+- **Bulk wards:** provide **triple the temporary HP** of their equivalent ordinary ward, but the shield does **not** replenish each turn. Confirm whether all other costs remain unchanged before simulating.
+- **Special wards:** exceptionally effective against a narrow, specific damage type. Other designs exist, including superior versions without drawbacks.
+- **Solaris, a princess with failing health**, is established to possess one of Cindara's most powerful and sophisticated wards, compensating for her illness. Exact abilities and statistics unknown; do not invent them.
+- **Unresolved timing/mechanics:** when during a turn the HP cost and refresh occur; how existing temporary HP is replaced or capped; whether ordinary or bulk ward generation stacks; whether the cost can itself be offset by wards; what happens if the user lacks enough HP; whether reattuning turns the ward off. Do not treat an interpretation as established rule.
