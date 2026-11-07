@@ -58,3 +58,5 @@
 - Does 4th-level mind thrust IV indicate a *known barter option* without current 4th-level slot access?
 - Confirm whether source sheet is complete for custom weapons, notably Lavender's special mind-imprisonment function.
 - Resolve wording 'silent silent image' and the degree to which imported spells/feats have been converted to Pathfinder 1e.
+- **Triumph:** source sheet says flying free attack; current DM ruling supersedes: one flying attack **replaces one of Ket's own attacks that turn**. Remains threatening between attacks; can be summoned like Ariadne. Sentient demon, Ket's contract with her, fed by absorbing Ariadne's essence for hours daily, resulting in 2 hours' fatigue. **Sheet's exhausted donor wording conflicts and needs resolution.**
+- Current Sha'ir bartering capacity is believed to be **two spells per day**, and Ket has **not yet bartered for any**. DM expressed uncertainty; mark as provisional, not confirmed exact mechanics.
