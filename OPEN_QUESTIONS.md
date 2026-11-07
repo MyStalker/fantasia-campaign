@@ -43,3 +43,13 @@
 - Define exactly what 'give up one of his attacks' means for Triumph: replacing an attack in a full attack only, or also a standard-action attack, and any movement/action to reposition.
 - Confirm Sha'ir's '2/2' is two spell barters **per day**; Ket has not yet used the feature.
 - Decide whether Nightowl's ki maximization stays across **every attack that turn** or is restricted to a single attack; currently all attacks is canon.
+
+## Resolved clarifications
+- Nightowl maximization now applies to **one successful attack** during the activation turn (approved house rule).
+- Triumph can substitute for a standard attack or an attack within a full attack.
+- Sha'ir bartering replaces prepared spells from an expandable personal list; the library book's additions are already reflected in the provided sheet; books have no fixed price.
+
+## Still to confirm
+- Whether the '2/2' spell bartering notation definitely means two swaps per day, and what action/time swap requires.
+- What exactly counts as a qualifying successful attack for Nightowl if special area attacks are used, and how many creatures one activation can affect.
+- Boss-specific statistics, defensive benchmarks, and damage thresholds after understanding Ket's combat tactics and Hero Point count.
