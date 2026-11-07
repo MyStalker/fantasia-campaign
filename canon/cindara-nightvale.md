@@ -53,3 +53,7 @@ Ket, newly level 5, and rallied students battle Antha-aligned professors and the
 - Fantasia's anthropomorphic **griffons have a fly speed of 30 feet**, with **Ket excluded** from this racial default (his eagle form flies at 80 feet per sheet).
 - **Illusion professor** is a **pink griffoness resembling a flamingo**, **not a peacock**. Her proposed name in the approved encounter plan is Veyra, but name is not established canon until played/affirmed.
 - **Abjuration professor** in approved planned showdown is also a **griffon**; the proposed name Bastion and crane-like visual detail remain design suggestions, not pre-established history.
+
+
+## Cindaran ward culture — confirmed
+Wards are common griffon magical equipment. They can be toggled on/off as swift actions and remain toggled, trading the user's HP vitality each turn for temporary HP protection. Attunement (10 minutes, Use Magic Device DC 15) selects physical versus magical/energy shielding. Basic ward: cost 4 HP, generates 8 temporary HP per turn. Bulk wards grant triple shield but do not renew it each turn; special wards can be highly efficient against narrow damage types. Many varieties and superior designs exist. Princess Solaris has an exceptionally sophisticated, powerful ward to compensate for her failing health; no exact stats are established. Full rules and open interpretations: ../mechanics/custom-equipment.md.
