@@ -59,3 +59,6 @@ Golden Sting is presently **with Pumpkin**, and Ket is currently using Lavender.
 
 ## Kunai of Truth: confirmed tactical use
 DM confirms **Kunai of Truth** (+1 adamantine kunai, first attack each day treated as natural 20) is Ket's preferred **poison delivery weapon**. Do not assume the guaranteed 20 automatically confirms a critical hit. This is the first attack with the item per the source description; exact handling of 'first attack each day' against other attacks can be clarified if needed.
+
+## Kunai of Truth daily 20 (confirmed)
+The guaranteed natural 20 applies to the **first attack with the kunai each day**, even if Ket has used other weapons beforehand. One use per day, not his first attack overall.
