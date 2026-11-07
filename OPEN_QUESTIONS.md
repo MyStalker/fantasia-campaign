@@ -30,3 +30,10 @@
 - Sword: item's powers, restrictions, and fate of Lavender's imprisoned mind.
 - War: timeline and causes of failed unification war; fate of imprisoned Clan Swiftclaw.
 - Confirm that the historical significant-character reference “Lavender” is Headmistress Lavender.
+
+## New unknowns
+- Were-gryphon curse: what exactly happens mechanically at full moon, and do alternative forms affect kissing or cure timing?
+- What are Solaris's ancestry, current capabilities and relationship history with Ket?
+- What is Pumpkin's proposed magic item's precise effect, and when will Pumpkin arrive?
+- Which of Antha's airships contains Olliander's brain, and how can Ket reach the lab?
+- Ket's character sheet was linked as a Google Doc, but its contents could not yet be retrieved here; obtain document access or upload an export before making stat-specific judgments.
