@@ -24,8 +24,8 @@
 +1 adamantine kunai; the **first attack made each day** counts as a natural 20.
 
 ## Triumph
-+2 rapier, nonlethal damage only. As a **free action once per turn**, may fly and strike a foe at close range; uses wielder's BAB + Cha for attack and Cha for damage. Summon/dismiss as Sha'ir familiar. While flying: AC equal to wielder's CMD; threatens occupied square, grants flanking to all creatures threatening target; can break but never be destroyed. While broken, provides no flanking.
-Requires starspawn blood via **two-hour feeding ritual**, exhausting donor. After 24 hours without feeding loses magic abilities, but remains indestructible.
++2 rapier, nonlethal damage only. Its flying attack **replaces one of Ket's available attacks that turn**; it is not a free extra attack. Uses wielder's BAB + Cha for attack and Cha for damage. Summon/dismiss as Sha'ir familiar. While flying: AC equal to wielder's CMD; threatens occupied square, grants flanking to all creatures threatening target; can break but never be destroyed. While broken, provides no flanking.
+Triumph is **sentient, containing a demon**, and is a character in its own right. Ket made a contract with her. She requires a couple of hours each day absorbing Ariadne's essence, leaving Ariadne **fatigued for two hours afterward**. The source sheet separately says a two-hour starspawn-blood ritual exhausts the donor and Triumph loses magical functions if not fed in 24 hours; this differs from the DM's newer fatigue description. **Treat the newer DM account as controlling pending reconciliation.** Triumph cannot be destroyed; she can be sundered, becoming inactive while broken, and subsequently repaired.
 **Separately established:** Triumph's powers were used to remove Lavender's mind. Exact mechanism not in the document.
 
 ## Lavender / cursed flaming rapier
@@ -34,11 +34,15 @@ Sheet lists +2 flaming cursed rapier, called 'Lavender' in attack routine (+10, 
 ## Custom Whip Mastery feat
 Requires Dex 13, whip proficiency. Use Dex for whip attack instead of Str; no AoO for attacking with whip; can choose lethal or nonlethal; damages targets even with armor/natural armor; threaten natural reach +5 ft. Note: this is *custom* and not assumed to match official PF1e Whip Mastery.
 
+## DM clarification: Triumph and Nightowl
+- Triumph can be summoned like Ariadne, and **continues threatening her square between attacks**. When broken, she cannot act; she is repairable.
+- **Nightowl's current established operation:** spending ki for an extra attack maximizes **all weapon and sneak attack dice on every qualifying attack that turn**. The DM is considering reducing this to one attack; **this is a proposed balance change, not established canon**.
+
 ## Additional gear / unknown mechanics
 Alchemical fuse bomb (double damage), fungal stun grenade, bell of silence 2/week, divination Sha'ir book, basic ward, Nightowl and other items in character sheet. Record detailed effects when supplied.
 
 ## Balance flags, not nerfs
-- Triumph's free-action attack plus flanking can raise sneak attack frequency and offense.
+- **Correction:** Triumph's attack consumes one of Ket's attacks, not a free additional attack. Her continued threat and flanking can still enable sneak attacks.
 - Nightowl's maximization on ki extra attack may make single-turn damage spikes large.
 - Golden Sting's reach and cone features change usual single-target whip behavior, and its nonlethal drain matters for extended encounters.
 - Kunai natural 20 on first daily attack raises reliability of opening strike.
