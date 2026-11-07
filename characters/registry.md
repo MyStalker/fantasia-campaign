@@ -41,3 +41,6 @@
 ## Solaris and Pumpkin: new confirmed connections
 - **Solaris:** Ket has fallen in love with Solaris; they are currently both in griffon form, complicating the true-love's-kiss cure for Ket's curse.
 - **Pumpkin:** Expected to return with a magic item capable of resolving the lack-of-lips obstacle; item and return not yet established as completed.
+
+## New ally: Silverspoon
+- **Silverspoon:** Level-5 hippogryph herbalism druid, Int 7 / Dex 16 / Wis 20, 60-ft flight, basic ward identical to Ket's. Specialty is potions, healing, buffs and thrown impediments, NOT necessarily a nature-centered personality. [Encounter-ready working sheet](silverspoon-level-5-sheet.md). Other ability scores, spell and item quantities remain DM-delegated working build rather than past-history canon.
