@@ -53,3 +53,6 @@ When the wearer spends ki to gain an additional attack, **one successful attack 
 
 ## Triumph action substitution clarification
 Triumph's flying strike can **replace Ket's normal standard-action attack OR replace one attack within his full-attack action**. It costs the corresponding attack; it is not an additional free attack. Triumph continues threatening between attacks and can provide flanking.
+
+## Current weapon availability
+Golden Sting is presently **with Pumpkin**, and Ket is currently using Lavender. Do not assume Golden Sting is available for his imminent fight until returned.
