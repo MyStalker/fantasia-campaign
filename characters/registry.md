@@ -37,3 +37,7 @@
 - **Unnamed illusion professor:** Anthropomorphic peacock griffoness; not yet designed beyond these details.
 - **Triumph:** Companion whose powers Ket used to remove Lavender's mind.
 - **Clan Swiftclaw:** Olliander's clan, imprisoned for life after deserting a hopeless battle in the failed Cindaran unification war.
+
+## Solaris and Pumpkin: new confirmed connections
+- **Solaris:** Ket has fallen in love with Solaris; they are currently both in griffon form, complicating the true-love's-kiss cure for Ket's curse.
+- **Pumpkin:** Expected to return with a magic item capable of resolving the lack-of-lips obstacle; item and return not yet established as completed.
