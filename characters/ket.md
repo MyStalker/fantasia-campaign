@@ -1,0 +1,18 @@
+# Ket
+
+**Status:** Confirmed narrative canon, mechanical sheet incomplete.
+- **Player:** Portia; sole PC.
+- **Ancestry:** male Kitsune/foxfolk; resembles Braixen from Pokémon (appearance description, not canonical portrait).
+- **Role:** assassin and cultist of Arrest.
+- **Pathfinder 1e:** gestalt Ninja / D&D 3.5 Sha'ir, currently **character level 5**. Normal gestalt implies Ninja 5 / Sha'ir 5, subject to house rules.
+- Sha'ir spell barter selection has homebrew restrictions, not specified.
+- Dexterity/Charisma build, whip, skills, stealth, spells, clever problem solving.
+- Charming, cute, very submissive, noble streak.
+- Antha killed his family/clan. Cousin Silvertail was also killed that night and returned by Antha's profane magic. Ket seeks justice.
+- Defeated Silvertail in a duel and reached level 5 immediately afterward. Leveling slows from here.
+- Currently at Nightvale Academy in Cindara during uprising and anticipated defense.
+- Ariadne is his faithful, effectively always-available familiar.
+- Frequently operates alone during stealth; never fought with more than one ally at a time.
+
+## Mechanics pending
+Scores, HP, AC, saves, BAB, feats, ninja tricks, skills, spells, caster level, familiar statistics, homebrew Sha'ir limits, equipment, and powerful unique magic items. **Do not invent.**
