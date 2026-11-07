@@ -37,7 +37,7 @@ At druid 5 with Wisdom20: **4 level-0 preparations, 5 level-1, 3 level-2, 2 leve
 | 2 (3) | **cure moderate wounds ×1**, barkskin ×1, resist energy ×1 | Healing and important buffs |
 | 3 (2) | **cure serious wounds ×2** (DM's cleric-tier cure access) | Emergency healing, not ordinary PF1e druid 3rd-level access |
 
-**Healing amounts at caster level 5, subject to normal cure spell target/rules:** cure light **1d8+5**, cure moderate **2d8+5**, cure serious **3d8+5**. Across 5 healing doses, expected healing ~**73.5 HP**, if every dose has a legal target and no overheal. Slots are **not** an extra reserve of free bottled magic.
+**Healing amounts at caster level 5, subject to normal cure spell target/rules:** cure light **1d8+5**, cure moderate **2d8+5**, cure serious **3d8+5**. Across 5 healing doses, expected healing ~**68 HP**, if every dose has a legal target and no overheal. Slots are **not** an extra reserve of free bottled magic.
 
 ### Alchemical nonspell supplies (proposed loadout, separate purchased/created items)
 - **Tanglefoot bags ×3**, usual PF1e item rules (do not confuse these with spells).
