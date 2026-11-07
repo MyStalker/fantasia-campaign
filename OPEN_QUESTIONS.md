@@ -53,3 +53,9 @@
 - Whether the '2/2' spell bartering notation definitely means two swaps per day, and what action/time swap requires.
 - What exactly counts as a qualifying successful attack for Nightowl if special area attacks are used, and how many creatures one activation can affect.
 - Boss-specific statistics, defensive benchmarks, and damage thresholds after understanding Ket's combat tactics and Hero Point count.
+
+## Combat questions from first benchmark
+- Does the Ninja ki extra attack work in **eagle-form full natural attack** routines as a fourth attack in this homebrew game?
+- Does Nightowl maximize **Lavender's flaming 1d6**, or only her base weapon die and sneak dice?
+- Is Ket currently able to reliably qualify for sneak attack through Triumph flanking while wielding Lavender? Confirm poison mechanics: Ki Venom DC17, action economy, doses and effect.
+- The DM recalls Silvertail fight as 3 eagle natural attacks at roughly 1d4+2d6+7 each at level 4; precise damage/hits unknown.
