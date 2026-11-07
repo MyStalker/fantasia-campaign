@@ -69,3 +69,10 @@
 ## Still open
 - Is the Kunai's guaranteed 20 spent on the first **attack with that item** each day or the character's first attack overall? The sheet says 'first attack made each day', which is ambiguous.
 - Confirm whether ordinary poison rules are being used versus the optional Unchained poison track.
+
+## Later Nightvale clarification
+- **Correction:** Illusion professor is a **pink flamingo-like griffoness**, not a peacock. The other planned professor (abjuration) is also a griffon. Both have 30-ft fly speed by Fantasia species rules; Ket has superior eagle-form flight.
+- Ket's slashing attacks are nonlethal thanks to **Blade of Mercy** (exact source mechanic pending), and he has Merciful Spell.
+- Before next faculty boss, **all three 3rd-level slots exhausted**; need remaining HP, ki, lower-level slots and Hero Point counts.
+- Boss encounter concept/room approved. Names Veyra/Bastion, exact homebrew abilities, and mana-potion details are proposed pending any final adjustments, not played canon.
+- If ally joins Ket, recalibrate two-enemy fight.
