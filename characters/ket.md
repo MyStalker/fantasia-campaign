@@ -16,3 +16,10 @@
 
 ## Mechanics pending
 Scores, HP, AC, saves, BAB, feats, ninja tricks, skills, spells, caster level, familiar statistics, homebrew Sha'ir limits, equipment, and powerful unique magic items. **Do not invent.**
+
+## Chimera transformation (confirmed later account)
+- Ket became a **Chimera** during an earlier adventure. Chimeras are **nonmagical** beings able to control their own biology and that of others.
+- Currently Ket can spend **ki** to escape most restraints; heal himself and other individuals; and discern detailed health information by touch.
+- Healing is limited by **the number of times a particular target has been healed**, not by a daily-use pool. Exact numerical limits and costs pending.
+- Further Chimera abilities may develop in later adventures; no additional abilities are currently canon.
+- His Chimera powers are intended for restoring Olliander after recovering her preserved brain.
