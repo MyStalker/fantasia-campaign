@@ -27,3 +27,6 @@ This archive reconstructs the DM's chat accounts, not a verified transcript. Nig
 
 ## Archival workflow
 Update specific records with confirmed information; preserve established history. Separate proposals from canon. Scene Compass: **Intent, Experience, Agency, Consequences**.
+
+- [Ket's level-5 sheet](characters/ket-level-5-sheet.md)
+- [Custom equipment and feat](mechanics/custom-equipment.md)
