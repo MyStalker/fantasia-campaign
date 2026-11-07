@@ -27,3 +27,8 @@ Actual sheet: ability scores, HP, AC, saves, BAB, attacks, damage, skills, feats
 - Ket is a **Chimera**, a nonmagical biological manipulator. Current powers: spend ki to escape most restraints, heal individuals, and learn detailed health information through touch. Healing is restricted per-target by how many times that target has been healed, **not** by daily uses. Numerical costs, ceilings and action requirements unrecorded.
 - The two-professor last stand is a **proposed encounter**, not completed canon.
 - Cavalry consists of ~30 powerful mounted enemies with spellcasters/staff users and knightly frontline; encounter should reflect major force disparity and meaningful strategic options.
+
+## Source sheet obtained
+The DM supplied a level-5 DOCX character sheet. See [mechanical transcription](../characters/ket-level-5-sheet.md) and [custom items](custom-equipment.md). Sheet lists Ket at 71 hp, AC 20, +10 melee Golden Sting, Cha 20, Dex 20, sneak attack +3d6, ki 7/7, Hero Points enabled but current count unknown.
+**Correction to earlier vague Chimera description:** Chimeric Regeneration is a **standard action** touch-based treatment of deadly wounds by Heal skill, with each target eligible **Cha modifier times per day**, not a total pool or a permanent lifetime quota.
+**Sha'ir list expansion:** Ket can unlock extra barterable spells from special Sha'ir spellbooks; exact acquisition and use mechanics to confirm.
