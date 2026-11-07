@@ -14,3 +14,11 @@
 10. **Present:** Ket and students fight Antha-aligned faculty and enslaved forces, seek Olliander's recovery, and prepare for Cindaran cavalry due tonight.
 
 **Unknown:** Precise chronology of prior adventures, relationships, Nectar event, and outcome of ongoing Nightvale battle.
+
+## Additional chronological anchors
+- During Cindara's last, failed **unification war**, Clan Swiftclaw deserted a hopeless battle while Olliander was wounded and not fighting; the rest of her clan were sentenced to lifelong imprisonment.
+- Antha later promised Olliander psychic erasure of the world's memories of their crimes, then performed the experiment transferring a devoted dark paladin's brain into Olliander's body and preserving most of Olliander's original brain.
+- **Earlier adventure, exact date unknown:** Ket became a Chimera.
+- **During Nightvale week's mission:** Sundance taught Ket briefly; Ket later defeated her.
+- **Already during Nightvale chapter:** Ket used Triumph's powers to remove Lavender's mind from Olliander's body. Lavender's mind is now in Ket's magic sword; Olliander's body is comatose.
+- **Pending:** find Olliander's brain, restore her with Chimera powers, defeat remaining opposition, and hold academy against the cavalry.
