@@ -36,3 +36,8 @@ Scores, HP, AC, saves, BAB, feats, ninja tricks, skills, spells, caster level, f
 The authoritative level-5 sheet has been transcribed (excluding one adult custom spell) into [Ket's level-5 sheet](ket-level-5-sheet.md). Detailed custom equipment is in [Custom equipment](../mechanics/custom-equipment.md).
 **Current curse clarification:** Ket remains a were-gryphon; retains virtually all his usual statistics but cannot use his Kitsune/fox forms. He can instead switch between eagle and griffon forms. The source document lists the old fox form and an eagle form but no distinct current griffon form block.
 **Chimeric Regeneration clarified from sheet:** standard action Heal check to treat deadly wounds, including self; each target can benefit up to **Ket's Charisma modifier times per day** (currently five), not a global daily treatment limit.
+
+## Current equipment custody and combat context
+- **Golden Sting is temporarily in Pumpkin's possession**, not currently available to Ket.
+- Ket is presently wielding/using **Lavender**, which he is expected to use for the next faculty battle.
+- DM recalls that during the Silvertail duel at level 4, Ket made three eagle-form natural attacks, each for about **1d4 + 2d6 sneak attack + 7** when applicable; exact enemy HP unknown. This is a retrospective recollection, not a confirmed level-5 damage figure.
