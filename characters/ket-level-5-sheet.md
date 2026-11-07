@@ -60,3 +60,8 @@
 - Resolve wording 'silent silent image' and the degree to which imported spells/feats have been converted to Pathfinder 1e.
 - **Triumph:** source sheet says flying free attack; current DM ruling supersedes: one flying attack **replaces one of Ket's own attacks that turn**. Remains threatening between attacks; can be summoned like Ariadne. Sentient demon, Ket's contract with her, fed by absorbing Ariadne's essence for hours daily, resulting in 2 hours' fatigue. **Sheet's exhausted donor wording conflicts and needs resolution.**
 - Current Sha'ir bartering capacity is believed to be **two spells per day**, and Ket has **not yet bartered for any**. DM expressed uncertainty; mark as provisional, not confirmed exact mechanics.
+
+## Superseding DM rulings after source-sheet transcription
+- **Nightowl:** replace prior all-attacks maximization with **one successful attack per ki-extra-attack activation**, chosen after the hit but before damage. (Approved.)
+- **Triumph:** replaces either a standard-action attack or one attack in a full attack; remains threatening between attacks.
+- **Sha'ir spell bartering:** replace a prepared spell with one from Ket's barter list. Special Sha'ir spellbooks can expand the list; a library book has already been acquired and its spells are included in the sheet's list. Spellbooks do not have fixed purchase prices. The previously inferred 2/day cap awaits confirmation.
