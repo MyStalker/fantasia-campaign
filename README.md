@@ -39,3 +39,5 @@ Update specific records with confirmed information; preserve established history
 - [Silverspoon's level-5 working sheet](characters/silverspoon-level-5-sheet.md)
 - [Professors' encounter running sheet](encounters/nightvale-professors-running-sheet.md)
 - [Professors' future loot planning (no ward transfer)](encounters/nightvale-professors-loot-planning.md)
+
+- [Silverspoon's canon character dossier](characters/silverspoon.md): Skyblood family, Providence, changeling secret, Ket, Quill, Melody, personality and motivations.
