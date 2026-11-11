@@ -46,3 +46,7 @@ The authoritative level-5 sheet has been transcribed (excluding one adult custom
 - Ket has **Blade of Mercy**; per DM his slashing attacks deal **nonlethal damage**. Exact mechanism and scope to clarify (not independently listed in original uploaded sheet).
 - He has the **Merciful Spell** metamagic feat; its spells can be made nonlethal where mechanically applicable.
 - **All three of his prepared 3rd-level spell slots have already been used** before the upcoming two-professor encounter. Actual remaining 0th–2nd-level spells, HP, ki, and Hero Points are unknown.
+
+## Silverspoon relationship — confirmed (2026-11-11)
+- Silverspoon is **not** Ket's rival; cousin **Silvertail** holds that role.
+- Ket discovered Silverspoon's hidden changeling origin; later shared a consensual romantic encounter with her and Solaris. Ket chose Solaris as his committed partner while Silverspoon remained his devoted friend with benefits. Silverspoon's luxurious airship, **Providence**, has effectively been the party's base since. Details: [Silverspoon dossier](silverspoon.md).
