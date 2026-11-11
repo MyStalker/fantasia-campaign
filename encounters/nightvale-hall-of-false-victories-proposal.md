@@ -90,3 +90,7 @@ DM supplied Cindaran ward rules; see ../mechanics/custom-equipment.md. Ket and S
 - These are encounter-design approvals for an event **not yet played**; no results are canon. Earlier headings labelling these items as only proposals are superseded by this section.
 - Remain unknown without preventing play: Ket's current ki and lower-level slots; precise equipment count on Silverspoon; starting ward toggles/attunements (default physical for professors); exact target AC interactions for active shield spell and illusions.
 - See [concise running sheet](nightvale-professors-running-sheet.md).
+
+
+## Approved future treasure (2026-11-11; NOT yet looted)
+DM has approved the three proposed rewards: **Phoenix's Favor** (one-use griffon companion +2 inherent chosen ability and +10 permanent max/current HP; never usable by Ket), **Ring of Lesser Wonders** (3 reserved 1st-level slots for one at-will eligible spell, 8-hour rebinding, anti-healing/exploit restrictions), and **Last Chancellor's Sunmark** (nonmagical collectible worth **1,800 gp actual resale**). The Lantern of Honest Shadows, Featherstep Brooch and Archivist's Lens are approved **optional simpler alternatives**, not automatically bonus loot. Do not award the professors' upgraded wards. See [loot planning](nightvale-professors-loot-planning.md) for full details. Outcomes and acquisition remain unplayed.
