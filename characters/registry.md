@@ -44,3 +44,7 @@
 
 ## New ally: Silverspoon
 - **Silverspoon:** Level-5 hippogryph herbalism druid, Int 7 / Dex 16 / Wis 20, 60-ft flight, basic ward identical to Ket's. Specialty is potions, healing, buffs and thrown impediments, NOT necessarily a nature-centered personality. [Encounter-ready working sheet](silverspoon-level-5-sheet.md). Other ability scores, spell and item quantities remain DM-delegated working build rather than past-history canon.
+
+## Silverspoon: confirmed character history (2026-11-11)
+- **Silverspoon:** Skyblood hippogryph heiress, secretly a love-feeding changeling substituted for the real Silverspoon at birth. Shining Diamond contact; Ket's devoted friend with benefits, **not his rival**. Her airship **Providence** is Ket's party's effective base. Family, Quill, Melody, and history: [full dossier](silverspoon.md).
+- **Quill and Melody:** Her former only friends, each indebted to the Skybloods and purchased into slavery through her influence. They rejected her repeated advances; she did not force physical contact, but prohibited their departure. Their current circumstances remain uncertain.
