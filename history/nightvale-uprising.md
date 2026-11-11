@@ -41,3 +41,10 @@ Ket should personally fight **two cooperating professors** in one last-stand enc
 - To infiltrate Nightvale, Shining Diamond arranged Ket's were-gryphon peck. His red Communion mutation made his transformed appearance resemble the local sacred phoenix imagery.
 - **Tonight's second deadline:** Ket must break the were-gryphon curse with true love's kiss before the full moon produces a monstrous rampage until dawn.
 - Ket is in love with Solaris, but both are in griffon forms and lack lips. Pumpkin is expected to bring a magical solution; outcome pending.
+
+## Infirmary reinforcement: Silverspoon (confirmed exchange)
+
+- During the uprising, Sky rested with Beatrice in the infirmary and considered seeking Bigwig, Ruschef or Nihal; Solaris was occupied. Silverspoon arrived confused, with **half a lance projecting from her forehead** and serious blood loss from a neck wound. The cranial/brain damage was superficial despite the dramatic appearance; Beatrice removed the lance, knitted her skull and healed the bleeding injury promptly, though the work left Beatrice visibly exhausted for a moment.
+- Silverspoon declared she had not yet used any potions and displayed **one changeling love potion matching the type Bigwig had given Sky earlier**. This doesn't ratify the separate encounter-sheet draft inventory or establish ownership/transfer details beyond the displayed vial.
+- After initially worrying she should be benched, **Sky explicitly invited Silverspoon to accompany him**, warning her to take care. **Boss battle against Veyra and Bastion is next, but has not occurred.**
+- Primary transcript and latest confirmed player post: [Nightvale infirmary chronicle](rp-nightvale-infirmary-silverspoon.md).
