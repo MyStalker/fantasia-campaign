@@ -57,3 +57,8 @@ Ket, newly level 5, and rallied students battle Antha-aligned professors and the
 
 ## Cindaran ward culture — confirmed
 Wards are common griffon magical equipment. They can be toggled on/off as swift actions and remain toggled, trading the user's HP vitality each turn for temporary HP protection. Attunement (10 minutes, Use Magic Device DC 15) selects physical versus magical/energy shielding. Basic ward: cost 4 HP, generates 8 temporary HP per turn. Bulk wards grant triple shield but do not renew it each turn; special wards can be highly efficient against narrow damage types. Many varieties and superior designs exist. Princess Solaris has an exceptionally sophisticated, powerful ward to compensate for her failing health; no exact stats are established. Full rules and open interpretations: ../mechanics/custom-equipment.md.
+
+## Skyblood family and hippogryph status — DM-confirmed (2026-11-11)
+- The **Skybloods** are Cindara's wealthiest family, an influential circle of bankers. Silverspoon is their scandal-prone heiress; her luxurious airship **Providence** became Ket's party's effective home base.
+- Cindaran hippogryphs are half griffon, half pony, typically quadrupedal with opposable foretalons, hind hooves and wings, distinct from most anthropomorphic griffons. Hippogryph infants are most often killed. Skyblood wealth causes others to pretend Silverspoon is not a hippogryph, an absurdity she finds amusing.
+- Silverspoon is secretly a changeling whose egg replaced the original Silverspoon at birth, engineered to disgrace the Skybloods; she does not know who arranged it. Changelings feed on love rather than ordinary food. Do not presume these secrets are common knowledge. See [Silverspoon](../characters/silverspoon.md).
