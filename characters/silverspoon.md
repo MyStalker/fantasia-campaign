@@ -23,7 +23,7 @@
 - Changelings **feed on love rather than food**. Silverspoon became close to starvation because she was surrounded by the resentful company of Quill and Melody and lacked reciprocated affection.
 - Ket, Silverspoon, and **Solaris** later shared a romantic intimate encounter. Do not assume unrecorded details of that encounter. Ket chose **Solaris as his committed partner**; Silverspoon thereafter remained Ket's devoted **friend with benefits**. This bond is warm and genuine rather than a rivalry.
 - Silverspoon's airship **Providence** has effectively served as Ket's party's home base since then. Avoid asserting it is literally every companion's permanent residence without additional confirmation.
-- For current continuity, she is preparing to fight alongside Ket in the planned Nightvale faculty encounter. The fight has **not** been played or resolved.
+- For current continuity, she has been **explicitly accepted by Ket as an ally for the upcoming Nightvale faculty encounter** after being healed in the infirmary. The fight has **not** been played or resolved.
 
 ## Quill and Melody: love, ownership, and unequal power
 - **Quill and Melody were the only friends Silverspoon ever had.**
@@ -62,3 +62,10 @@
 - **Whether Skyblood parents know of the substitution:** unknown.
 - **Nature, limits, and disguise capabilities of her changeling power:** not specified beyond shapeshifting and feeding on love.
 - This profile distinguishes the character's **confirmed backstory** from unwritten scenes; avoid inventing detailed dialogue or chronology.
+
+## Nightvale infirmary incident (confirmed in play)
+
+- Silverspoon staggered into the academy infirmary with a **broken lance segment lodged in her forehead**, behaving dazed and disoriented. The brain injury was only superficial: her skull had absorbed nearly all of the penetrating force. Her greater danger was severe blood loss from a splinter injury along the neck, causing faintness and wandering.
+- Beatrice promptly removed the foreign object, knitted her skull and treated the bleeding, leaving her briefly sweaty and exhausted. Ket helped. The DM established that Silverspoon was healed without delay, and Beatrice agreed that she could fight; **do not preserve a concussion or brain impairment as an ongoing status without fresh confirmation**.
+- Silverspoon displayed **a changeling love potion matching the kind Bigwig had earlier handed Ket**, said she hadn't used any of her potions, and couldn't remember where the displayed vial came from. This does not confirm the proposed spell-preparation quantities in her working character sheet.
+- Ket initially wanted to bench her but relented: **"Alright, Silver you can come"**, cautioning her not to endanger herself. She is the chosen companion for the still-unplayed faculty boss battle. [Confirmed scene transcript](../history/rp-nightvale-infirmary-silverspoon.md).
