@@ -28,7 +28,7 @@ This archive reconstructs the DM's chat accounts, not a verified transcript. Nig
 ## Live RP and continuity workflows
 - [Roleplay protocol](RP_PROTOCOL.md): modes, [DM/Ket handoffs](RP_PROTOCOL.md#when-the-dm-provides-posts), agency, and Pathfinder 1e
 - [Prose and pacing](RP_PROTOCOL.md#prose-and-pacing) and [SillyTavern dialogue fusion](RP_PROTOCOL.md#sillytavern-dialogue-fusion)
-- [Battleboard and combat handoff](RP_PROTOCOL.md#battleboard-and-combat-handoff): Portia tools and the **Continue from BATTLEBOARD** workflow
+- [Battleboard and combat handoff](RP_PROTOCOL.md#battleboard-and-combat-handoff): Portia tools and the **Continue from BATTLEBOARD** workflow. See the [shared handoff protocol](BATTLEBOARD_PROTOCOL.md) for identities, event coverage, and confirmation.
 - [Active RP context](RP_ACTIVE_CONTEXT.md): compact current scene and latest verified exchange
 - [Archival and recovery protocol](ARCHIVAL_PROTOCOL.md): confirmed-turn recording, canon maintenance, and cross-chat recovery
 
