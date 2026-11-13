@@ -25,7 +25,7 @@ When scene changes, retire stale details instead of accumulating a giant running
 
 Append confirmed events in chronological order. Include identifiers such as **DM sent (final)**, **Portia replied**, **roll/ruling**, and **consequences**. Preserve key lines of dialogue that affect later characterization and relationships. For long exchanges, keep a faithful summary plus pivotal dialogue rather than loading full transcripts by default.
 
-Do not write a session as having occurred until actual finalized posts have been supplied. Planned encounter sheets remain plans.
+Do not write a session as having occurred until actual finalized posts have been supplied. Apply the [DM/Ket confirmation rules](RP_PROTOCOL.md#when-the-dm-provides-posts), including verbatim retention when an unambiguous Ket-only reply confirms an unchanged draft. Keep unsent drafts, discarded alternatives, raw SillyTavern output, simulations, and planned encounters out of campaign history.
 
 ## Layer C: Persistent world canon
 
@@ -61,6 +61,8 @@ A model-generated RP draft is **not canonical**, even if realistic or detailed. 
 4. Find the last **DM-sent final** and last **Portia reply**.
 5. Continue from the reply, checking unresolved mechanics or continuity gaps in brief OOC.
 6. Never assume a planned boss encounter or an assistant draft already happened.
+
+At the start of each RP session, fetch the current [prose](RP_PROTOCOL.md#prose-and-pacing) and [fusion](RP_PROTOCOL.md#sillytavern-dialogue-fusion) guidance, the active checkpoint, and relevant character records. Refresh when the DM reports a change or continuity requires verification. If GitHub is unavailable, use verified conversation context and the project instructions, and state any access limits that affect the work.
 
 Avoid loading entire multi-month RP transcripts. Selectively fetch older history when needed.
 
