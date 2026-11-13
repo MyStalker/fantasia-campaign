@@ -2,6 +2,10 @@
 
 BATTLEBOARD resolves Fantasia combat with the DM and keeps one board per encounter. Between player decisions, report brief mechanical results and accumulate DM-adjudicated events. When those actions are resolved and the next meaningful decision belongs to Ket, publish **one consolidated handoff** for the DM. Include everything newly resolved through that decision boundary, including the end of combat when applicable. Portia RP writes one player-facing draft from it. The DM reviews and sends the final post.
 
+## Encounter startup
+
+For the Hall of False Victories, follow the [Nightvale startup checklist](encounters/nightvale-professors-startup.md) to load the four combatants and reconcile current resources with the DM before initiative.
+
 ## Shared record
 
 Use `encounters/BATTLEBOARD_HANDOFF.md` as the DM-only shared record. Keep a separate entry for each encounter, retaining its checkpoint and any open handoff when switching boards or chats. Save and verify each change in GitHub.

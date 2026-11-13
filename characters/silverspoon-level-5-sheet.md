@@ -1,6 +1,6 @@
 # Silverspoon — Level 5 Herbalism Druid (encounter-ready working sheet)
 
-**Status:** DM-confirmed fundamentals and mechanics are identified below. Remaining statistics, preparations and equipment are **DM-delegated encounter build proposals**, not historical inventory canon. Silverspoon has NOT necessarily spent or received these resources in play.
+**Status:** DM-confirmed fundamentals and mechanics are identified below. The DM has **approved the encounter loadout** (preparations and equipment below). Verify which supplies are carried and what remains at initiative. Working ability scores and combat math still require confirmation, as do unresolved delivery mechanics.
 
 ## Identity / concept (DM confirmed)
 - Silverspoon is a **hippogryph**, level **5 herbalism druid** in Pathfinder 1e, flying **60 ft**.
@@ -27,7 +27,7 @@
 - Fly **60 ft** (maneuverability, Fly skill, racial attacks and other hippogryph features not supplied: DO NOT invent as canon). No strong melee routine assigned.
 - Ward default choice **physical** for draft tactics; attunement takes 10 minutes and DC15 UMD, exact pre-battle attunement must be checked.
 
-## Spell preparations: suggested encounter-day loadout
+## Spell preparations: approved encounter-day loadout
 At druid 5 with Wisdom20: **4 level-0 preparations, 5 level-1, 3 level-2, 2 level-3** counting appropriate Wisdom bonus slots. Herbal preparation still **uses each slot once** when consumed/delivered.
 
 | Level | Prepared preparations | Tactical use |
@@ -39,11 +39,11 @@ At druid 5 with Wisdom20: **4 level-0 preparations, 5 level-1, 3 level-2, 2 leve
 
 **Healing amounts at caster level 5, subject to normal cure spell target/rules:** cure light **1d8+5**, cure moderate **2d8+5**, cure serious **3d8+5**. Across 5 healing doses, expected healing ~**68 HP**, if every dose has a legal target and no overheal. Slots are **not** an extra reserve of free bottled magic.
 
-### Alchemical nonspell supplies (proposed loadout, separate purchased/created items)
+### Alchemical nonspell supplies (approved encounter loadout, separate from spell preparations)
 - **Tanglefoot bags ×3**, usual PF1e item rules (do not confuse these with spells).
 - **Fungal stun vials ×2**, homebrew consumables already named by the DM; exact save/DC/effect **not supplied**. Set a reasonable *provisional* encounter rule only with DM approval before live use (e.g. Fort DC15 stagger 1 round; stun is stronger and should be separately vetted).
 - Antitoxin ×2, healer's kit, mixing tools, bandages, chalk, spare vials.
-- **Reinforced quick-access harness** (grants +3 armor bonus in this draft; 6 fast-access vial slots). **Potion drawing/action:** propose move action to draw unless already held; don't assume free retrieval or rapid use without a stated approved homebrew feature.
+- **Reinforced quick-access harness** (grants +3 armor bonus assumed in the working AC; 6 fast-access vial slots). **Potion drawing/action:** propose move action to draw unless already held; don't assume free retrieval or rapid use without a stated approved homebrew feature.
 - Offensive vial throw range: **propose 20-ft range increment**, max five increments, ranged touch +6; precise range pending DM confirmation. Spells with area effects should land at chosen point, using appropriate area rules rather than granting automatic touch-hit area coverage.
 - **No mana-restoration draught granted as starting inventory**, since slot recovery is being reserved for possible post-fight loot.
 
@@ -57,5 +57,5 @@ At druid 5 with Wisdom20: **4 level-0 preparations, 5 level-1, 3 level-2, 2 leve
 
 ## Remaining rulings / handoff
 - Concrete spell-to-potion preparation process, thrown-area spell targeting, use of 0th-level herbalism, potion retrieval, and fungal vial mechanics need a table ruling if used in play.
-- DM should explicitly accept this **delegated loadout** as Silverspoon's current possessions before documenting it as canonical inventory, and note if any items were spent earlier.
+- Confirm the approved loadout's current inventory, prepared doses and earlier expenditures before entering remaining quantities on the board or recording in-play inventory.
 - If the griffon/hippogryph ancestry already grants natural armor or other features, adjust AC and skills without erasing confirmed details.

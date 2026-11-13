@@ -1,5 +1,7 @@
 # The Hall of False Victories — DM-approved encounter plan (NOT yet played)
 
+> **Archived encounter design.** Veyra and Bastion were working names for Professor Tilly Widderspark and Professor Aldric Voss. Use the [current running sheet](nightvale-professors-running-sheet.md) and [startup checklist](nightvale-professors-startup.md) to run the encounter.
+
 **Approval:** DM approves the general encounter, room, two professors, and boss approach. Names Veyra/Bastion, exact abilities and statistics, and resource potion remain **proposals** unless separately confirmed. No battle outcome is canon.
 
 ## Scene Compass

@@ -25,7 +25,7 @@
 
 
 ## Three proposed headline treasures — 2026-11-07 (DM request, NOT YET APPROVED OR AWARDED)
-**Design objective:** a high-reward boss cache consistent with Ket's generous prior magic-item economy, while **not** awarding Veyra's or Bastion's wards. The following items are proposals only. More general resource recovery ideas above remain separate and are not automatically granted.
+**Design objective:** a high-reward boss cache consistent with Ket's generous prior magic-item economy, while **not** awarding Widderspark's or Voss's wards. The following items are proposals only. More general resource recovery ideas above remain separate and are not automatically granted.
 
 ### 1) The Phoenix's Favor — companion-only blessing
 **Appearance:** golden liquid with a tiny sleeping phoenix in a glass vessel, dissolving into luminous feathers upon use.
@@ -56,4 +56,4 @@ The DM explicitly **approves all three headline reward proposals and their state
 2. **Ring of Lesser Wonders**: reserves 3 of Ket's level-1 spell slots while equipped/attuned; unlocks at-will casting of one eligible personally accessible level-1 spell at its normal action cost; can change the selection only via 8 hours' uninterrupted reattunement; reserved slots become available again at normal preparation after removal, not immediately restored. No unlimited healing/restoration, resource creation, or instant defensive reaction loops. Magic Missile can be an eligible future choice only if learned and reduced to one 1d4+1 force missile per cast. Vanish likewise must first be legitimately learned. Silent Image/Floating Disk are suitable options. Shield and other repeating buffs require allowed-list review.
 3. **Last Chancellor's Sunmark**: nonmagical academic medallion, intended **1,800 gp actual resale proceeds** (rather than an appraisal that is halved upon sale); no hidden magical functions established.
 **Optional lower-complexity alternatives accepted for possible selection rather than automatically added treasure:** Lantern of Honest Shadows (+4 on checks recognizing visual illusions within 20 ft; no true seeing), Featherstep Brooch (wearer avoids fall damage while functioning; does not add fly speed), Archivist's Lens (+2 competence on Spellcraft checks to identify or understand magical devices; no charges).
-**Explicit restriction:** Ket does NOT acquire Veyra's Mirage Ward or Bastion's Bulwark Ward as loot by default. Acquisition method and placement of the three items are not yet established; no automatic ownership records.
+**Explicit restriction:** Ket does NOT acquire Widderspark's Mirage Ward or Voss's Bulwark Ward as loot by default. Acquisition method and placement of the three items are not yet established; no automatic ownership records.

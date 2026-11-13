@@ -23,7 +23,7 @@
 
 ## Newly clarified / outstanding
 - Olliander: Where is the **preserved brain**? What exact Chimera operation restores her? Did Antha actually erase memories or merely promise it?
-- Faculty: Who are the remaining professors and what are their schools, capabilities and loyalties? Name of peacock illusionist?
+- Faculty: Who are the remaining professors and what are their schools, capabilities and loyalties? See the [confirmed Nightvale professor profiles](characters/nightvale-professors.md) for the two remaining encounter opponents.
 - Cavalry: named commander, timetable, formation, tactics and exact composition beyond ~30 riders?
 - Chimera: ki costs to escape restraints; healing action/cost/per-target maximum; precise diagnostic ability; any other limits?
 - Hero Points: current Ket total, whether standard PF1e optional rules are used unchanged.
@@ -74,5 +74,5 @@
 - **Correction:** Illusion professor is a **pink flamingo-like griffoness**, not a peacock. The other planned professor (abjuration) is also a griffon. Both have 30-ft fly speed by Fantasia species rules; Ket has superior eagle-form flight.
 - Ket's slashing attacks are nonlethal thanks to **Blade of Mercy** (exact source mechanic pending), and he has Merciful Spell.
 - Before next faculty boss, **all three 3rd-level slots exhausted**; need remaining HP, ki, lower-level slots and Hero Point counts.
-- Boss encounter concept/room approved. Names Veyra/Bastion, exact homebrew abilities, and mana-potion details are proposed pending any final adjustments, not played canon.
-- If ally joins Ket, recalibrate two-enemy fight.
+- Boss encounter and professor identities approved. See the [startup checklist](encounters/nightvale-professors-startup.md) for the running mechanics and unresolved starting values.
+- Silverspoon has joined Ket. Verify her working combat stats and remaining approved supplies at initiative.

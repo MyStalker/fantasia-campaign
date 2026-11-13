@@ -34,7 +34,8 @@
 - **Olliander Regallia:** Original Nightvale headmistress; wounded and noncombatant during Clan Swiftclaw's desertion in the failed unification war; Antha preserved most of her brain and replaced it with Lavender's; body now comatose.
 - **Lavender:** Dark paladin devoted to Antha; their brain was placed in Olliander's body. Ket and Triumph removed Lavender's mind, now contained in Ket's magic sword. Gender of the original dark paladin not established.
 - **Sundance:** Gun-using enchantress and Nightvale professor with a Darwinistic outlook. Briefly taught Ket; he has defeated her. Beatrice's closest friend and former war comrade.
-- **Unnamed illusion professor:** Anthropomorphic peacock griffoness; not yet designed beyond these details.
+- **Professor Tilly Widderspark:** Pink, flamingo-like griffoness and illusion professor. [DM-only profile](nightvale-professors.md#professor-tilly-widderspark).
+- **Professor Aldric Voss:** Griffon abjuration professor. [DM-only profile](nightvale-professors.md#professor-aldric-voss).
 - **Triumph:** Companion whose powers Ket used to remove Lavender's mind.
 - **Clan Swiftclaw:** Olliander's clan, imprisoned for life after deserting a hopeless battle in the failed Cindaran unification war.
 
@@ -43,7 +44,7 @@
 - **Pumpkin:** Expected to return with a magic item capable of resolving the lack-of-lips obstacle; item and return not yet established as completed.
 
 ## New ally: Silverspoon
-- **Silverspoon:** Level-5 hippogryph herbalism druid, Int 7 / Dex 16 / Wis 20, 60-ft flight, basic ward identical to Ket's. Specialty is potions, healing, buffs and thrown impediments, NOT necessarily a nature-centered personality. [Encounter-ready working sheet](silverspoon-level-5-sheet.md). Other ability scores, spell and item quantities remain DM-delegated working build rather than past-history canon.
+- **Silverspoon:** Level-5 hippogryph herbalism druid, Int 7 / Dex 16 / Wis 20, 60-ft flight, basic ward identical to Ket's. Specialty is potions, healing, buffs and thrown impediments, NOT necessarily a nature-centered personality. [Encounter-ready working sheet](silverspoon-level-5-sheet.md). The DM approved her encounter loadout. Other ability scores and remaining quantities at initiative need confirmation.
 
 ## Silverspoon: confirmed character history (2026-11-11)
 - **Silverspoon:** Skyblood hippogryph heiress, secretly a love-feeding changeling substituted for the real Silverspoon at birth. Shining Diamond contact; Ket's devoted friend with benefits, **not his rival**. Her airship **Providence** is Ket's party's effective base. Family, Quill, Melody, and history: [full dossier](silverspoon.md).

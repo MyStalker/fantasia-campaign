@@ -51,8 +51,8 @@ Ket, newly level 5, and rallied students battle Antha-aligned professors and the
 
 ## Species and faculty corrections (DM-authoritative)
 - Fantasia's anthropomorphic **griffons have a fly speed of 30 feet**, with **Ket excluded** from this racial default (his eagle form flies at 80 feet per sheet).
-- **Illusion professor** is a **pink griffoness resembling a flamingo**, **not a peacock**. Her proposed name in the approved encounter plan is Veyra, but name is not established canon until played/affirmed.
-- **Abjuration professor** in approved planned showdown is also a **griffon**; the proposed name Bastion and crane-like visual detail remain design suggestions, not pre-established history.
+- **Professor Tilly Widderspark** is the illusion professor, a pink, flamingo-like griffoness.
+- **Professor Aldric Voss** is the griffon abjuration professor. The crane-like visual detail remains a design suggestion. See the [DM-only professor profiles](../characters/nightvale-professors.md) for their backgrounds and motivations.
 
 
 ## Cindaran ward culture — confirmed
