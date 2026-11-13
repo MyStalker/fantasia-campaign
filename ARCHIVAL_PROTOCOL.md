@@ -27,6 +27,8 @@ Append confirmed events in chronological order. Include identifiers such as **DM
 
 Do not write a session as having occurred until actual finalized posts have been supplied. Apply the [DM/Ket confirmation rules](RP_PROTOCOL.md#when-the-dm-provides-posts), including verbatim retention when an unambiguous Ket-only reply confirms an unchanged draft. Keep unsent drafts, discarded alternatives, raw SillyTavern output, simulations, and planned encounters out of campaign history.
 
+For a confirmed BATTLEBOARD exchange, record the handoff ID and covered event range with the chronicle entry. Use the ID to recover interrupted writes and avoid duplicate entries. Update the active checkpoint under the [shared BATTLEBOARD handoff protocol](BATTLEBOARD_PROTOCOL.md).
+
 ## Layer C: Persistent world canon
 
 Edit existing focused files within `characters/`, `canon/`, `history/`, `quests/`, `mechanics/`, and `encounters/` as appropriate. Record durable facts, updated relationships, timeline milestones, significant decisions, rule changes, NPC motivations, and open threads. Keep DM-only secrets labeled and separate from text intended for Portia.
