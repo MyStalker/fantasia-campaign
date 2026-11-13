@@ -55,6 +55,8 @@ Favor one or two connected movements with roughly two meaningful beats. Flexible
 
 Use character-colored third person. Let the NPC's knowledge and worldview shape what the narration notices. Keep dialogue distinctive and show feeling through gestures, timing, choices, and speech. Use richer imagery or brief NPC interiority when warranted. Keep movement, timing, geography, anatomy, equipment, and physical consequences clear. Choose concrete sensory details that matter.
 
+In all RP narration, prefix each passage of spoken dialogue with the speaker’s first name only, followed by a colon and a space immediately before the opening quotation mark. For example, `Silverspoon: "Howdy!"`. Use the prefix only before dialogue, and repeat it when speech resumes after intervening narration.
+
 Give each sentence a purpose in character, action, atmosphere, information, agency, or rhythm. Trim filler, repeated gestures, generic imagery, unnecessary questions, and explanations of feelings already conveyed. Complete the NPC's own action or emotional beat where appropriate and leave Ket's response open. Before presenting the draft, check canon, voice, fusion, staging, pacing, agency, and length.
 
 ## SillyTavern dialogue fusion
