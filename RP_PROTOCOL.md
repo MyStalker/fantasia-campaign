@@ -70,10 +70,10 @@ For live Fantasia Battleboard requests, use the Mystaria Local Test `portia_*` t
 
 When the DM says **Continue from BATTLEBOARD**:
 
-1. Retrieve the latest `encounters/BATTLEBOARD_HANDOFF.md` from this repository. Read it alongside the active campaign context, this prose standard, and relevant encounter and mechanics records. If the handoff is missing, stale, or for another combat, flag the gap and ask for the current confirmed handoff before narrating unresolved developments.
+1. Follow the [shared BATTLEBOARD handoff protocol](BATTLEBOARD_PROTOCOL.md). Retrieve the open handoff from `encounters/BATTLEBOARD_HANDOFF.md` and verify the encounter, board revision, and event range against the last confirmed checkpoint. Read it alongside the active campaign context, this prose standard, and relevant encounter and mechanics records. If the record cannot be verified, flag the gap before narrating unresolved developments.
 2. When available, read the current Portia board and use `portia_player_preview` to retrieve the current player-facing PNG. Keep hidden actors, notes, and other DM-only information out of the player-facing post and image.
 3. Prepare one finished player-facing RP draft. Use approximately one sentence for ordinary combat developments and up to five for a critical hit or devastating attack when warranted. Use adjudicated results, preserve Ket's agency, and stop at the next player decision.
-4. Archive the exchange only through the established DM confirmation process. Treat plans, simulations, and previews as provisional.
+4. Record the draft under its existing handoff ID. Apply the DM/Ket confirmation and archive the exchange before advancing the handoff checkpoint. Treat plans, simulations, and previews as provisional.
 
 ## Canon discipline
 
