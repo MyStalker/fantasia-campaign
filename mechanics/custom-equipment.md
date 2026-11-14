@@ -74,8 +74,9 @@ Wards are common among Cindaran griffons, part of their strong item-based magic 
 - **Special wards:** exceptionally effective against a narrow, specific damage type. Other designs exist, including superior versions without drawbacks.
 - **Solaris, a princess with failing health**, is established to possess one of Cindara's most powerful and sophisticated wards, compensating for her illness. Exact abilities and statistics unknown; do not invent them.
 - **DM-approved timing:** at the **start of each of the wearer's turns while active**, spend the ward's HP cost and renew its shield. Ward temporary HP **does not accumulate across turns**: the refreshed shield replaces the prior ward balance rather than adding to it.
+- **DM-approved activation correction (2026-11-14):** turning the ward **ON** as a swift action **immediately** spends the normal HP cost from real HP and creates its full rated shield that same instant. On the **next and each subsequent active turn start**, pay the same real HP cost again and refresh the shield to its full rated value (replace any remaining shield, never add/stack). No extra activation cost beyond the one immediate initial payment.
 - **DM-approved cost interaction:** the HP paid to power the ward **bypasses all ward protection** and directly reduces the user's real HP.
-- **Still unresolved:** first activation after the start-of-turn timing point, the exact treatment of other temporary HP sources, what happens if the user lacks sufficient HP to pay, and whether attunement itself forces a toggle.
+- **Still unresolved:** exact treatment of other temporary HP sources, what happens if the user lacks sufficient HP to pay, and whether attunement itself forces a toggle.
 
 
 ## Ward versus poison — DM-confirmed (2026-11-07)
