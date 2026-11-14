@@ -9,13 +9,13 @@
 | Handoff ID | `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` |
 | Status | **Pending** (DM only; no Portia RP draft or final post yet) |
 | Preceding confirmed handoff | None |
-| Board revision verified | **225** |
+| Board revision verified | **234** |
 | Event source | [Hall of False Victories combat ledger](nightvale-professors-combat-log.md) |
 | Coverage start cursor (exclusive) | START (beginning of encounter event log) |
-| Coverage end cursor (inclusive) | **HV-0017** |
-| Coverage | **HV-0001 through HV-0017** (all confirmed through Ket's Round 3 decision) |
+| Coverage end cursor (inclusive) | **HV-0027** |
+| Coverage | **HV-0001 through HV-0027** (all confirmed through Ket's Round 5 decision) |
 | Chronicle reference | None yet; await Portia RP draft, DM approval and exact sent/replied exchange |
-| Next meaningful player decision | **Ket (Sky), start of Round 3** |
+| Next meaningful player decision | **Ket (Sky), start of Round 5** |
 
 ### Confirmed event range in chronological order
 
@@ -40,7 +40,7 @@
 16. **HV-0016, Silverspoon R2:** Staying adjacent to Ket, administered Cure Moderate Wounds (standard); Battleboard **2d8=3+6, +5 =14** healed, raising Ket's real HP 55→69. Used her only Cure Moderate Wounds herbal dose.
 17. **HV-0017, Ket R3 start:** Silverspoon's turn ended and initiative advanced to Ket, Round 3. Active basic physical ward immediately paid its start-of-turn **4 real HP**, Ket 69→65, refreshing shield to **8/8** (replacing old balance). No R3 action has been spent. Silverspoon healing and ward refresh batched in one undoable change, revision225.
 
-### Confirmed live state at decision boundary — revision 225
+### Historical decision-boundary state — revision 225
 
 | Combatant | Position (square x,y,z ft) | Real HP | AC | Other |
 |---|---|---:|---:|---|
@@ -51,7 +51,7 @@
 
 Initiative order is **Ket 23 → Aldric 20 → Tilly 16 → Silverspoon 14**. The board is **Round 3, Ket's turn**, with no R3 player action taken. Terrain/background and teleporter circle coordinates reflect the DM's manual layout and must not be overwritten with old setup coordinates.
 
-### Player-facing observable event capsule (for Portia RP draft; DM reviews before sending)
+### Historical player-facing event capsule through R2 (superseded by current below)
 
 At the academy's raised dais, Ket was already protected by Silverspoon's barkskin, fire-resistance preparations, and his own magical Shield and physical ward. Aldric rose near Tilly and struck him with a magical force bolt, while Tilly multiplied into two illusory doubles; Silverspoon flew up and provided first aid. In Round 2 Ket sent three whip strikes at Aldric, but none landed. Aldric carefully cast another defensive Shield spell under threat, and Tilly answered with an illusion lance that dealt five points of force damage through Ket's physical ward. Silverspoon promptly administered a stronger curative, healing 14. As Round 3 begins, Ket's ward renews with its usual vitality cost; Ket has **65/71 real HP**, **8/8 physical shield**, and **6/7 ki**. **Ket chooses his next action.**
 
@@ -69,5 +69,40 @@ Do **not** include exact hidden faculty HP, unused abilities, secret tactics/mot
 
 - Last confirmed handoff: **none**.
 - Last confirmed inclusive event cursor: **START** (no previous event handoff yet).
-- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0017.
-- On **Continue from BATTLEBOARD**, verify revision/event range; create or reuse the one provisional Portia RP draft. Confirm only with the final DM/Ket exchange according to `BATTLEBOARD_PROTOCOL.md` and `RP_PROTOCOL.md`. Then archive and advance the confirmed cursor to HV-0017.
+- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0027.
+- On **Continue from BATTLEBOARD**, verify revision/event range; create or reuse the one provisional Portia RP draft. Confirm only with the final DM/Ket exchange according to `BATTLEBOARD_PROTOCOL.md` and `RP_PROTOCOL.md`. Then archive and advance the confirmed cursor to HV-0027.
+
+
+### Consolidated additional confirmed events — HV-0018 to HV-0027
+
+18. **HV-0018, Ket R3:** Two hits eliminated Tilly's two Mirror Image duplicates; third ki-powered hit missed, Ket ki6→5/7.
+19. **HV-0019, conduits:** Two active illusion conduits added West (8.5,5.5) and East (15.5,5.5); each AC15 hardness5 15HP, DC20 full-round Disable Device/Spellcraft deactivation. Both disabled ends Mirror Step and False Wounds.
+20. **HV-0020, Aldric R3 upkeep:** HP89→81, ward refreshed20/20; rev226.
+21. **HV-0021, Aldric R3:** Defensive targeted Dispel Magic concentration raw17 succeeded DC21; dispel raw14+5=19 vs DC16 removes Ket Shield, AC26→22, rev227.
+22. **HV-0022, Tilly R3:** Paid6 ward HP 73→67, refreshed ward14/14; Major Image crocodile spell cast, concentration required, rev228–229; DM-only nature of crocodile must never be revealed to Portia.
+23. **HV-0023, Silverspoon R3:** Tanglefoot bag ranged touch19+6=25 hit Tilly; Tilly Ref2+8=10 vs DC15 failed, glued/entangled. Bags3→2. Round4 Ket next, rev230.
+24. **HV-0024, Ket R4:** DM confirms Triumph sneak attack30, follow-up ki critical26, 56 total. First hit False Wounds −15 and Tilly physical ward −14, 1 real HP; second Aldric Ward Resonance −10 from his ward (20→10), 16 real HP to Tilly. Tilly 67→50; her ward 0/14. First-hit concentration raw d20=1 fails DC14, Major Image ends. Ket pays4 real HP for ward refresh 65→61 and 8/8; ki−1+1 Triumph restitution remains5/7; rev231.
+25. **HV-0025, Aldric R4:** Warding Line standard creates visible 20-ft barrier x10.5 y5.5–9.5 at z10, object ID a377c4c3-7088-4858-8495-d6b971bd1cc5 AC10 hardness5 HP20, blocks movement but fly over allowed; nominally lasts to end R6. Aldric no swift recharge because used Ward Resonance; HP81 ward10/20. Rev232.
+26. **HV-0026, Tilly R4:** Entangled concentration raw17 vs DC17 succeeds, final Mirror Image casting, d4=2+1=3 duplicates; pays6 ward upkeep50→44, shield14/14; still glued. Rev233.
+27. **HV-0027, Silverspoon R4:** Last Cure Light Wounds to adjacent Ket 1d8=7+5=12, effective heal10; Ket61→71/71. Cure Light Wounds0 left, Silverspoon50/50. Round5 Ket up, rev234.
+
+### Current state at Round 5 Ket decision — board revision 234
+
+| Combatant | Real HP | AC | Ward | Conditions and resources |
+|---|---:|---:|---|---|
+| Ket (Sky) | 71/71 | 22, touch17 | physical8/8 | Ki5/7; Barkskin and Resist fire10 active; Shield dispelled; griffon position (9.5,7.5,z10) |
+| Silverspoon | 50/50 | 16 | off | Cure Light0, Cure Moderate0, Cure Serious2, tanglefoot2; (8.5,7.5,z10) |
+| Aldric | 81/105 | 27 | physical10/20 | Shield spell active; Warding Line used1 of2, Ward Resonance used R4; (11.5,6.5,z10) |
+| Tilly | 44/85 | 19 | physical14/14 | Mirror Image three duplicates, glued/entangled, no Mirror Image castings; False Wounds one remaining; (12.5,7.5,z10) |
+
+Both conduit tokens active and undamaged (15/15). Warding Line standing with 20/20 HP, AC10 hardness5, can fly over, projected expiry after R6. Initiative Round5 Ket next, Aldric, Tilly, Silverspoon. No additional player action yet.
+
+### Current player-facing event capsule for Portia RP (DM reviewed)
+
+Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shimmer and recede when magic surges from the nearby conduits, and Aldric projects protective energy to absorb another portion. The crocodile disappears amid the blow. Aldric raises a 20-ft magical Warding Line that can be flown over (AC10, hardness5, 20HP); Tilly, still stuck in Silverspoon's tanglefoot compound, creates three new duplicates. Silverspoon gives Ket a final Cure Light Wounds and restores him to 71/71 HP. Explain observable conduit mechanics in this player-facing draft only as the DM explicitly requested: the two vulnerable magical fixtures help Tilly reposition and can reduce a hit by 15 while one remains active; destroying/deactivating both shuts down their associated magic. Do not reveal that the crocodile was an illusion, the exact hidden NPC hit points or protected resources, or other DM-only tactics. Ket must decide Round5.
+
+### Updated DM-only uncertainties
+
+- This is a **revision of the existing H001 pending handoff**, not a second H002. Neither a draft nor a sent exchange has been confirmed. The status remains Pending and checkpoint last confirmed START. The earlier R3 snapshot in this file is historical, not current.
+- Earlier token note text contains outdated 'current' numbers; current board token fields and conditions plus the chronological event log supersede those historical prose notes.
+- Tilly has not been relocated, and the current wall is a Battleboard object. When next resolving contested movement, verify exact 3D placement and landing.
