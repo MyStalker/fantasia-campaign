@@ -45,4 +45,27 @@ He swept a feathered arm out, indicating the fire all around.
 - Tilly and Aldric have confronted Sky and announced their identities. Tilly is elevated on a dais, Aldric on the floor ahead.
 - Sky requests peace, challenges their commitment to Antha's system of erased memories, and invokes Arrest's judgment.
 - **No combat yet.** No initiative-based act, attack, spell, damage, movement, or resource expenditure confirmed by this RP exchange. The Battleboard may hold prepared initiative but it is not narrated as having triggered combat.
-- A subsequent assistant RP draft is provisional until DM confirms it was sent.
+
+## DM sent (final) — The professors answer Sky’s peace appeal
+
+For once, Tilly had no clever answer ready. Her wings slowly folded, and the smile beneath her pink beak diminished.
+
+Tilly: "Well, goodness. And here I thought we were going to have a lovely little duel. You've gone and made it *philosophical*."
+
+Aldric: "Professor Widderspark." Aldric's voice cut across hers. She glanced toward him. His eyes hadn't left Sky.
+
+Aldric: "To answer your question," he began, Aldric: "no. I would not stand before Arrest and claim that everything done within these halls was just." Tilly's expression changed. She looked almost surprised to hear him say it.
+
+Aldric: "But neither will I accept that abandoning one's obligations makes a griffon righteous. I have made promises, young man. Some of them have cost me dearly." He surveyed the ruined hall, taking in the smoke and shattered wards with an expression that betrayed nothing. "You ask whether we know what we are fighting for. I do. The question is whether you understand what you are asking us to surrender." Tilly leaned forward slightly, studying Sky with newfound curiosity.
+
+Tilly: "So!" she ventured, recovering a little of her brightness. Tilly: "Are you offering us a way out, darling? Or just a particularly eloquent scolding?"
+
+## Portia replied — Sky challenges Aldric to face Tilly
+
+Sky gripped the handle of his whip. He looked at Aldric, his brow sullen.
+
+"Duty is something I do understand. And I'm sorry. A year ago, I lost everything. My family. My home. Every part of the life I had lived until that point. All I had left was my duty. And so I lived for my cause only."
+
+His hand shook as he looked down.
+
+"Living like that... hurt me. It hurt me deeper than any whip could. It wasn't until I met Solaris that I realized how deeply I had been wounded. That I deserved better. Breaking your duty is a grave thing to do. But you deserve it, professor. And if you don't think you do, don't tell that to me. Look Tilly in the eye and say that you aren't worth it.
