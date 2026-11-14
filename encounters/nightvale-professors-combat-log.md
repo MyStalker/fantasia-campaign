@@ -1,6 +1,6 @@
 # Hall of False Victories — confirmed combat-event ledger (DM-only)
 
-**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 224.  
+**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 225.  
 **Log policy:** Append only DM-approved events; distinguish setup and rules corrections from spent combat actions. This event log is the chronological source for the single consolidated `BATTLEBOARD_HANDOFF.md` entry at the next meaningful decision belonging to Ket. One pending consolidated handoff is maintained under ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`.
 
 | Event cursor | Stage | Confirmed mechanical event |
@@ -27,11 +27,13 @@
 
 | HV-0015 | Tilly R2 illusion lance | DM approved Tilly's illusion lance (ranged touch +8 vs Ket touch17, 15-ft range). Battleboard d20=**10** +8 = **18**, HIT. Damage 2d6=**2+3=5 magical force**, bypasses Ket's **physical** ward (shield remains 8/8). Ket real HP **60→55/71**. Tilly stays at (12.5,7.5,z10), real HP 73/85, ward 14/14, two mirror images. Tilly turn ends; next Silverspoon R2. Revision **224**. |
 
-## Verified live checkpoint (revision 224)
-- **Initiative:** Round 2, **Silverspoon** current, then Ket at Round 3.
-- **Ket:** (9.5,7.5,z10), **55/71** real HP, AC26 (touch17), physical ward ON **8/8 shield**, ki 6/7, Hero Points3, Shield/Barkskin/Resist Energy (fire10) active. Tilly's magic force 5 bypassed ward.
-- **Silverspoon:** (8.5,7.5,z10), 50/50 real HP, AC16, ward OFF, 0/8. One Cure Light Wounds, one Cure Moderate Wounds, two Cure Serious Wounds remaining. No R2 action yet.
-- **Aldric:** (11.5,6.5,z10), 89/105 real HP, AC27, physical ward ON **20/20 shield**; R2 Shield spell active.
-- **Tilly:** (12.5,7.5,z10), 73/85 real HP, AC19, physical ward ON **14/14 shield**, two mirror-image duplicates. R2 force attack resolved.
-- **Pending Silverspoon R2 proposal (NOT APPLIED):** Stay adjacent to Ket, administer her one Cure Moderate Wounds (2d8+5) to heal up to 16 missing HP, expending one level-2 herbal preparation. Her ward remains off. Once Silverspoon turn ends and Ket's R3 begins, Ket's active basic ward automatically costs 4 real HP and replaces physical shield to 8/8. Preview of turn advance validated at revision 224, without rolling healing or applying any changes.
-- **Handoff:** Existing pending ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` still covers HV-0001..HV-0010; new confirmed HV-0011..HV-0015 are held in this ledger for next Ket decision boundary. Do not make another handoff ID prematurely.
+| HV-0016 | Silverspoon R2 Cure Moderate Wounds | DM approved Silverspoon administering one Cure Moderate Wounds preparation from adjacent position (8.5,7.5,z10) to Ket (9.5,7.5,z10) as standard action; no movement. Battleboard dice **2d8=3+6, +5 = 14** healing, below Ket's 16 missing HP, so effective heal 14. Ket real HP **55→69/71**. Silverspoon's level-2 Cure Moderate remaining **1→0**, own HP50/50, ward off. |
+| HV-0017 | Ket R3 start-of-turn physical ward refresh | Silverspoon's R2 turn ended and initiative advanced to Ket, Round 3. Ket's active physical ward automatically paid **4 real HP** (**69→65/71**) and refreshed to full **8/8 physical shield**, replacing rather than stacking. Ket remains at (9.5,7.5,z10), AC26, ki6/7. No R3 player action taken. Silverspoon healing and Ket upkeep were applied in **one undoable Battleboard change, revision 225**. |
+
+## Verified live checkpoint (revision 225)
+- **Initiative:** Round 3, **Ket (Sky)** currently to act; Aldric, Tilly, Silverspoon next, in that order. No R3 PC action taken.
+- **Ket:** (9.5,7.5,z10), **65/71 real HP**, AC26 (touch17), physical ward ON **8/8 shield** after R3 refresh, **6/7 ki**, Hero Points 3/3. Active Shield (+4 AC), Barkskin (+1 net AC), Resist Energy (fire10). R2 three whip attacks all missed Aldric and one ki was spent.
+- **Silverspoon:** (8.5,7.5,z10), **50/50 real HP**, AC16, ward OFF, 0/8 shield. R2 Cure Moderate healing **14**, her only Cure Moderate now expended; Cure Light **1**, Cure Serious **2** left. Precombat Barkskin/Resist Energy both already expended. No other resource changes.
+- **Aldric:** (11.5,6.5,z10), **89/105 real HP**, AC27 from successful R2 defensive Shield spell, physical ward ON **20/20 shield**. Next ward upkeep when his R3 turn starts, not yet charged.
+- **Tilly:** (12.5,7.5,z10), **73/85 real HP**, AC19, physical ward ON **14/14 shield**, Mirror Image **2 duplicates**. Next ward upkeep when her R3 turn starts, not yet charged.
+- **Next player decision:** Ket (Sky), start of R3. Publish/update the **existing pending** consolidated handoff ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` to include **HV-0001 through HV-0017** as a single continuous range, pending RP confirmation.
