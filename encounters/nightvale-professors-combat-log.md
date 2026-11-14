@@ -1,6 +1,6 @@
 # Hall of False Victories — confirmed combat-event ledger (DM-only)
 
-**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 221.  
+**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 223.  
 **Log policy:** Append only DM-approved events; distinguish setup and rules corrections from spent combat actions. This event log is the chronological source for the single consolidated `BATTLEBOARD_HANDOFF.md` entry at the next meaningful decision belonging to Ket. One pending consolidated handoff is maintained under ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`.
 
 | Event cursor | Stage | Confirmed mechanical event |
@@ -22,10 +22,14 @@
 | HV-0011 | Ket R2 (Portia-declared, DM confirmed) | Three whip attack totals **15,22,15** against Aldric AC23, all miss. One ki extra attack spent (7→**6/7 ki**), no damage or ward absorption. Ket remains at (9.5,7.5,z10), HP60/71, physical shield 8/8. Full attack expended; no movement. End of player turn movement trails cleared. |
 | HV-0012 | Aldric R2 automatic ward upkeep | On advancing to Aldric's turn start, physical Bulwark ward automatically spent **8 real HP** (97→**89/105**) to refresh existing shield to **20/20** (replaces, does not stack). Aldric's R2 standard/move/swift actions remain unspent; next action awaits DM approval. Board revision **221**. |
 
-## Verified live checkpoint (revision 221)
-- **Initiative:** Round 2; **Aldric** current, then Tilly, Silverspoon; Ket next in R3.
-- **Ket:** (9.5,7.5,z10), real HP **60/71**, AC26 (touch17), physical ward ON **8/8 shield**, **6/7 ki**, Hero Points3, Shield/Barkskin/Resist Energy fire10 active; R2 whip attack (15,22,15) all missed Aldric AC23.
-- **Silverspoon:** (8.5,7.5,z10), HP50/50, AC16, ward off 0/8; one Cure Light Wounds remains.
-- **Aldric:** (11.5,6.5,z10), **89/105** real HP, AC23, physical ward ON **20/20 shield** after R2 upkeep. R2 NPC actions not yet taken.
-- **Tilly:** (12.5,7.5,z10), **79/85** real HP, AC19, physical ward ON **14/14 shield**; Mirror Image **2 duplicates**.
-- **Handoff:** Existing pending ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` covers through HV-0010; the new ledger events await reconciliation at Ket's next decision, retaining the same ID until confirmed (avoid duplicate handoff).
+| HV-0013 | Aldric R2 Shield defensively | Ket threatens Aldric at 10 ft. Cast *Shield* defensively (concentration DC **17**, Battleboard raw d20 **17** + CL5 + casting ability, succeeds regardless of exact casting modifier). No AoO. One of two Shield castings expended; Shield +4 AC for 5 minutes, Aldric AC **23→27**. Stayed (11.5,6.5,z10); his R2 ward upkeep had already been applied and was **not** repeated. Turn complete; Tilly next. Revision **222**. |
+| HV-0014 | Tilly R2 mandatory ward upkeep | At start of Tilly R2, active Mirage ward cost **6 real HP**, reducing Tilly **79→73/85**, and refreshed her physical shield **14/14** (no stacking). Tilly still has 2 Mirror Image duplicates. Her R2 actions remain unspent. Board revision **223**. |
+
+## Verified live checkpoint (revision 223)
+- **Initiative:** Round 2, **Tilly Widderspark** now acts. Silverspoon then finishes R2; Ket next in R3.
+- **Ket:** (9.5,7.5,z10), 60/71 real HP, AC26 (touch17), physical ward ON shield 8/8, ki 6/7, *Shield*, Barkskin, Resist Energy fire10 active.
+- **Silverspoon:** (8.5,7.5,z10), 50/50 real HP, AC16, ward OFF, 0/8.
+- **Aldric:** (11.5,6.5,z10), 89/105 real HP, **AC27** (+4 Shield spell active), Bulwark physical ward ON 20/20 shield, one Shield casting left. Completed R2 standard action casting defensively.
+- **Tilly:** (12.5,7.5,z10), **73/85** real HP, AC19, Mirage physical ward ON **14/14 shield**, two Mirror Image duplicates. Turn-start upkeep applied, other R2 actions still unspent.
+- **Pending proposal (NOT APPLIED):** Tilly attacks Ket with illusion lance ranged touch +8 against touch AC17 from 15 ft, 2d6 force. No movement. Needs DM approval. Do not treat it as a confirmed event yet.
+- **Handoff:** Existing pending H001 through HV-0010 remains; events HV-0011..HV-0014 retained for next player decision boundary.
