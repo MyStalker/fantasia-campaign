@@ -9,11 +9,11 @@
 | Handoff ID | `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` |
 | Status | **Pending** (DM only; no Portia RP draft or final post yet) |
 | Preceding confirmed handoff | None |
-| Board revision verified | **219** |
+| Board revision verified | **220** |
 | Event source | [Hall of False Victories combat ledger](nightvale-professors-combat-log.md) |
 | Coverage start cursor (exclusive) | START (beginning of encounter event log) |
-| Coverage end cursor (inclusive) | **HV-0009** |
-| Coverage | **HV-0001 through HV-0009** (through Ket's R2 decision and retroactive ward rule correction) |
+| Coverage end cursor (inclusive) | **HV-0010** |
+| Coverage | **HV-0001 through HV-0010** (including physical ward attunement confirmation at Ket's R2 decision) |
 | Chronicle reference | None yet; await Portia RP draft, DM approval and exact sent/replied exchange |
 | Next meaningful player decision | **Ket (Sky), start of Round 2** |
 
@@ -30,11 +30,13 @@
 
 9. **HV-0009 (retroactive ward correction):** On R1, Ket activated his ward with a swift action, immediately paying 4 real HP for 8 shield HP; on R2 turn start he paid another 4 and refreshed to 8. Aldric R1 activation immediately cost 8 real HP for 20 shield HP; Tilly R1 activation immediately cost 6 real HP for 14 shield HP. Silverspoon's ward remains off. Ket's R1 force bolt 10 damage stays against real HP *provisionally*, because his ward attunement is unknown; Silverspoon's +7 healing then applies. Current values Ket 60/71, Aldric 97/105, Tilly 79/85, Silverspoon 50/50. Board rev219; this overrides earlier zero-shield-at-activation entries.
 
-### Confirmed live state at decision boundary — revision 219
+10. **HV-0010, DM attunement confirmation:** Ket's ward is confirmed **physical**, not magical. Aldric's R1 magical force bolt bypassed the ward, applying 10 direct real HP damage as already recorded. No further HP/shield change: Ket **60/71 real HP**, **8/8 physical shield**, AC26. Board revision 220.
+
+### Confirmed live state at decision boundary — revision 220
 
 | Combatant | Position (square x,y,z ft) | Real HP | AC | Other |
 |---|---|---:|---:|---|
-| **Ket (Sky)** | (9.5,7.5,10) | **60/71** | **26**; touch17 | Griffon, Medium. Ward **ON**, **8/8 shield HP**, attunement **UNVERIFIED**. R1 activation 4 real HP; R2 start refresh 4 more real HP. Previous force damage remains direct real-HP provisionally. Barkskin, Resist Energy (fire10), Shield active. Ki7, Hero Points3, two level-3 slots available; other lower slots unverified. |
+| **Ket (Sky)** | (9.5,7.5,10) | **60/71** | **26**; touch17 | Griffon, Medium. Ward **ON**, **8/8 shield HP**, attunement **PHYSICAL (confirmed)**. R1 activation 4 real HP; R2 start refresh 4 more real HP. Aldric's magical force damage bypassed ward, directly affecting real HP. Barkskin, Resist Energy (fire10), Shield active. Ki7, Hero Points3, two level-3 slots available; other lower slots unverified. |
 | **Silverspoon** | (8.5,7.5,10) | **50/50** | **16** | Basic ward **OFF**, 0 shield HP. Remaining Cure Light Wounds **1**; Cure Moderate **1**, Cure Serious **2**; Barkskin and Resist Energy **0**. Other approved preparations remain except where logged. |
 | **Aldric Voss** | (11.5,6.5,10) | **97/105** | **23** | Physical ward **ON**, **20/20 shield HP** immediately from R1 activation costing 8 real HP; R2 upkeep not yet paid. |
 | **Tilly Widderspark** | (12.5,7.5,10) | **79/85** | **19** | Physical ward **ON**, **14/14 shield HP** immediately from R1 activation costing 6 real HP; R2 upkeep not yet paid. Mirror Image **2 duplicates**, 1 casting left. |
@@ -51,7 +53,7 @@ Do **not** include exact hidden faculty HP, unused abilities, secret tactics/mot
 
 - No illusion conduits, cover obstacles or upper lanes have been added to the live board during this event range; do not treat design notes for those as live tokens. Ceiling reference 50 ft.
 - **Immediate activation ruling:** toggle ON spends real HP and generates full shield that same instant. Each subsequent own active turn start pays again and refreshes to full, replacing leftover shield. Ket R1 activated and R2 start refreshed; professors R1 activated but have not yet begun R2; Silverspoon remains off.
-- **Ket attunement remains unresolved:** Aldric's magical force bolt currently counted against real HP; if Ket's ward was magical/energy-attuned, revise R1 ward interception and capped Silverspoon healing under the SAME pending handoff. Other lower slots, Silverspoon mechanics/attunement and Nightowl armor detail still uncertain. Do not invent expenditures.
+- **Ket attunement RESOLVED:** ward protects against physical damage; Aldric's magical force bolt correctly bypassed it and damaged real HP. No reallocation of damage or healing is needed. Other lower slots, Silverspoon mechanics/attunement and Nightowl armor detail still uncertain. Do not invent expenditures.
 - Tilly's mirror images are active; check for image interception on relevant attacks. Keep exact remaining hidden faculty ability uses out of player-facing text.
 - **No Portia RP draft or Ket reply has been confirmed at this boundary.** Pending handoff must retain its ID and inclusive ending cursor until archive confirmation; on a changed board reconcile under the **same ID**, never duplicate event coverage.
 
@@ -59,5 +61,5 @@ Do **not** include exact hidden faculty HP, unused abilities, secret tactics/mot
 
 - Last confirmed handoff: **none**.
 - Last confirmed inclusive event cursor: **START** (no previous event handoff yet).
-- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0009.
-- On **Continue from BATTLEBOARD**, verify revision/event range; create or reuse the one provisional Portia RP draft. Confirm only with the final DM/Ket exchange according to `BATTLEBOARD_PROTOCOL.md` and `RP_PROTOCOL.md`. Then archive and advance the confirmed cursor to HV-0009.
+- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0010.
+- On **Continue from BATTLEBOARD**, verify revision/event range; create or reuse the one provisional Portia RP draft. Confirm only with the final DM/Ket exchange according to `BATTLEBOARD_PROTOCOL.md` and `RP_PROTOCOL.md`. Then archive and advance the confirmed cursor to HV-0010.
