@@ -2,6 +2,16 @@
 
 BATTLEBOARD resolves Fantasia combat with the DM and keeps one board per encounter. Between player decisions, report brief mechanical results and accumulate DM-adjudicated events. When those actions are resolved and the next meaningful decision belongs to Ket, publish **one consolidated handoff** for the DM. Include everything newly resolved through that decision boundary, including the end of combat when applicable. Portia RP writes one player-facing draft from it. The DM reviews and sends the final post.
 
+## One-approval live combat cadence
+
+The DM approves each NPC turn **once**, not twice. A request to "proceed" without a pending proposal is not a separate prerequisite: after reporting a completed NPC turn, immediately include the **next eligible NPC's proposal and preview findings** in the same response whenever no player decision or unresolved ruling intervenes. The DM's next explicit "Approved" authorizes that specific proposed turn. Do not ask both "shall I prepare the next turn?" and "shall I execute it?"
+
+- On an approved turn, reread board/DM state when needed; use `portia_run_combat_turn` for one undoable movement + optional attack + damage + initiative advancement where supported. Verify the applied revision once and report decisive rolls, damage, remaining HP, conditions, and next actor. Don't ask again after approval unless a materially changed outcome, reaction, or DM ruling requires renewed consent.
+- For turns with a meaningful unresolved PC choice, pause rather than auto-act. Ket/Sky's actions always belong to Portia. When the next turn is Ket's, report the decision boundary and persist the consolidated handoff; do not invent his next action.
+- Keep routine results brief. Only render or attach a Battleboard PNG when the DM asks for one, or when a visual preview materially affects tactical consent. Don't generate screenshots or do unrelated GitHub reads during every ordinary turn.
+- Continue the encounter-scoped ordered mechanical-event ledger as events are confirmed and keep the single consolidated `BATTLEBOARD_HANDOFF.md` checkpoint at the player's next decision. Avoid unnecessary duplicate board reads or GitHub writes while preserving verification and durable event coverage.
+- These cadence optimizations never bypass explicit DM approval of an unapproved action, a necessary player reaction, or bulk deletion/recovery safety previews.
+
 ## Encounter startup
 
 For the Hall of False Victories, follow the [Nightvale startup checklist](encounters/nightvale-professors-startup.md) to load the four combatants and reconcile current resources with the DM before initiative.
