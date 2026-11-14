@@ -2,14 +2,14 @@
 
 **Campaign:** Fantasia, Portia's solo Pathfinder First Edition game.
 **Chronicle pointer:** [First confrontation in the abjuration hall](history/rp-nightvale-abjuration-first-confrontation.md), following [Silverspoon's infirmary reunion](history/rp-nightvale-infirmary-silverspoon.md).
-**Last verified DM post sent:** The DM supplied a canonical opening under `[cannon]`: Sky and Silverspoon entered the smoke-filled, battered abjuration wing, passed exhausted wall wards, Silverspoon joked about a hole in the wall, and Tilly Widderspark dramatically introduced herself and Professor Aldric Voss. Tilly asked, "Ready to dance~?"
-**Last verified Portia reply:** Sky pleaded not to fight and asked whether erasing children's minds was worth it and whether they could face Arrest's judgment proudly.
+**Last verified DM post sent:** [The professors answer Sky’s peace appeal](history/rp-nightvale-abjuration-first-confrontation.md#dm-sent-final--the-professors-answer-skys-peace-appeal). Aldric conceded that he could not call everything done in the hall just, but held to his promises. Tilly asked whether Sky was offering them a way out.
+**Last verified Portia reply:** Sky described losing his family and home, living for duty alone, and realizing after meeting Solaris that he deserved better. He asked Aldric to look Tilly in the eye and say he was not worth the same consideration.
 
 ## Current scene and stakes
 
 - **Location:** Nightvale Academy abjuration hall, the prepared Hall of False Victories. The wing is part of a tree; fire and smoke have affected classrooms, defensive wall wards have been exhausted, and battle scars are extensive.
 - **Present:** Sky/Ket in phoenix-like medium griffon form, Silverspoon, illusion professor Tilly Widderspark (on a ten-foot-high dais), and abjuration professor Aldric Voss (on floor closer to the visitors).
-- **Latest exchange:** Tilly gave an extravagant introduction and made jokes at Aldric's expense; Aldric said only his name. Sky appealed to the professors' consciences and invited a nonviolent resolution.
+- **Latest exchange:** Sky grips his whip as he answers Aldric’s defense of duty with his own experience and asks Aldric to face Tilly.
 - **Immediate response boundary:** Professors may respond in their established voices to Sky's plea; maintain the opportunity for negotiation. No attack or action has yet been established in confirmed RP. Do not force combat.
 - **DM-only:** Tilly's research freedom and Aldric's debt of honor to Antha are established motivations, but not necessarily known by Sky. Do not disclose hidden information prematurely.
 - **Others:** Beatrice and the infirmary students are not here. Solaris and Tempest were last reported delaying scouts; Bigwig/Ruschef/Nihal availability remains unknown.
@@ -22,14 +22,14 @@
 
 ## Latest actual Portia reply (verbatim)
 
-> The phoenix was undaunted by the illusionist's display. He locked both of them in his steely gaze. No matter what wars they had fought in, he knew he'd seen every bit as much horror as either of them.
+> Sky gripped the handle of his whip. He looked at Aldric, his brow sullen.
 >
-> "I don't want to fight you at all," Sky pleaded, his voice edged with pain. "Do you even know what you're fighting for?"
+> "Duty is something I do understand. And I'm sorry. A year ago, I lost everything. My family. My home. Every part of the life I had lived until that point. All I had left was my duty. And so I lived for my cause only."
 >
-> He swept a feathered arm out, indicating the fire all around.
+> His hand shook as he looked down.
 >
-> "Is erasing the minds of thousands of children worth fighting so hard for? When you go to Arrest's web, can you look Her in the eye proud of the life you've lived? The decisions you've made?"
+> "Living like that... hurt me. It hurt me deeper than any whip could. It wasn't until I met Solaris that I realized how deeply I had been wounded. That I deserved better. Breaking your duty is a grave thing to do. But you deserve it, professor. And if you don't think you do, don't tell that to me. Look Tilly in the eye and say that you aren't worth it.
 
 ## Next response boundary
 
-Present a **provisional** faculty reply to this moral appeal, not a resolved surrender or forced battle, and stop for Sky's decision. Subsequent Battleboard handoffs are to be reconciled with the RP confirmation protocol. Preserve only confirmed sent text in the archive.
+Present a **provisional** reply to Sky’s request that Aldric meet Tilly’s eye. Keep negotiation open and stop for Sky’s decision. Subsequent Battleboard handoffs are to be reconciled with the RP confirmation protocol. Preserve only confirmed sent text in the archive.
