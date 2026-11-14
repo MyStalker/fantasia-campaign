@@ -1,6 +1,6 @@
 # Hall of False Victories — confirmed combat-event ledger (DM-only)
 
-**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 220.  
+**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 221.  
 **Log policy:** Append only DM-approved events; distinguish setup and rules corrections from spent combat actions. This event log is the chronological source for the single consolidated `BATTLEBOARD_HANDOFF.md` entry at the next meaningful decision belonging to Ket. One pending consolidated handoff is maintained under ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`.
 
 | Event cursor | Stage | Confirmed mechanical event |
@@ -19,12 +19,13 @@
 
 | HV-0010 | DM confirmation of Ket ward attunement | DM definitively confirms Ket's active basic ward is attuned to **PHYSICAL damage**. Aldric's R1 force bolt was magical force, bypassed that ward and dealt 10 damage directly to real HP; the R1 cure and R2 start refresh calculations were already correct. Ket remains **60/71 real HP with 8/8 physical ward shield**, AC26, no new actions or expenditures. Battleboard revision **220**. |
 
-## Verified live checkpoint (revision 220)
-- **Initiative:** Round 2, current turn **Ket (Sky)**. Ket 23; Aldric 20; Tilly 16; Silverspoon 14.
-- **Ket:** (9.5,7.5,z10), **60/71 REAL HP**, **AC26 (touch17)**, basic ward **ON**, **8/8 shield HP**, **attunement PHYSICAL (DM confirmed)**. Spent 4 real HP on R1 activation and another 4 at R2 start; Aldric's magical force bolt bypassed his physical ward and damaged real HP; final adjudication confirmed. Active spells: Barkskin (CL5; +1 net AC), Resist Energy (fire10, CL5), Shield (CL5; +4 AC). Ki7, Hero Points3; two level-3 slots available; one level-1 Shield preparation expended, other lower slots unverified.
-- **Silverspoon:** (8.5,7.5,z10), **50/50 REAL HP, AC16**, ward **OFF**, **0/8 shield HP**. Precombat Barkskin and Resist Energy used; R1 Cure Light Wounds x1 used, one cure-light dose remains. Other loadout unchanged.
-- **Aldric:** (11.5,6.5,z10), **97/105 REAL HP, AC23**, physical Bulwark ward **ON**, **20/20 shield HP** from immediate R1 activation; start-of-R2-turn upkeep **not yet paid**.
-- **Tilly:** (12.5,7.5,z10), **79/85 REAL HP, AC19**, physical Mirage ward **ON**, **14/14 shield HP** from immediate R1 activation; start-of-R2-turn upkeep **not yet paid**. Mirror Image **two duplicates**, one of two castings remains; CL5.
-- **Attunement resolved:** Ket's physical ward cannot absorb Aldric's magical force bolt; final real HP is 60/71, with physical shield 8/8.
-- **Other unknowns:** Ket lower-level slots apart from spent Shield, Silverspoon ward attunement, unconfirmed conduits/cover/upper lanes.
-- **Handoff:** at Ket R2 decision, update the existing pending `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` to cover **HV-0001 through HV-0010**, ending cursor **HV-0010**, at board revision 220. No confirmed Portia RP post yet.
+| HV-0011 | Ket R2 (Portia-declared, DM confirmed) | Three whip attack totals **15,22,15** against Aldric AC23, all miss. One ki extra attack spent (7→**6/7 ki**), no damage or ward absorption. Ket remains at (9.5,7.5,z10), HP60/71, physical shield 8/8. Full attack expended; no movement. End of player turn movement trails cleared. |
+| HV-0012 | Aldric R2 automatic ward upkeep | On advancing to Aldric's turn start, physical Bulwark ward automatically spent **8 real HP** (97→**89/105**) to refresh existing shield to **20/20** (replaces, does not stack). Aldric's R2 standard/move/swift actions remain unspent; next action awaits DM approval. Board revision **221**. |
+
+## Verified live checkpoint (revision 221)
+- **Initiative:** Round 2; **Aldric** current, then Tilly, Silverspoon; Ket next in R3.
+- **Ket:** (9.5,7.5,z10), real HP **60/71**, AC26 (touch17), physical ward ON **8/8 shield**, **6/7 ki**, Hero Points3, Shield/Barkskin/Resist Energy fire10 active; R2 whip attack (15,22,15) all missed Aldric AC23.
+- **Silverspoon:** (8.5,7.5,z10), HP50/50, AC16, ward off 0/8; one Cure Light Wounds remains.
+- **Aldric:** (11.5,6.5,z10), **89/105** real HP, AC23, physical ward ON **20/20 shield** after R2 upkeep. R2 NPC actions not yet taken.
+- **Tilly:** (12.5,7.5,z10), **79/85** real HP, AC19, physical ward ON **14/14 shield**; Mirror Image **2 duplicates**.
+- **Handoff:** Existing pending ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` covers through HV-0010; the new ledger events await reconciliation at Ket's next decision, retaining the same ID until confirmed (avoid duplicate handoff).
