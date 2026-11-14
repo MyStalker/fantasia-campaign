@@ -1,6 +1,6 @@
 # Hall of False Victories — confirmed combat-event ledger (DM-only)
 
-**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 225.  
+**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 226.  
 **Log policy:** Append only DM-approved events; distinguish setup and rules corrections from spent combat actions. This event log is the chronological source for the single consolidated `BATTLEBOARD_HANDOFF.md` entry at the next meaningful decision belonging to Ket. One pending consolidated handoff is maintained under ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`.
 
 | Event cursor | Stage | Confirmed mechanical event |
@@ -30,10 +30,15 @@
 | HV-0016 | Silverspoon R2 Cure Moderate Wounds | DM approved Silverspoon administering one Cure Moderate Wounds preparation from adjacent position (8.5,7.5,z10) to Ket (9.5,7.5,z10) as standard action; no movement. Battleboard dice **2d8=3+6, +5 = 14** healing, below Ket's 16 missing HP, so effective heal 14. Ket real HP **55→69/71**. Silverspoon's level-2 Cure Moderate remaining **1→0**, own HP50/50, ward off. |
 | HV-0017 | Ket R3 start-of-turn physical ward refresh | Silverspoon's R2 turn ended and initiative advanced to Ket, Round 3. Ket's active physical ward automatically paid **4 real HP** (**69→65/71**) and refreshed to full **8/8 physical shield**, replacing rather than stacking. Ket remains at (9.5,7.5,z10), AC26, ki6/7. No R3 player action taken. Silverspoon healing and Ket upkeep were applied in **one undoable Battleboard change, revision 225**. |
 
-## Verified live checkpoint (revision 225)
-- **Initiative:** Round 3, **Ket (Sky)** currently to act; Aldric, Tilly, Silverspoon next, in that order. No R3 PC action taken.
-- **Ket:** (9.5,7.5,z10), **65/71 real HP**, AC26 (touch17), physical ward ON **8/8 shield** after R3 refresh, **6/7 ki**, Hero Points 3/3. Active Shield (+4 AC), Barkskin (+1 net AC), Resist Energy (fire10). R2 three whip attacks all missed Aldric and one ki was spent.
-- **Silverspoon:** (8.5,7.5,z10), **50/50 real HP**, AC16, ward OFF, 0/8 shield. R2 Cure Moderate healing **14**, her only Cure Moderate now expended; Cure Light **1**, Cure Serious **2** left. Precombat Barkskin/Resist Energy both already expended. No other resource changes.
-- **Aldric:** (11.5,6.5,z10), **89/105 real HP**, AC27 from successful R2 defensive Shield spell, physical ward ON **20/20 shield**. Next ward upkeep when his R3 turn starts, not yet charged.
-- **Tilly:** (12.5,7.5,z10), **73/85 real HP**, AC19, physical ward ON **14/14 shield**, Mirror Image **2 duplicates**. Next ward upkeep when her R3 turn starts, not yet charged.
-- **Next player decision:** Ket (Sky), start of R3. Publish/update the **existing pending** consolidated handoff ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` to include **HV-0001 through HV-0017** as a single continuous range, pending RP confirmation.
+| HV-0018 | Ket R3 full whip attack | DM declared Ket's first two whip attacks against Tilly each struck and destroyed one of her two active Mirror Image duplicates. **Both duplicates removed**, leaving 0; Tilly suffers no HP damage and her physical ward remains 14/14 shield. Ket's third attack was an additional ki-powered attack and missed: **ki 6→5/7**. No movement or HP adjustments; Ket ended turn. No attack rolls supplied for the first two beyond the DM's confirmed outcomes; do not invent their dice. |
+| HV-0019 | DM placement of illusion conduits | DM explicitly requested exactly two conduit object tokens at the right size and their appropriate locations in the Hall of False Victories. Based on the encounter's left/right-dais design, placed **Illusion Conduit (West)** token `b2c01dcc-ddbc-4d1d-bdb9-2a8645115f7a` at **(8.5,5.5,z0)** and **Illusion Conduit (East)** token `43e6a1cf-0ed3-45c1-84c5-c5beb1b8304c` at **(15.5,5.5,z0)**. Each one 5-ft square (footprint 1x1), visible object, AC15, hardness5, HP15/15, active; disable by full-round Disable Device or Spellcraft DC20. Coordinates were chosen from left/right layout; no canonical exact coordinates were supplied. Preserve existing dais, teleport circles, background, and other terrain. |
+| HV-0020 | Aldric R3 turn-start upkeep | Ket ended R3; combat initiative advanced to Aldric R3. Active Bulwark physical ward consumed **8 real HP** (Aldric **89→81/105**) and refreshed to **20/20 shield HP**, replacing nonstacking. Aldric's AC remains27 while his Shield spell lasts; no R3 standard/move/swift action taken. All these changes and the two conduit placements were **one undoable board edit at revision226**. |
+
+## Verified live checkpoint (revision 226)
+- **Initiative:** Round3, **Aldric current**. Next Tilly, Silverspoon; Ket in R4.
+- **Ket:** (9.5,7.5,z10), **65/71 real HP**, AC26 (touch17), physical ward active **8/8 shield**, **ki5/7**; R3 two attacks removed Tilly's Mirror Image duplicates and third ki attack missed.
+- **Silverspoon:** (8.5,7.5,z10), HP50/50 AC16, ward off; one Cure Light Wounds and two Cure Serious Wounds remain.
+- **Tilly:** (12.5,7.5,z10), **73/85 real HP**, AC19, physical ward active **14/14 shield**, **0 Mirror Image duplicates**, 1 Mirror Image casting left. No R3 upkeep yet.
+- **Aldric:** (11.5,6.5,z10), **81/105 real HP**, AC27 (Shield spell active), physical ward active **20/20 shield**; R3 automatic upkeep paid, his other R3 actions unspent.
+- **Conduits:** active West `b2c01dcc-ddbc-4d1d-bdb9-2a8645115f7a` at (8.5,5.5,z0), East `43e6a1cf-0ed3-45c1-84c5-c5beb1b8304c` at (15.5,5.5,z0), both 1×1 squares, AC15 hardness5 HP15/15, player-visible objects; chosen side positions not an explicit previous coordinate ruling. Both disabling removes Tilly's Mirror Step and False Wounds access.
+- **Handoff:** existing pending `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` covers through HV-0017; preserve same ID for future reconciliation, don't prematurely confirm or create duplicate handoff. HV-0018..HV-0020 confirmed in ledger.
