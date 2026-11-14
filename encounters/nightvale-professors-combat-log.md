@@ -1,6 +1,6 @@
 # Hall of False Victories — confirmed combat-event ledger (DM-only)
 
-**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 223.  
+**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 224.  
 **Log policy:** Append only DM-approved events; distinguish setup and rules corrections from spent combat actions. This event log is the chronological source for the single consolidated `BATTLEBOARD_HANDOFF.md` entry at the next meaningful decision belonging to Ket. One pending consolidated handoff is maintained under ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`.
 
 | Event cursor | Stage | Confirmed mechanical event |
@@ -25,11 +25,13 @@
 | HV-0013 | Aldric R2 Shield defensively | Ket threatens Aldric at 10 ft. Cast *Shield* defensively (concentration DC **17**, Battleboard raw d20 **17** + CL5 + casting ability, succeeds regardless of exact casting modifier). No AoO. One of two Shield castings expended; Shield +4 AC for 5 minutes, Aldric AC **23→27**. Stayed (11.5,6.5,z10); his R2 ward upkeep had already been applied and was **not** repeated. Turn complete; Tilly next. Revision **222**. |
 | HV-0014 | Tilly R2 mandatory ward upkeep | At start of Tilly R2, active Mirage ward cost **6 real HP**, reducing Tilly **79→73/85**, and refreshed her physical shield **14/14** (no stacking). Tilly still has 2 Mirror Image duplicates. Her R2 actions remain unspent. Board revision **223**. |
 
-## Verified live checkpoint (revision 223)
-- **Initiative:** Round 2, **Tilly Widderspark** now acts. Silverspoon then finishes R2; Ket next in R3.
-- **Ket:** (9.5,7.5,z10), 60/71 real HP, AC26 (touch17), physical ward ON shield 8/8, ki 6/7, *Shield*, Barkskin, Resist Energy fire10 active.
-- **Silverspoon:** (8.5,7.5,z10), 50/50 real HP, AC16, ward OFF, 0/8.
-- **Aldric:** (11.5,6.5,z10), 89/105 real HP, **AC27** (+4 Shield spell active), Bulwark physical ward ON 20/20 shield, one Shield casting left. Completed R2 standard action casting defensively.
-- **Tilly:** (12.5,7.5,z10), **73/85** real HP, AC19, Mirage physical ward ON **14/14 shield**, two Mirror Image duplicates. Turn-start upkeep applied, other R2 actions still unspent.
-- **Pending proposal (NOT APPLIED):** Tilly attacks Ket with illusion lance ranged touch +8 against touch AC17 from 15 ft, 2d6 force. No movement. Needs DM approval. Do not treat it as a confirmed event yet.
-- **Handoff:** Existing pending H001 through HV-0010 remains; events HV-0011..HV-0014 retained for next player decision boundary.
+| HV-0015 | Tilly R2 illusion lance | DM approved Tilly's illusion lance (ranged touch +8 vs Ket touch17, 15-ft range). Battleboard d20=**10** +8 = **18**, HIT. Damage 2d6=**2+3=5 magical force**, bypasses Ket's **physical** ward (shield remains 8/8). Ket real HP **60→55/71**. Tilly stays at (12.5,7.5,z10), real HP 73/85, ward 14/14, two mirror images. Tilly turn ends; next Silverspoon R2. Revision **224**. |
+
+## Verified live checkpoint (revision 224)
+- **Initiative:** Round 2, **Silverspoon** current, then Ket at Round 3.
+- **Ket:** (9.5,7.5,z10), **55/71** real HP, AC26 (touch17), physical ward ON **8/8 shield**, ki 6/7, Hero Points3, Shield/Barkskin/Resist Energy (fire10) active. Tilly's magic force 5 bypassed ward.
+- **Silverspoon:** (8.5,7.5,z10), 50/50 real HP, AC16, ward OFF, 0/8. One Cure Light Wounds, one Cure Moderate Wounds, two Cure Serious Wounds remaining. No R2 action yet.
+- **Aldric:** (11.5,6.5,z10), 89/105 real HP, AC27, physical ward ON **20/20 shield**; R2 Shield spell active.
+- **Tilly:** (12.5,7.5,z10), 73/85 real HP, AC19, physical ward ON **14/14 shield**, two mirror-image duplicates. R2 force attack resolved.
+- **Pending Silverspoon R2 proposal (NOT APPLIED):** Stay adjacent to Ket, administer her one Cure Moderate Wounds (2d8+5) to heal up to 16 missing HP, expending one level-2 herbal preparation. Her ward remains off. Once Silverspoon turn ends and Ket's R3 begins, Ket's active basic ward automatically costs 4 real HP and replaces physical shield to 8/8. Preview of turn advance validated at revision 224, without rolling healing or applying any changes.
+- **Handoff:** Existing pending ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` still covers HV-0001..HV-0010; new confirmed HV-0011..HV-0015 are held in this ledger for next Ket decision boundary. Do not make another handoff ID prematurely.
