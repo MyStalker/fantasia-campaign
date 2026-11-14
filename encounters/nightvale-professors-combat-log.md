@@ -1,7 +1,7 @@
 # Hall of False Victories — confirmed combat-event ledger (DM-only)
 
-**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 218.  
-**Log policy:** Append only DM-approved events; distinguish setup and rules corrections from spent combat actions. This event log is the chronological source for the single consolidated `BATTLEBOARD_HANDOFF.md` entry at the next meaningful decision belonging to Ket. No handoff published yet.
+**Campaign:** Portia's Fantasia (Pathfinder 1e). **Encounter ID:** `0ce7b031-fb1b-4e53-b38b-214a64a57d49`. **Live board revision last verified:** 219.  
+**Log policy:** Append only DM-approved events; distinguish setup and rules corrections from spent combat actions. This event log is the chronological source for the single consolidated `BATTLEBOARD_HANDOFF.md` entry at the next meaningful decision belonging to Ket. One pending consolidated handoff is maintained under ID `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`.
 
 | Event cursor | Stage | Confirmed mechanical event |
 |---|---|---|
@@ -15,11 +15,14 @@
 | HV-0007 | Tilly R1 | Swift: manually activated physical Mirage ward, 0/14 shield HP (6-real-HP recharge begins start of next active turn). Standard: Mirror Image CL5, rolled d4=1, +1 = **2 duplicates**, 1 of 2 castings used. Five-foot step east to (12.5,7.5,z10); HP stays 85/85. Tilly turn complete; Silverspoon next. Board revision 217. |
 | HV-0008 | Silverspoon R1 | Move: flew from (4.5,1.5,z0) to (8.5,7.5,z10), adjacent to Ket; approximately 40-ft horizontal travel with 10-ft climb, within 60-ft fly allowance. Standard: administered Cure Light Wounds to Ket; Battleboard die 1d8=2 +5 = **7 healed**, Ket real HP 61→68/71. Level-1 cure-light preparations 2→1 remaining. Ward remains off, Silverspoon stays 50/50 HP. Round 1 complete, Round 2 Ket to act. Board revision 218. |
 
-## Verified live checkpoint (revision 218)
-- **Initiative:** Round 2, current turn **Ket (Sky)**. Ket 23; Aldric 20; Tilly 16; Silverspoon 14. Board's legacy `elapsed_rounds` metadata reads 4; initiative round is authoritative.
-- **Ket:** (9.5,7.5,z10), **68/71 HP**, **AC26 (touch17)**, physical/basic ward **off** and shield 0. Active: Barkskin (CL5; +1 net AC), Resist Energy (fire10, CL5), Shield (CL5, +4 shield AC). Ki7, Hero Points3; two level-3 slots available; one level-1 Shield preparation expended, other lower-level availability unconfirmed.
-- **Silverspoon:** (8.5,7.5,z10), **50/50 HP, AC16**, ward **off**, shield0. Precombat Barkskin and Resist Energy doses used; during R1 Cure Light Wounds x1 used, **one cure-light dose remains**. Other encounter loadout unchanged.
-- **Aldric:** (11.5,6.5,z10), **105/105 HP, AC23**, physical Bulwark ward **on**, shield **0/20** until start of next turn; full first-turn action set spent. Tilly remains protected nearby.
-- **Tilly:** (12.5,7.5,z10), **85/85 HP, AC19**, physical Mirage ward **on**, shield **0/14** until start of next turn. Mirror Image **two duplicates**, one of two castings remains; CL5 five-minute effect.
-- **Remaining unknowns:** Ket lower-level slots apart from spent Shield, ward attunement for Ket/Silverspoon, unconfirmed conduits/cover/upper lanes. No unapproved terrain edits have been applied.
-- **Handoff boundary:** Ket's next meaningful decision at Round 2 start. Range **HV-0001 through HV-0008**, ending cursor **HV-0008**. Consolidate in `encounters/BATTLEBOARD_HANDOFF.md` with pending status; no player-facing RP post assumed sent.
+| HV-0009 | DM ward activation correction (retroactive R1 and R2 start) | **New binding rule:** when turned ON by swift action, a ward immediately pays its real-HP cost and generates full shield; at each subsequent active turn start pay again and replace shield to full, not stack. **Ket** also activated his basic ward by swift in R1 (previously omitted): real HP 71→67 for 8/8 shield (attunement unverified); R1 Aldric force 10 continues to count as direct real-HP damage *provisionally*, 67→57 (no shield reduction applied until attunement decided), R1 Silverspoon heal +7 makes 64; R2 Ket start active ward real HP 64→60 and refreshes to 8/8 shield. **Aldric** R1 immediate physical ward 105→97 and 20/20 shield; **Tilly** R1 immediate physical ward 85→79 and 14/14 shield. **Silverspoon** remains 50/50 HP, ward off, 0/8 shield. No R2 upkeep yet for Aldric/Tilly. AC and spell usages unchanged. Board revision **219**. |
+
+## Verified live checkpoint (revision 219)
+- **Initiative:** Round 2, current turn **Ket (Sky)**. Ket 23; Aldric 20; Tilly 16; Silverspoon 14.
+- **Ket:** (9.5,7.5,z10), **60/71 REAL HP**, **AC26 (touch17)**, basic ward **ON**, **8/8 shield HP**, **attunement UNVERIFIED**. Spent 4 real HP on R1 activation and another 4 at R2 start; provisional R1 force-bolt adjudication remains direct real-HP damage pending attunement. Active spells: Barkskin (CL5; +1 net AC), Resist Energy (fire10, CL5), Shield (CL5; +4 AC). Ki7, Hero Points3; two level-3 slots available; one level-1 Shield preparation expended, other lower slots unverified.
+- **Silverspoon:** (8.5,7.5,z10), **50/50 REAL HP, AC16**, ward **OFF**, **0/8 shield HP**. Precombat Barkskin and Resist Energy used; R1 Cure Light Wounds x1 used, one cure-light dose remains. Other loadout unchanged.
+- **Aldric:** (11.5,6.5,z10), **97/105 REAL HP, AC23**, physical Bulwark ward **ON**, **20/20 shield HP** from immediate R1 activation; start-of-R2-turn upkeep **not yet paid**.
+- **Tilly:** (12.5,7.5,z10), **79/85 REAL HP, AC19**, physical Mirage ward **ON**, **14/14 shield HP** from immediate R1 activation; start-of-R2-turn upkeep **not yet paid**. Mirror Image **two duplicates**, one of two castings remains; CL5.
+- **Pending rules detail:** Ket's ward attunement has not been verified. If MAGIC attuned, Aldric's R1 force bolt (10 force) may instead have depleted the 8 shield first and damaged real HP for only 2; this also affects Silverspoon's 7 healing cap. Do not silently override the provisional 60/71 checkpoint without confirming attunement with the DM.
+- **Other unknowns:** Ket lower-level slots apart from spent Shield, Silverspoon ward attunement, unconfirmed conduits/cover/upper lanes.
+- **Handoff:** at Ket R2 decision, update the existing pending `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` to cover **HV-0001 through HV-0009**, ending cursor **HV-0009**, at board revision 219. No confirmed Portia RP post yet.
