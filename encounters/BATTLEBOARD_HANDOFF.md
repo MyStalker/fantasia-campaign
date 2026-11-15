@@ -9,13 +9,44 @@
 | Handoff ID | `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` |
 | Status | **Pending** (DM only; no Portia RP draft or final post yet) |
 | Preceding confirmed handoff | None |
-| Board revision verified | **296** |
+| Board revision verified | **297** |
 | Event source | [Hall of False Victories combat ledger](nightvale-professors-combat-log.md) |
 | Coverage start cursor (exclusive) | START (beginning of encounter event log) |
-| Coverage end cursor (inclusive) | **HV-0060** |
-| Coverage | **HV-0001 through HV-0060** (with Round 11 Silverspoon retcon, combat ongoing) |
+| Coverage end cursor (inclusive) | **HV-0062** |
+| Coverage | **HV-0001 through HV-0062** (full encounter including confirmed ending and retcon) |
 | Chronicle reference | None yet; await Portia RP draft, DM approval and exact sent/replied exchange |
-| Next meaningful player decision | **Ket (Sky), beginning of Round 12** |
+| Next meaningful player decision | **Ket (Sky) responds to Aldric's surrender; decides Tilly's treatment and prisoners' disposition** |
+
+## CANONICAL FINAL RP HANDOFF — Encounter Complete (Revision 297)
+
+**Handoff ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` (same open handoff, status **Pending**; not yet sent to Portia RP).
+**Canonical event range:** START through **HV-0062**, inclusive; corrected mirror-image rulings and the Round11 Silverspoon fungal-vial retcon take precedence over superseded entries below.
+**Outcome:** **Ket and Silverspoon prevail. Tilly is down/incapacitated. Aldric surrenders upon seeing her fall.** No other professor surrender happened earlier. Stop initiative at Ket's R12 finishing action. Do not play Aldric/Tilly/Silverspoon additional R12 turns.
+
+### Player-facing narrative, ready to carry into Portia RP
+The Abjuration Department of Nightvale Academy became the scene of a long, exhausting fight between Ket and Silverspoon and the faculty professors Aldric Voss and Tilly Widderspark.
+
+Aldric, stern and protective, established defensive barriers and recurring physical wards; Tilly, the irrepressible illusionist, populated the fight with mirror doubles, deceptive images, a spell that made a crocodile seem to appear, and tricks involving the paired teleportation circles. A pair of magical illusion conduits supported her defenses. Silverspoon kept close to Ket, delivering healing and protective preparations, and immobilized Tilly with an adhesive tanglefoot bag; later she entangled Aldric as well.
+
+Ket pressed the professors through their protective wards, fighting with whip, claws, eagle form, ki, and Triumph. He destroyed the western illusion conduit, while the eastern conduit remained intact. Aldric's warding line temporarily obstructed the western approach, but Ket eventually transformed into a small eagle and flew over it. His formidable three-hit assault on Tilly destroyed **three mirror images and caused her no actual harm**. This correction is definitive. Aldric retaliated with his staff, discharging its stored lightning spell into Ket, then repeatedly used force bolts; one of these critically struck Ket. Silverspoon restored Ket with her remaining strong healing preparations.
+
+Tilly escaped the adhesive holding her to the dais by magical repositioning and briefly went invisible, while an illusion of her appeared near the eastern teleportation circle. Ket successfully recognized the apparent figure as false by Spellcraft. Tilly eventually reappeared, sacrificed her protective ward to conserve her dwindling strength, and fired illusion lances. Silverspoon attempted to disable her with a fungal stun vial but missed. Triumph's later ranged attack caused Tilly to consume her final False Wounds protection. Aldric's own ward kept refreshing at a mounting real-HP cost as the struggle dragged on.
+
+**The decisive ending:** On Ket's Round 12 turn, with Tilly's mirror images gone, False Wounds exhausted, and physical ward switched off, **Ket strikes her down**. As she falls, **Aldric chooses to surrender**. He calls an end to the fighting because his longtime colleague is down, not because Ket has agreed to any terms or because Tilly surrendered first. Aldric is devoted to her safety and has good reason to be shaken by her collapse. **The battle ends at that surrender.** Await Ket's response and adjudication of her care, whether Aldric is disarmed or restrained, and what becomes of both professors.
+
+Do not assert that Tilly is dead or describe an invented attack roll, damage number, or exact strike delivery. Do not reveal secret motivations and abilities unless already learned in the scene. Aldric's surrender is final but the disposition of the opponents is not.
+
+### DM-only verified final mechanics (board revision 297)
+| Combatant | Position | Real HP | Ward | Conditions and unresolved matters |
+|---|---|---:|---:|---|
+| Ket / Sky | (11.5,7.5,z10), Small eagle | **39/71** | Physical 8/8 ON | Ki5/7; Barkskin, resist fire10; Shield previously dispelled. R12 ward upkeep4 HP paid. Await response to surrender. |
+| Silverspoon | (13.5,7.5,z10) | **50/50** | OFF | Cure Light/Moderate/Serious 0; fungal stun vial1, tanglefoot bag1; ward never activated. No R12 turn. |
+| Aldric | (11.5,6.5,z10) | **24/105** | Bulwark physical20/20 ON | **Surrendered** immediately after Tilly drops, before his R12 turn or ward upkeep. Entangled by tanglefoot. Shield spell active as last known. Spell Storing Shocking Grasp consumed. |
+| Tilly | (18.5,7.5,z0), eastern circle | **Down** (board shows 0/85 marker) | Mirage OFF 0/14 | **Incapacitated**, death/unconscious specifics and precise finishing damage unresolved. No Mirror Images, no False Wounds. Residual tanglefoot duration unresolved. |
+**Scene assets:** west illusion conduit destroyed, east conduit still active; Aldric's Warding Line expired; both teleport circles intact; false image and mirror-image duplicates no longer present.
+**DM corrections:** Round7 three hits dealt **zero** damage to Tilly because they all destroyed Mirror Images; no early surrender. Round11 Silverspoon's Aid Another was **retconned** to a fungus stun-vial throw that missed on a natural 1, so **no +2 AC bonus** carried forward. Round12 Tilly's exact final damage deliberately unrecorded; the DM adjudicated the downed outcome.
+**Progression:** No further initiative advancement or opponent actions after Aldric surrenders; no loot automatically distributed; no automatic stabilization or death declared.
+**Checkpoint:** H001 remains Pending under the same ID; no exact Portia RP draft/sent exchange confirmed yet, so last confirmed cursor stays START.
 
 ### Confirmed event range in chronological order
 
@@ -69,7 +100,7 @@ Do **not** include exact hidden faculty HP, unused abilities, secret tactics/mot
 
 - Last confirmed handoff: **none**.
 - Last confirmed inclusive event cursor: **START** (no previous event handoff yet).
-- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0060.
+- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0062.
 - On **Continue from BATTLEBOARD**, verify revision/event range; create or reuse the one provisional Portia RP draft. Confirm only with the final DM/Ket exchange according to `BATTLEBOARD_PROTOCOL.md` and `RP_PROTOCOL.md`. Then archive and advance the confirmed cursor to HV-0031.
 
 
@@ -115,7 +146,7 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 31. **HV-0031, Silverspoon R5 (DM corrected):** Leaves her physical ward OFF (shield0/8), spending no HP. Moves adjacent Ket at (6.5,7.5,z10). HP remains50/50; two Cure Serious Wounds remain. Advances to Round6 Ket; original rev257, corrected rev258.
 
 ### Latest verified pending handoff — revision 258
-- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff; covering START→HV-0060; no Portia draft or final exchange yet.
+- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff; covering START→HV-0062; no Portia draft or final exchange yet.
 - **Ket:** Round6 next; (5.5,7.5,z10), HP67/71, AC22 (touch17), physical shield8/8, ki5/7; Barkskin and Resist Fire10 active; Shield spell gone. Western teleportation circle cannot be used on this turn due to failed False Destination Will save (16 vs DC18).
 - **Silverspoon:** (6.5,7.5,z10), HP50/50, ward OFF shield0/8, attunement unspecified; Cure Serious2, other healing depleted.
 - **Aldric:** (11.5,6.5,z10), HP73/105, shield20/20, Shield spell active, 1 Dispel Magic remains; Warding Line AC10/hardness5/HP20 expires end R6.
@@ -133,7 +164,7 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 36. **HV-0036 Warding Line:** Expires end R6 and removed rev263.
 
 ### Latest verified pending handoff — revision 263
-- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff, coverage START→HV-0060. Pending, not drafted or confirmed.
+- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff, coverage START→HV-0062. Pending, not drafted or confirmed.
 - **Ket:** Round7 next; Small eagle at (11.5,7.5,z10); HP63/71, AC22 touch17, physical ward8/8, ki5/7. Triumph released behind Tilly and threatening, AoOs only, no attacks yet.
 - **Silverspoon:** (11.5,8.5,z10), HP50/50, ward OFF; Cure Serious2 including one readied if Ket drops below40.
 - **Aldric:** (11.5,6.5,z10), HP65/105, physical ward20/20, Shield spell active.
@@ -171,7 +202,7 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 - **HV-0046:** Visible decoy object with Tilly's name and portrait, token `80f27d0d-eeca-47dd-81c4-4ac0e373ac74`, at (18.5,7.5,z0). Real Tilly invisible (17.5,7.5,z0). Do NOT tell Portia outright which figure is an illusion.
 - **Latest DM state:** Round9 Ket next, (11.5,7.5,z10), HP46/71, physical shield8/8, ki5/7. Silverspoon (11.5,8.5,z10), HP50/50 ward off, Cure Serious1, tanglefoot bag1. Aldric (11.5,6.5,z10), HP49/105 physical ward20/20, Shield active, entangled5 rounds remaining, Shocking Grasp spent. Tilly invisible at (17.5,7.5,z0), HP20/85 ward14/14, Stealth48, residual entangle duration unverified, mirror images none; visual likeness at eastern circle.
 - **Player-facing summary:** Ket's three strikes whiffed against Aldric. The abjurer answered with a carefully cast force spell that struck Ket with exceptional force, leaving him badly hurt despite his physical ward. Tilly slipped quietly away near the eastern circle, while another visible Tilly appeared there. Silverspoon swiftly treated Ket's injuries with a powerful healing preparation. Ket now makes the next decision at Round9. Do not disclose Tilly's hidden true position, invisibility's success details, or the duplicate's nature.
-- **Pending H001:** Same pending ID, coverage START→HV-0060; prior surrender narrative is definitively void. Last confirmed cursor START until Portia RP exact exchange is confirmed.
+- **Pending H001:** Same pending ID, coverage START→HV-0062; prior surrender narrative is definitively void. Last confirmed cursor START until Portia RP exact exchange is confirmed.
 
 ## Round 9 complete — HV-0047 through HV-0050 (rev286)
 - HV-0047 Ket R9: two misses and third hit for 14 physical damage, fully absorbed by Aldric ward20→6, Aldric real HP49 unchanged. Ket physical ward upkeep4 real HP46→42, refreshed8/8.
@@ -189,7 +220,7 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 - **Silverspoon R10 (HV-0055):** Five-foot step to (12.5,7.5,z10), melee Aid Another AC check8+3=11 vs DC10 success. Grants Ket +2 AC vs Aldric's next attack before Silverspoon's next turn. Silverspoon ward off, HP50/50, CSW0, tanglefoot1.
 - **Next player decision Round11:** Ket Small eagle at (11.5,7.5,z10), HP47/71, shield8/8, ki5/7, +2 AC vs Aldric next attack. Silverspoon at (12.5,7.5,z10), HP50/50 ward off. Aldric at (11.5,6.5,z10), HP32/105 ward20/20, entangled, Shield spell active. Tilly visibly at east teleport circle (18.5,7.5,z0), HP8/85, ward OFF, no images or invisibility, one False Wounds remaining. Combat still ongoing.
 - **Player-facing summary:** Ket's strike cracked Aldric's Bulwark and wounded him slightly, but the abjurer replenished its strength. His next attempt at offensive spellcasting faltered. Tilly finally appeared from near the eastern teleportation circle, ended her defensive ward, and fired an illusion lance into Ket. Silverspoon stepped alongside Ket and interposed assistance against Aldric's next blow. No surrender occurred.
-- **Pending H001:** Same ID, coverage START→HV-0060, last confirmed cursor START. Prior false surrender remains void.
+- **Pending H001:** Same ID, coverage START→HV-0062, last confirmed cursor START. Prior false surrender remains void.
 
 ## Round 11 complete — HV-0056 through HV-0059, board revision 295
 - Ket R11 HV-0056: active ward upkeep4 real HP47→43, refreshed8/8. Triumph ranged strike on Tilly12 damage absorbed by her final False Wounds reaction. Ket missed Aldric once and hit once for16 physical, ward20→4, Aldric real HP32 unchanged.
@@ -198,7 +229,7 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 - Silverspoon R11 HV-0059: Aid Another for Ket AC vs Aldric next attack d20 16+3=19 vs DC10 success. +2 AC conditional until Silverspoon's next turn, Silverspoon remains at (12.5,7.5,z10).
 - **Current DM-only checkpoint:** Round12 Ket. Ket Small eagle at (11.5,7.5,z10) HP43/71, physical ward8/8, ki5/7, +2 AC against Aldric next attack. Silverspoon at (12.5,7.5,z10) HP50/50 ward off, one tanglefoot. Aldric at (11.5,6.5,z10), HP24/105, shield20/20, Shield spell active, entangled two rounds. Tilly at (18.5,7.5,z0), HP8/85, ward OFF, visibly revealed, no Mirror Images, False Wounds spent.
 - **Player-facing narrative capsule:** Triumph's distant attack briefly seemed to wound Tilly, but protective illusion magic swallowed the impact. Ket's strike dented Aldric's renewed barrier. The abjurer continued to struggle with offensive casting while sticky adhesive encumbered him, and his attempted spell collapsed. Tilly appeared near the east teleport circle and fired another force-like illusion attack that missed Ket. Silverspoon braced beside Ket and helped guard him from Aldric's next attack. Neither professor has surrendered. Ket is next at Round12.
-- **Existing pending H001 only:** Coverage START→HV-0060, last confirmed cursor START. Superseded premature surrender remains void.
+- **Existing pending H001 only:** Coverage START→HV-0062, last confirmed cursor START. Superseded premature surrender remains void.
 
 
 ## Confirmed retcon to Round 11 Silverspoon — revision 296
