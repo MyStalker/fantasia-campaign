@@ -78,3 +78,7 @@ Round6 Ket to act. Ket 67/71 real HP, shield8/8, ki5/7, in west teleportation ci
 
 ### Current verified decision checkpoint (revision 263)
 Round7 Ket up. Ket eagle at (11.5,7.5,z10), HP63/71, physical shield8/8, ki5/7, Triumph threatens Tilly from behind and reserves AoOs. Silverspoon (11.5,8.5,z10) HP50/50, ward OFF, two Cure Serious Wounds preparations, one readied if Ket below40. Aldric (11.5,6.5,z10) HP65/105, physical ward20/20, Shield spell active. Tilly (12.5,7.5,z10) HP32/85, ward14/14, 3 mirror images, entangled/glued. Western conduit destroyed; eastern conduit remains active. Warding Line expired.
+
+## Confirmed Round 7 and surrender
+| HV-0037 | Ket R7 full attack: with Triumph flanking, DM-confirmed three hits 18,19,17 for 54 premitigation. Ket active physical ward upkeep 4 real HP, 63→59/71, shield8/8. Tilly uses last False Wounds to negate15 of first hit, ward absorbs14 total, Aldric Ward Resonance intercepts10 of second hit and reduces his physical shield 20→10. Remaining 15 physical damage reaches Tilly, real HP32→17/85. Three Mirror Image duplicates are treated as not intercepting these DM-confirmed hits. Board rev268. |
+| HV-0038 | **End of combat:** Aldric, seeing Tilly grievously injured, surrenders **on behalf of both himself and Tilly**. Tilly conscious at17/85, still stuck in tanglefoot and ward0/14; Aldric65/105, ward10/20. Ket59/71, Silverspoon50/50. No further hostile turns. Both professors' actual HP are player-visible on Battleboard. Ket's response and disposition of prisoners remain unresolved. Rev268. |
