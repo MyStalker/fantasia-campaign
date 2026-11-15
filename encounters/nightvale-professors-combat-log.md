@@ -115,3 +115,14 @@ Round7 Ket up. Ket eagle at (11.5,7.5,z10), HP63/71, physical shield8/8, ki5/7, 
 Round9 Ket up. Ket eagle (11.5,7.5,z10), 46/71 real HP, ward8/8 physical, ki5/7. Silverspoon adjacent (11.5,8.5,z10), HP50/50, ward off, one Cure Serious Wounds and one tanglefoot bag. Aldric (11.5,6.5,z10), HP49/105, ward20/20, Shield spell active, entangled 5 more rounds, Shocking Grasp charge used. Tilly (17.5,7.5,z0) **invisible** HP20/85 ward14/14, base Stealth+12, R8 total Stealth48, 0 mirror images, Silent Image casting underway; decoy visible at (18.5,7.5,z0). Pending residual entanglement duration TBD. No surrender.
 
 | HV-0047 | Ket R9: Three DM-reported attacks on adjacent Aldric, first two miss, third hits for 14 physical damage. Aldric physical ward 20→6/20 absorbs entire 14; Aldric real HP remains49/105. Ket's active physical ward R9 upkeep cost4 real HP 46→42/71, shield refreshed8/8. No ki expenditure specified, retains 5/7. Initiative advanced to Aldric R9. Board revision283. |
+
+## Round 9 remaining confirmed events
+
+| Event | Description |
+|---|---|
+| HV-0048 | Aldric R9: physical Bulwark ward refresh at start costs 8 real HP 49→41/105; shield refreshed from 6/20→20/20. Defensive Force Bolt concentration d20 17+5=22 vs DC17 succeeds, entangled-casting concentration d20 20+5=25 vs DC16 succeeds. Ranged touch 19+7=26 vs Ket touch17 hits, force damage 2d6(3+1)=4, directly reduces Ket real HP42→38/71 despite physical ward8/8. Aldric remains entangled, 4 rounds left. Board rev284. |
+| HV-0049 | Tilly R9: Mirage upkeep costs 6 real HP20→14/85, shield refreshed14/14. Invisible and hidden, stealthy move from (17.5,7.5,z0) onto east circle (18.5,7.5,z0) with Stealth d20 10+30 (base+12, entangled Dex−2, moving invisible+20)=40. Standard action maintains Silent Image decoy Tilly at eastern circle. No teleport yet. Board rev285. |
+| HV-0050 | Silverspoon R9: adjacent to Ket, uses last Cure Serious Wounds preparation, 3d8(8+3+4)+5=20 healing. Ket38→58/71. Silverspoon HP50/50, ward OFF, Cure Serious Wounds 0 remaining, tanglefoot bags1. Initiative Round10 Ket, board rev286. |
+
+### Current verified decision checkpoint — rev286
+Round10 Ket next. Ket Small eagle (11.5,7.5,z10) HP58/71, physical ward8/8, ki5/7. Silverspoon (11.5,8.5,z10), HP50/50, ward OFF, 0 Cure Serious Wounds preparations and 1 tanglefoot bag. Aldric (11.5,6.5,z10), HP41/105, physical ward20/20, Shield spell active, entangled 4 rounds, Shock Grasp staff storage discharged. Tilly invisible at east teleport circle (18.5,7.5,z0), HP14/85, ward14/14, Stealth40 this move, Mirror Image 0, Silent Image visible decoy at circle (18.5,7.5,z0), residual entanglement duration TBD. West conduit destroyed; east conduit active. No surrender.
