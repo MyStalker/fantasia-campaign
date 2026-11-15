@@ -9,13 +9,13 @@
 | Handoff ID | `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` |
 | Status | **Pending** (DM only; no Portia RP draft or final post yet) |
 | Preceding confirmed handoff | None |
-| Board revision verified | **234** |
+| Board revision verified | **257** |
 | Event source | [Hall of False Victories combat ledger](nightvale-professors-combat-log.md) |
 | Coverage start cursor (exclusive) | START (beginning of encounter event log) |
-| Coverage end cursor (inclusive) | **HV-0027** |
-| Coverage | **HV-0001 through HV-0027** (all confirmed through Ket's Round 5 decision) |
+| Coverage end cursor (inclusive) | **HV-0031** |
+| Coverage | **HV-0001 through HV-0031** (all confirmed through Ket's Round 6 decision) |
 | Chronicle reference | None yet; await Portia RP draft, DM approval and exact sent/replied exchange |
-| Next meaningful player decision | **Ket (Sky), start of Round 5** |
+| Next meaningful player decision | **Ket (Sky), start of Round 6** |
 
 ### Confirmed event range in chronological order
 
@@ -69,8 +69,8 @@ Do **not** include exact hidden faculty HP, unused abilities, secret tactics/mot
 
 - Last confirmed handoff: **none**.
 - Last confirmed inclusive event cursor: **START** (no previous event handoff yet).
-- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0027.
-- On **Continue from BATTLEBOARD**, verify revision/event range; create or reuse the one provisional Portia RP draft. Confirm only with the final DM/Ket exchange according to `BATTLEBOARD_PROTOCOL.md` and `RP_PROTOCOL.md`. Then archive and advance the confirmed cursor to HV-0027.
+- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0031.
+- On **Continue from BATTLEBOARD**, verify revision/event range; create or reuse the one provisional Portia RP draft. Confirm only with the final DM/Ket exchange according to `BATTLEBOARD_PROTOCOL.md` and `RP_PROTOCOL.md`. Then archive and advance the confirmed cursor to HV-0031.
 
 
 ### Consolidated additional confirmed events — HV-0018 to HV-0027
@@ -106,3 +106,20 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 - This is a **revision of the existing H001 pending handoff**, not a second H002. Neither a draft nor a sent exchange has been confirmed. The status remains Pending and checkpoint last confirmed START. The earlier R3 snapshot in this file is historical, not current.
 - Earlier token note text contains outdated 'current' numbers; current board token fields and conditions plus the chronological event log supersede those historical prose notes.
 - Tilly has not been relocated, and the current wall is a Battleboard object. When next resolving contested movement, verify exact 3D placement and landing.
+
+
+### Confirmed additional events, HV-0028 through HV-0031 (Round 5)
+28. **HV-0028, Ket R5:** Ket uses Triumph to destroy western illusion conduit (DM-confirmed), enters western teleportation circle at (5.5,7.5,z10) by normal movement, pays 4 HP ward upkeep: 71→67, shield8/8. Board revision254.
+29. **HV-0029, Aldric R5:** Ward upkeep costs8 HP 81→73; shield20/20. Targeted Dispel Magic vs Ket's Barkskin d20 9+5=14 vs DC16 fails, Barkskin continues. One Dispel Magic remains. Rev255.
+30. **HV-0030, Tilly R5:** Ward upkeep costs6 HP 44→38; shield14/14. False Destination works with one surviving conduit per DM. Ket Will d20 13+3=16 vs Major Image DC18 fails. Ket cannot use teleportation circle in Round6; other movement unaffected. False Destination remaining1/2; Tilly remains glued, entangled, 3 Mirror Images. Rev256.
+31. **HV-0031, Silverspoon R5:** Activates ward, spends4 real HP 50→46, shield8/8 (attunement unresolved). Moves adjacent Ket at (6.5,7.5,z10). Two Cure Serious Wounds remain. Advances to Round6 Ket, rev257.
+
+### Latest verified pending handoff — revision 257
+- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff; covering START→HV-0031; no Portia draft or final exchange yet.
+- **Ket:** Round6 next; (5.5,7.5,z10), HP67/71, AC22 (touch17), physical shield8/8, ki5/7; Barkskin and Resist Fire10 active; Shield spell gone. Western teleportation circle cannot be used on this turn due to failed False Destination Will save (16 vs DC18).
+- **Silverspoon:** (6.5,7.5,z10), HP46/50, ward shield8/8, attunement unspecified; Cure Serious2, other healing depleted.
+- **Aldric:** (11.5,6.5,z10), HP73/105, shield20/20, Shield spell active, 1 Dispel Magic remains; Warding Line AC10/hardness5/HP20 expires end R6.
+- **Tilly:** (12.5,7.5,z10), HP38/85, ward14/14, 3 mirror images, entangled/glued; False Destination1/2, False Wounds1/2.
+- **Conduits:** Western destroyed; eastern at (15.5,5.5,z0), HP15/15 active.
+- **Player-facing capsule:** Ket shattered the western illusion conduit and moved onto the nearby teleportation circle. Aldric reinforced his magical defenses and attempted to strip Ket's Barkskin, but the spell held. Tilly's illusion tampered with the circle, preventing Ket's next attempted transfer. Silverspoon moved beside Ket and readied her protective ward. Ket acts next, start of Round6. Do not reveal hidden professor HP, exact tactics, or private resource counts.
+- **Checkpoint:** Last confirmed remains START; this is a revision to the existing Pending H001, not new H002. Confirm only after Portia RP draft and paired DM/Ket exchange.
