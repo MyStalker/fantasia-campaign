@@ -147,3 +147,7 @@ Round11 Ket. Ket at (11.5,7.5,z10) Small eagle, 47/71 real HP, physical ward8/8,
 
 ### Verified checkpoint revision295
 Round12 Ket next: Small eagle at (11.5,7.5,z10), HP43/71 ward physical8/8, ki5/7; +2 AC versus Aldric next attack before Silverspoon R12. Silverspoon (12.5,7.5,z10) HP50/50, ward OFF, 1 tanglefoot. Aldric (11.5,6.5,z10), HP24/105, physical shield20/20, Shield spell active, entangled 2 rounds, staff storage expended. Tilly revealed at east circle (18.5,7.5,z0), HP8/85, ward OFF, no images and no False Wounds. No surrender or combat end.
+
+
+## Confirmed retcon to Round 11 Silverspoon — revision 296
+**HV-0060: Supercedes HV-0059 only.** DM replaces Silverspoon R11 successful Aid Another for Ket's AC with a fungal stun vial throw at Tilly. Silverspoon takes a five-foot step from (12.5,7.5,z10) to (13.5,7.5,z10), outside Aldric's threatened reach; throws fungal stun vial at visible Tilly (18.5,7.5,z0), second 20-ft range increment giving -2 to base +6 ranged touch. Rolled natural 1 (+4 total5): automatic MISS. No stun/save check, no Tilly damage, and no effect; fungal stun vials remaining1 of initial2. **Remove the +2 Aid Another AC bonus from Ket.** No other R11 turns are altered. Combat Round12 Ket remains next. Battleboard revision296. The fungal stun vial's homebrew save DC and condition remain undefined, to be adjudicated before a future successful hit. The original HV-0059 Aid Another roll is historical but VOID as a combat outcome.
