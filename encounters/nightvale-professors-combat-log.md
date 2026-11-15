@@ -54,3 +54,13 @@
 
 ## Current verified decision checkpoint (revision 234)
 Round5 Ket to act. Ket 71/71 HP AC22 touch17 physical ward8/8 ki5/7, Shield spell dispelled; Silverspoon 50/50 HP Cure Light0 Cure Moderate0 Cure Serious2 tanglefoot2 ward off. Aldric 81/105 HP AC27 physical ward10/20, Shield active, Ward Resonance immediate used R4, Warding Line active. Tilly 44/85 HP AC19 physical ward14/14, three Mirror Image duplicates, tanglefoot entangled/glued, Major Image crocodile ended, False Wounds1/2. Both conduits active (15/15 each); Warding Line token active AC10 hardness5 HP20 through end R6. Single pending handoff H001 now needs reconciliation for START→HV-0027 under same ID, not new H002.
+
+## Confirmed Round 5 events
+
+| HV-0028 | Ket R5 Triumph and teleport pad | DM adjudicated Triumph attack destroys western illusion conduit `b2c01dcc-ddbc-4d1d-bdb9-2a8645115f7a`; removed from board. Ket moves from (9.5,7.5,z10) to western teleportation circle center (5.5,7.5,z10), without teleporting. His physical ward R5 upkeep costs 4 real HP 71→67/71, refreshed to 8/8. Initiative Aldric; revision254. |
+| HV-0029 | Aldric R5 upkeep and Dispel Magic | Aldric refreshes Bulwark 20/20 shield at 8 real HP cost 81→73/105. Targeted Dispel Magic vs Ket's Barkskin: d20=9+5=14 fails DC16; Barkskin persists. Dispel Magic 1 casting remains. Initiative Tilly; revision255. |
+| HV-0030 | Tilly R5 False Destination | Tilly refreshes Mirage ward 14/14 at 6 real HP cost 44→38/85. Remaining eastern conduit suffices for False Destination, per DM ruling. Ket Will d20=13+3=16 vs Major Image DC18 fails; Ket cannot use teleportation circle on Round6, may still move normally. False Destination 2→1 use remaining. Tilly stays glued/entangled with 3 Mirror Images. Initiative Silverspoon; revision256. |
+| HV-0031 | Silverspoon R5 ward and positioning | Silverspoon activates ward: 4 real HP cost 50→46/50; 8/8 shield, attunement unspecified. Moves (8.5,7.5,z10)→(6.5,7.5,z10), adjacent to Ket; saves both Cure Serious Wounds. Initiative advances to Round6 Ket; revision257. |
+
+## Current verified decision checkpoint (revision 257)
+Round6 Ket to act. Ket 67/71 real HP, shield8/8, ki5/7, in west teleportation circle; False Destination Will16 vs DC18 failed, blocking circle travel on Round6. Barkskin remains. Silverspoon adjacent (6.5,7.5,z10) HP46/50, ward8/8, Cure Serious2. Aldric HP73/105, ward20/20, Shield spell active, Dispel Magic1. Tilly HP38/85, ward14/14, entangled/glued, three Mirror Images, False Destination1. Western conduit destroyed, eastern active. Warding line lasts through end R6.
