@@ -64,3 +64,17 @@ Round5 Ket to act. Ket 71/71 HP AC22 touch17 physical ward8/8 ki5/7, Shield spel
 
 ## Current verified decision checkpoint (revision 258)
 Round6 Ket to act. Ket 67/71 real HP, shield8/8, ki5/7, in west teleportation circle; False Destination Will16 vs DC18 failed, blocking circle travel on Round6. Barkskin remains. Silverspoon adjacent (6.5,7.5,z10) HP50/50, ward OFF 0/8, Cure Serious2. Aldric HP73/105, ward20/20, Shield spell active, Dispel Magic1. Tilly HP38/85, ward14/14, entangled/glued, three Mirror Images, False Destination1. Western conduit destroyed, eastern active. Warding line lasts through end R6.
+
+
+## Confirmed Round 6 events
+
+| Event | Description | 
+|---|---|
+| HV-0032 | **Ket R6:** Releases Triumph behind Tilly as free action; Triumph threatens but makes no attacks except qualifying attacks of opportunity. Standard action transforms Ket from Medium griffon to Small eagle; move action flies from western circle (5.5,7.5,z10) to immediately west of Tilly (11.5,7.5,z10), crossing above Warding Line, no teleport. R6 physical ward upkeep 4 real HP: Ket67→63/71, shield refreshed8/8. Ki5/7. Initiative Aldric, rev259. |
+| HV-0033 | **Aldric R6:** Ward upkeep 8 real HP: 73→65/105, shield refreshed20/20. Attempts Force Bolt while adjacent to Ket and casts defensively: d20=4+minimum CL5=9 vs DC17, failed, so no attack and no damage. No qualifying Triumph opportunity attack. Initiative Tilly, rev260. |
+| HV-0034 | **Tilly R6:** Ward upkeep 6 real HP: 38→32/85; shield refreshed14/14. Uses standard to attempt Strength check DC17 to break tanglefoot adhesive; d20=10+Str0=10, fails. Still glued, entangled and has 3 mirror images; no qualifying Triumph attack of opportunity. Initiative Silverspoon, rev261. |
+| HV-0035 | **Silverspoon R6:** Flies from (6.5,7.5,z10) across/above barrier to (11.5,8.5,z10), adjacent Ket, ward OFF, HP50/50. Readies Cure Serious Wounds if Ket drops below 40 HP before her next turn; preparation not yet expended, 2 doses remain. Initiative Round7 Ket, rev262. |
+| HV-0036 | **Warding Line expiry:** Aldric's barrier reaches its established end-R6 expiration; its token removed, rev263. |
+
+### Current verified decision checkpoint (revision 263)
+Round7 Ket up. Ket eagle at (11.5,7.5,z10), HP63/71, physical shield8/8, ki5/7, Triumph threatens Tilly from behind and reserves AoOs. Silverspoon (11.5,8.5,z10) HP50/50, ward OFF, two Cure Serious Wounds preparations, one readied if Ket below40. Aldric (11.5,6.5,z10) HP65/105, physical ward20/20, Shield spell active. Tilly (12.5,7.5,z10) HP32/85, ward14/14, 3 mirror images, entangled/glued. Western conduit destroyed; eastern conduit remains active. Warding Line expired.
