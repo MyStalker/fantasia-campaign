@@ -104,3 +104,12 @@ Round7 Ket up. Ket eagle at (11.5,7.5,z10), HP63/71, physical shield8/8, ki5/7, 
 
 ## Round 8 confirmed event
 | HV-0042 | Ket R8: DM reports three attacks at Aldric, raw attack dice 2, 1, 2; all miss. No damage to Aldric and no ki expenditure confirmed. Ket's active physical ward automatically costs 4 real HP at R8 turn start, 47→43/71, refreshing shield 2/8→8/8. Ket remains Small eagle at (11.5,7.5,z10). Initiative advanced to Aldric, Round8. Board rev277. |
+
+## Confirmed Round 8 remainder — event ledger
+| HV-0043 | Aldric R8: 8 real HP ward upkeep 57→49/105, Bulwark refresh20/20. Defensive Force Bolt concentration d20=13+minimum CL5=18 vs DC17 succeeds. Ranged touch attack natural20+7=27 vs touch17, confirmation11+7=18 also hits. Force damage 2d6=(4+6)=10, ×2 confirmed critical =20 magical force; bypasses Ket's physical ward, Ket43→23/71. Initiative Tilly; rev278. |
+| HV-0044 | Tilly R8: 6 HP ward upkeep26→20/85, Mirage shield14/14. DM sets base Stealth bonus at least +12, here +12; entangled Dex penalty−2, invisible while moving +20. d20=18 +30 = **Stealth48**. Moves within half speed from (15.5,6.5,z0) to (17.5,7.5,z0), hidden from player. Casts nonoffensive Silent Image (1 of3 used; 2 remain) showing her own image beside east teleport circle. Entangled concentration d20 17+minimum5=22 vs DC16 succeeds; Invisibility remains active. Real token hidden. Rev279. |
+| HV-0045 | Silverspoon R8: adjacent to Ket, delivers Cure Serious Wounds 3d8 (4+8+6)+5 =23 healing, Ket23→46/71, spends one of two doses (1 remaining). Ward off and HP50/50. Initiative Round9 Ket. Rev280. |
+| HV-0046 | R8 Silent Image appearance: player-visible object token `80f27d0d-eeca-47dd-81c4-4ac0e373ac74` at (18.5,7.5,z0), with Tilly's portrait/name, is Tilly's illusion decoy. Real Tilly remains invisible and hidden at (17.5,7.5,z0). No real HP/attack associated with decoy. Rev281. |
+
+### Current verified decision checkpoint rev281
+Round9 Ket up. Ket eagle (11.5,7.5,z10), 46/71 real HP, ward8/8 physical, ki5/7. Silverspoon adjacent (11.5,8.5,z10), HP50/50, ward off, one Cure Serious Wounds and one tanglefoot bag. Aldric (11.5,6.5,z10), HP49/105, ward20/20, Shield spell active, entangled 5 more rounds, Shocking Grasp charge used. Tilly (17.5,7.5,z0) **invisible** HP20/85 ward14/14, base Stealth+12, R8 total Stealth48, 0 mirror images, Silent Image casting underway; decoy visible at (18.5,7.5,z0). Pending residual entanglement duration TBD. No surrender.
