@@ -86,3 +86,18 @@ Round7 Ket up. Ket eagle at (11.5,7.5,z10), HP63/71, physical shield8/8, ki5/7, 
 
 ### DM correction to Round 7: mirror images (board revision 269)
 **Authoritative correction superseding HV-0037/HV-0038 and all conclusions of surrender:** Ket's three Round 7 attacks (18, 19, 17) each struck and destroyed one of Tilly's three Mirror Image duplicates. **No attack struck real Tilly; no damage was dealt.** Thus the proposed/previously applied False Wounds (15), Tilly shield depletion (14), Aldric Ward Resonance (10), and 15 real HP injury did not occur. Tilly restored to **32/85 real HP, physical ward 14/14**, Mirror Image **0 duplicates**, False Wounds **1/2 remaining**. Aldric stays **65/105 real HP, ward 20/20**, Ward Resonance unused R7. Ket retains R7 ward cost 4 real HP, so **59/71 real HP, shield8/8**, ki5/7; full attack spent. **Aldric did not surrender, and combat continues.** Next initiative Aldric, Round7. The previous attempted ending is explicitly void, not a canonical RP event. All three images have disappeared. Battleboard rev269.
+
+## Round 7 remainder after corrected mirror images — confirmed
+
+| Event | Description |
+|---|---|
+| HV-0039 | Aldric R7: DM-approved addition that his staff is Spell Storing preloaded with one CL5 Shocking Grasp. Pays 8 real HP for Bulwark ward refresh, 65→57/105, ward20/20. Melee staff +9 vs Ket AC22: d20 13+9=22 hit. 1d8(2)+4=6 bludgeoning absorbed by Ket's physical shield (8→2/8); stored 5d6 electricity (2+2+2+2+4)=12 bypasses physical ward, Ket59→47/71. Stored spell expended. No Triumph AoO. Rev270. |
+| HV-0040 | Tilly R7: pays6 real HP ward upkeep, 32→26/85, shield refreshed14/14; move uses Mirror Step 1/3 from dais (12.5,7.5,z10) to east active conduit (15.5,5.5,z0), escaping glue without provoking; standard casts Invisibility, 1/2 Invisibility castings remain. No mirror images. Residual tanglefoot entangle duration pending, but she is no longer glued to dais. Rev271. Player-facing token concealed at rev273 while invisible. |
+| HV-0041 | Silverspoon R7: remains (11.5,8.5,z10), ward off, 50/50 HP; throws tanglefoot bag at Aldric across Ket (soft cover +4) with ranged-touch d20 12+6=18, judged hit; Aldric Reflex d20 11+5=16 succeeds DC15 so not glued but is entangled, 2d4=2+4=6 rounds, -2 attacks/-4 Dex and half movement. Bags 2→1. Readied Cure Serious from R6 never triggered, both doses remain. Round8 Ket up at rev272. |
+
+### Current state — revision 273, Round 8 Ket decision
+- Ket: Small eagle (11.5,7.5,z10), HP47/71, ward2/8 physical, ki5/7, Barkskin and Resist Fire10 active, Shield dispelled. Three R7 attacks destroyed Tilly's last three mirror images.
+- Aldric: (11.5,6.5,z10), HP57/105, ward20/20, Shield spell active, entangled six rounds (not glued); staff Shocking Grasp charge consumed, ward resonance available.
+- Tilly: invisible at east conduit (15.5,5.5,z0), HP26/85, physical shield14/14, no mirror images, escaped glued location using Mirror Step. Tanglefoot residual entangle TBD. Player-facing token hidden.
+- Silverspoon: (11.5,8.5,z10), HP50/50, ward off, Cure Serious Wounds2, tanglefoot bags1.
+- Combat continues. Previous false surrender remains void.
