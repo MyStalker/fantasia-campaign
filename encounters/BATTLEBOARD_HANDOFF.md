@@ -9,7 +9,7 @@
 | Handoff ID | `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` |
 | Status | **Pending** (DM only; no Portia RP draft or final post yet) |
 | Preceding confirmed handoff | None |
-| Board revision verified | **257** |
+| Board revision verified | **258** |
 | Event source | [Hall of False Victories combat ledger](nightvale-professors-combat-log.md) |
 | Coverage start cursor (exclusive) | START (beginning of encounter event log) |
 | Coverage end cursor (inclusive) | **HV-0031** |
@@ -112,14 +112,14 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 28. **HV-0028, Ket R5:** Ket uses Triumph to destroy western illusion conduit (DM-confirmed), enters western teleportation circle at (5.5,7.5,z10) by normal movement, pays 4 HP ward upkeep: 71→67, shield8/8. Board revision254.
 29. **HV-0029, Aldric R5:** Ward upkeep costs8 HP 81→73; shield20/20. Targeted Dispel Magic vs Ket's Barkskin d20 9+5=14 vs DC16 fails, Barkskin continues. One Dispel Magic remains. Rev255.
 30. **HV-0030, Tilly R5:** Ward upkeep costs6 HP 44→38; shield14/14. False Destination works with one surviving conduit per DM. Ket Will d20 13+3=16 vs Major Image DC18 fails. Ket cannot use teleportation circle in Round6; other movement unaffected. False Destination remaining1/2; Tilly remains glued, entangled, 3 Mirror Images. Rev256.
-31. **HV-0031, Silverspoon R5:** Activates ward, spends4 real HP 50→46, shield8/8 (attunement unresolved). Moves adjacent Ket at (6.5,7.5,z10). Two Cure Serious Wounds remain. Advances to Round6 Ket, rev257.
+31. **HV-0031, Silverspoon R5 (DM corrected):** Leaves her physical ward OFF (shield0/8), spending no HP. Moves adjacent Ket at (6.5,7.5,z10). HP remains50/50; two Cure Serious Wounds remain. Advances to Round6 Ket; original rev257, corrected rev258.
 
-### Latest verified pending handoff — revision 257
+### Latest verified pending handoff — revision 258
 - **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff; covering START→HV-0031; no Portia draft or final exchange yet.
 - **Ket:** Round6 next; (5.5,7.5,z10), HP67/71, AC22 (touch17), physical shield8/8, ki5/7; Barkskin and Resist Fire10 active; Shield spell gone. Western teleportation circle cannot be used on this turn due to failed False Destination Will save (16 vs DC18).
-- **Silverspoon:** (6.5,7.5,z10), HP46/50, ward shield8/8, attunement unspecified; Cure Serious2, other healing depleted.
+- **Silverspoon:** (6.5,7.5,z10), HP50/50, ward OFF shield0/8, attunement unspecified; Cure Serious2, other healing depleted.
 - **Aldric:** (11.5,6.5,z10), HP73/105, shield20/20, Shield spell active, 1 Dispel Magic remains; Warding Line AC10/hardness5/HP20 expires end R6.
 - **Tilly:** (12.5,7.5,z10), HP38/85, ward14/14, 3 mirror images, entangled/glued; False Destination1/2, False Wounds1/2.
 - **Conduits:** Western destroyed; eastern at (15.5,5.5,z0), HP15/15 active.
-- **Player-facing capsule:** Ket shattered the western illusion conduit and moved onto the nearby teleportation circle. Aldric reinforced his magical defenses and attempted to strip Ket's Barkskin, but the spell held. Tilly's illusion tampered with the circle, preventing Ket's next attempted transfer. Silverspoon moved beside Ket and readied her protective ward. Ket acts next, start of Round6. Do not reveal hidden professor HP, exact tactics, or private resource counts.
+- **Player-facing capsule:** Ket shattered the western illusion conduit and moved onto the nearby teleportation circle. Aldric reinforced his magical defenses and attempted to strip Ket's Barkskin, but the spell held. Tilly's illusion tampered with the circle, preventing Ket's next attempted transfer. Silverspoon moved beside Ket, keeping her physical ward inactive to conserve vitality. Ket acts next, start of Round6. Do not reveal hidden professor HP, exact tactics, or private resource counts.
 - **Checkpoint:** Last confirmed remains START; this is a revision to the existing Pending H001, not new H002. Confirm only after Portia RP draft and paired DM/Ket exchange.
