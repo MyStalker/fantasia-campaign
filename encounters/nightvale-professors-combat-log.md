@@ -126,3 +126,5 @@ Round9 Ket up. Ket eagle (11.5,7.5,z10), 46/71 real HP, ward8/8 physical, ki5/7.
 
 ### Current verified decision checkpoint — rev286
 Round10 Ket next. Ket Small eagle (11.5,7.5,z10) HP58/71, physical ward8/8, ki5/7. Silverspoon (11.5,8.5,z10), HP50/50, ward OFF, 0 Cure Serious Wounds preparations and 1 tanglefoot bag. Aldric (11.5,6.5,z10), HP41/105, physical ward20/20, Shield spell active, entangled 4 rounds, Shock Grasp staff storage discharged. Tilly invisible at east teleport circle (18.5,7.5,z0), HP14/85, ward14/14, Stealth40 this move, Mirror Image 0, Silent Image visible decoy at circle (18.5,7.5,z0), residual entanglement duration TBD. West conduit destroyed; east conduit active. No surrender.
+
+| HV-0051 | Ket R10: DM-reported three attacks versus adjacent Aldric; first hits for 21 physical, following two miss. Aldric Bulwark physical shield20→0, 1 damage penetrates to real HP41→40/105. Ket active ward upkeep4 real HP58→54/71, physical shield refreshed8/8. DM confirms Ket successful Spellcraft assessment that visible Tilly near east circle is a false illusion; he ignores it and focuses Aldric. Initiative to Aldric R10, board rev287. |
