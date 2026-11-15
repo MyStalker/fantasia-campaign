@@ -9,13 +9,13 @@
 | Handoff ID | `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` |
 | Status | **Pending** (DM only; no Portia RP draft or final post yet) |
 | Preceding confirmed handoff | None |
-| Board revision verified | **268** |
+| Board revision verified | **269** |
 | Event source | [Hall of False Victories combat ledger](nightvale-professors-combat-log.md) |
 | Coverage start cursor (exclusive) | START (beginning of encounter event log) |
 | Coverage end cursor (inclusive) | **HV-0038** |
 | Coverage | **HV-0001 through HV-0038** (including combat surrender at Ket's Round 7) |
 | Chronicle reference | None yet; await Portia RP draft, DM approval and exact sent/replied exchange |
-| Next meaningful player decision | **Ket responds to Aldric's surrender and decides what happens to the professors** |
+| Next meaningful player decision | **Pending Round 7 NPC turns; return to Ket after approved resolution** |
 
 ### Confirmed event range in chronological order
 
@@ -147,3 +147,9 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 - **Aldric surrenders on behalf of BOTH professors** when he sees how seriously Tilly has been wounded. This is the decisive ending, not a surrender initiated by Tilly. No further combat actions. Aldric HP65/105 ward10/20; Tilly conscious HP17/85, glued/entangled; Ket59/71, Silverspoon50/50 ward off. Player-facing HP now visible on Battleboard for both faculty.
 - **Narrative handoff:** At Nightvale's Abjuration Department, Ket and Silverspoon faced stern defensive abjurer Aldric Voss and exuberant illusionist Tilly Widderspark. Both deployed protective wards; Tilly's mirror images and an apparently conjured crocodile complicated the fight, while Aldric's force magic penetrated Ket's physical ward. Silverspoon repeatedly healed Ket and immobilized Tilly using a thrown tanglefoot bag. Ket demolished Tilly's mirror doubles, delivered a punishing Triumph-assisted assault, and destroyed one of the two illusion conduits. Aldric raised a warding line Ket could fly over, and Tilly interfered with a teleportation circle, temporarily preventing Ket from using it. Ket released Triumph behind Tilly, transformed into an eagle, crossed the warding line and flanked her. Aldric's attempted spell failed, and Tilly could not break free. Ket then struck three times in a devastating onslaught; both professors' magical defenses were overwhelmed, leaving Tilly bloodied and dangerously wounded. **Aldric, witnessing his longtime companion's injuries, called for the fighting to stop and surrendered for them both.** Allow Ket to respond. Do not reveal hidden professor motives or mechanical resource totals in RP prose.
 - **Pending existing H001:** Update coverage under the same open pending handoff ID; last confirmed cursor remains START. No new H002, no confirmed Portia draft/DM-Ket exchange yet.
+
+
+### DM correction to Round 7: mirror images (board revision 269)
+**Authoritative correction superseding HV-0037/HV-0038 and all conclusions of surrender:** Ket's three Round 7 attacks (18, 19, 17) each struck and destroyed one of Tilly's three Mirror Image duplicates. **No attack struck real Tilly; no damage was dealt.** Thus the proposed/previously applied False Wounds (15), Tilly shield depletion (14), Aldric Ward Resonance (10), and 15 real HP injury did not occur. Tilly restored to **32/85 real HP, physical ward 14/14**, Mirror Image **0 duplicates**, False Wounds **1/2 remaining**. Aldric stays **65/105 real HP, ward 20/20**, Ward Resonance unused R7. Ket retains R7 ward cost 4 real HP, so **59/71 real HP, shield8/8**, ki5/7; full attack spent. **Aldric did not surrender, and combat continues.** Next initiative Aldric, Round7. The previous attempted ending is explicitly void, not a canonical RP event. All three images have disappeared. Battleboard rev269.
+
+**Handoff status:** H001 remains pending and **must not be used for RP drafting yet**. Its superseded Round7 surrender capsule is invalid; reconcile it after completing the current round. No checkpoint confirmation or new H002.
