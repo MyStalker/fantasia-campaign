@@ -9,13 +9,13 @@
 | Handoff ID | `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` |
 | Status | **Pending** (DM only; no Portia RP draft or final post yet) |
 | Preceding confirmed handoff | None |
-| Board revision verified | **281** |
+| Board revision verified | **286** |
 | Event source | [Hall of False Victories combat ledger](nightvale-professors-combat-log.md) |
 | Coverage start cursor (exclusive) | START (beginning of encounter event log) |
-| Coverage end cursor (inclusive) | **HV-0046** |
-| Coverage | **HV-0001 through HV-0046** (corrected Round 7 and Round 8; combat ongoing) |
+| Coverage end cursor (inclusive) | **HV-0050** |
+| Coverage | **HV-0001 through HV-0050** (through Round 9, combat ongoing) |
 | Chronicle reference | None yet; await Portia RP draft, DM approval and exact sent/replied exchange |
-| Next meaningful player decision | **Ket (Sky), beginning of Round 9** |
+| Next meaningful player decision | **Ket (Sky), beginning of Round 10** |
 
 ### Confirmed event range in chronological order
 
@@ -69,7 +69,7 @@ Do **not** include exact hidden faculty HP, unused abilities, secret tactics/mot
 
 - Last confirmed handoff: **none**.
 - Last confirmed inclusive event cursor: **START** (no previous event handoff yet).
-- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0046.
+- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0050.
 - On **Continue from BATTLEBOARD**, verify revision/event range; create or reuse the one provisional Portia RP draft. Confirm only with the final DM/Ket exchange according to `BATTLEBOARD_PROTOCOL.md` and `RP_PROTOCOL.md`. Then archive and advance the confirmed cursor to HV-0031.
 
 
@@ -115,7 +115,7 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 31. **HV-0031, Silverspoon R5 (DM corrected):** Leaves her physical ward OFF (shield0/8), spending no HP. Moves adjacent Ket at (6.5,7.5,z10). HP remains50/50; two Cure Serious Wounds remain. Advances to Round6 Ket; original rev257, corrected rev258.
 
 ### Latest verified pending handoff — revision 258
-- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff; covering START→HV-0046; no Portia draft or final exchange yet.
+- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff; covering START→HV-0050; no Portia draft or final exchange yet.
 - **Ket:** Round6 next; (5.5,7.5,z10), HP67/71, AC22 (touch17), physical shield8/8, ki5/7; Barkskin and Resist Fire10 active; Shield spell gone. Western teleportation circle cannot be used on this turn due to failed False Destination Will save (16 vs DC18).
 - **Silverspoon:** (6.5,7.5,z10), HP50/50, ward OFF shield0/8, attunement unspecified; Cure Serious2, other healing depleted.
 - **Aldric:** (11.5,6.5,z10), HP73/105, shield20/20, Shield spell active, 1 Dispel Magic remains; Warding Line AC10/hardness5/HP20 expires end R6.
@@ -133,7 +133,7 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 36. **HV-0036 Warding Line:** Expires end R6 and removed rev263.
 
 ### Latest verified pending handoff — revision 263
-- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff, coverage START→HV-0046. Pending, not drafted or confirmed.
+- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff, coverage START→HV-0050. Pending, not drafted or confirmed.
 - **Ket:** Round7 next; Small eagle at (11.5,7.5,z10); HP63/71, AC22 touch17, physical ward8/8, ki5/7. Triumph released behind Tilly and threatening, AoOs only, no attacks yet.
 - **Silverspoon:** (11.5,8.5,z10), HP50/50, ward OFF; Cure Serious2 including one readied if Ket drops below40.
 - **Aldric:** (11.5,6.5,z10), HP65/105, physical ward20/20, Shield spell active.
@@ -171,4 +171,13 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 - **HV-0046:** Visible decoy object with Tilly's name and portrait, token `80f27d0d-eeca-47dd-81c4-4ac0e373ac74`, at (18.5,7.5,z0). Real Tilly invisible (17.5,7.5,z0). Do NOT tell Portia outright which figure is an illusion.
 - **Latest DM state:** Round9 Ket next, (11.5,7.5,z10), HP46/71, physical shield8/8, ki5/7. Silverspoon (11.5,8.5,z10), HP50/50 ward off, Cure Serious1, tanglefoot bag1. Aldric (11.5,6.5,z10), HP49/105 physical ward20/20, Shield active, entangled5 rounds remaining, Shocking Grasp spent. Tilly invisible at (17.5,7.5,z0), HP20/85 ward14/14, Stealth48, residual entangle duration unverified, mirror images none; visual likeness at eastern circle.
 - **Player-facing summary:** Ket's three strikes whiffed against Aldric. The abjurer answered with a carefully cast force spell that struck Ket with exceptional force, leaving him badly hurt despite his physical ward. Tilly slipped quietly away near the eastern circle, while another visible Tilly appeared there. Silverspoon swiftly treated Ket's injuries with a powerful healing preparation. Ket now makes the next decision at Round9. Do not disclose Tilly's hidden true position, invisibility's success details, or the duplicate's nature.
-- **Pending H001:** Same pending ID, coverage START→HV-0046; prior surrender narrative is definitively void. Last confirmed cursor START until Portia RP exact exchange is confirmed.
+- **Pending H001:** Same pending ID, coverage START→HV-0050; prior surrender narrative is definitively void. Last confirmed cursor START until Portia RP exact exchange is confirmed.
+
+## Round 9 complete — HV-0047 through HV-0050 (rev286)
+- HV-0047 Ket R9: two misses and third hit for 14 physical damage, fully absorbed by Aldric ward20→6, Aldric real HP49 unchanged. Ket physical ward upkeep4 real HP46→42, refreshed8/8.
+- HV-0048 Aldric R9: pays ward upkeep8 real HP49→41, shield refreshed20/20; successfully casts defensively while entangled (concentration22 vs DC17, entangled concentration25 vs DC16). Force Bolt ranged touch26 vs Ket touch17 hits, 4 force damage real HP42→38, bypasses physical shield. Entangled 4 rounds remain.
+- HV-0049 Tilly R9: pays ward upkeep6 real HP20→14, shield14/14; hidden invisible moves to east teleport circle (18.5,7.5,z0), Stealth40; maintains Silent Image decoy near circle. Not teleported yet. No images left.
+- HV-0050 Silverspoon R9: last Cure Serious Wounds heals Ket20 (3d8=8+3+4, +5) from38→58/71; Silverspoon remains50/50, ward off, CSW0, tanglefoot1.
+- **Pending DM-only state at Ket Round10:** Ket HP58/71 shield8/8, ki5/7, Small eagle at (11.5,7.5,z10); Silverspoon HP50/50 ward off, healing CSW0, tanglefoot1, adjacent (11.5,8.5,z10); Aldric HP41/105 shield20/20, Shield active, entangled 4 rounds, staff storage expended, (11.5,6.5,z10); Tilly HP14/85 shield14/14 invisible with Stealth40 and Silent Image decoy at east teleport circle (18.5,7.5,z0), zero Mirror Images. Combat ongoing.
+- **RP-facing summary:** Ket's third blow landed on Aldric but the abjurer's ward swallowed the damage. Aldric responded with another force spell, wounding Ket, before Silverspoon restored him with her final strong healing preparation. A visible Tilly-like figure remains near the eastern teleportation circle, while the professor herself has vanished from sight. Ket is next. Avoid disclosing decoy's illusory nature or Tilly's true location.
+- **Checkpoint:** Pending H001 unchanged and not finalized; last confirmed cursor START.
