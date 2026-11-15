@@ -101,3 +101,6 @@ Round7 Ket up. Ket eagle at (11.5,7.5,z10), HP63/71, physical shield8/8, ki5/7, 
 - Tilly: invisible at east conduit (15.5,5.5,z0), HP26/85, physical shield14/14, no mirror images, escaped glued location using Mirror Step. Tanglefoot residual entangle TBD. Player-facing token hidden.
 - Silverspoon: (11.5,8.5,z10), HP50/50, ward off, Cure Serious Wounds2, tanglefoot bags1.
 - Combat continues. Previous false surrender remains void.
+
+## Round 8 confirmed event
+| HV-0042 | Ket R8: DM reports three attacks at Aldric, raw attack dice 2, 1, 2; all miss. No damage to Aldric and no ki expenditure confirmed. Ket's active physical ward automatically costs 4 real HP at R8 turn start, 47→43/71, refreshing shield 2/8→8/8. Ket remains Small eagle at (11.5,7.5,z10). Initiative advanced to Aldric, Round8. Board rev277. |
