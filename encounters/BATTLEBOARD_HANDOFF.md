@@ -9,13 +9,13 @@
 | Handoff ID | `FANTASIA-HALL-OF-FALSE-VICTORIES-H001` |
 | Status | **Pending** (DM only; no Portia RP draft or final post yet) |
 | Preceding confirmed handoff | None |
-| Board revision verified | **258** |
+| Board revision verified | **263** |
 | Event source | [Hall of False Victories combat ledger](nightvale-professors-combat-log.md) |
 | Coverage start cursor (exclusive) | START (beginning of encounter event log) |
-| Coverage end cursor (inclusive) | **HV-0031** |
-| Coverage | **HV-0001 through HV-0031** (all confirmed through Ket's Round 6 decision) |
+| Coverage end cursor (inclusive) | **HV-0036** |
+| Coverage | **HV-0001 through HV-0036** (all confirmed through Ket's Round 7 decision) |
 | Chronicle reference | None yet; await Portia RP draft, DM approval and exact sent/replied exchange |
-| Next meaningful player decision | **Ket (Sky), start of Round 6** |
+| Next meaningful player decision | **Ket (Sky), start of Round 7** |
 
 ### Confirmed event range in chronological order
 
@@ -69,7 +69,7 @@ Do **not** include exact hidden faculty HP, unused abilities, secret tactics/mot
 
 - Last confirmed handoff: **none**.
 - Last confirmed inclusive event cursor: **START** (no previous event handoff yet).
-- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0031.
+- Open unconfirmed handoff: `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, **Pending**, coverage START→HV-0036.
 - On **Continue from BATTLEBOARD**, verify revision/event range; create or reuse the one provisional Portia RP draft. Confirm only with the final DM/Ket exchange according to `BATTLEBOARD_PROTOCOL.md` and `RP_PROTOCOL.md`. Then archive and advance the confirmed cursor to HV-0031.
 
 
@@ -115,7 +115,7 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 31. **HV-0031, Silverspoon R5 (DM corrected):** Leaves her physical ward OFF (shield0/8), spending no HP. Moves adjacent Ket at (6.5,7.5,z10). HP remains50/50; two Cure Serious Wounds remain. Advances to Round6 Ket; original rev257, corrected rev258.
 
 ### Latest verified pending handoff — revision 258
-- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff; covering START→HV-0031; no Portia draft or final exchange yet.
+- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff; covering START→HV-0036; no Portia draft or final exchange yet.
 - **Ket:** Round6 next; (5.5,7.5,z10), HP67/71, AC22 (touch17), physical shield8/8, ki5/7; Barkskin and Resist Fire10 active; Shield spell gone. Western teleportation circle cannot be used on this turn due to failed False Destination Will save (16 vs DC18).
 - **Silverspoon:** (6.5,7.5,z10), HP50/50, ward OFF shield0/8, attunement unspecified; Cure Serious2, other healing depleted.
 - **Aldric:** (11.5,6.5,z10), HP73/105, shield20/20, Shield spell active, 1 Dispel Magic remains; Warding Line AC10/hardness5/HP20 expires end R6.
@@ -123,3 +123,21 @@ Ket tears into Tilly in Round4 with two severe attacks. Parts of the wounds shim
 - **Conduits:** Western destroyed; eastern at (15.5,5.5,z0), HP15/15 active.
 - **Player-facing capsule:** Ket shattered the western illusion conduit and moved onto the nearby teleportation circle. Aldric reinforced his magical defenses and attempted to strip Ket's Barkskin, but the spell held. Tilly's illusion tampered with the circle, preventing Ket's next attempted transfer. Silverspoon moved beside Ket, keeping her physical ward inactive to conserve vitality. Ket acts next, start of Round6. Do not reveal hidden professor HP, exact tactics, or private resource counts.
 - **Checkpoint:** Last confirmed remains START; this is a revision to the existing Pending H001, not new H002. Confirm only after Portia RP draft and paired DM/Ket exchange.
+
+
+### Confirmed Round 6 events — HV-0032 to HV-0036
+32. **HV-0032 Ket:** Free action releases Triumph behind Tilly, threatening for attacks of opportunity, without attacking; standard transforms to Small eagle; move flies to (11.5,7.5,z10), west adjacent to Tilly, over Warding Line. Ward upkeep4 HP 67→63, shield8/8. Rev259.
+33. **HV-0033 Aldric:** 8 real HP ward upkeep 73→65, shield20/20; defensive Force Bolt concentration d20 4+minimum CL5=9 vs DC17 failed; no attack/damage, no Triumph AoO. Rev260.
+34. **HV-0034 Tilly:** 6 real HP ward upkeep 38→32, shield14/14; Strength escape d20 10 vs DC17 fails. Remains glued/entangled, three Mirror Images. No Triumph AoO. Rev261.
+35. **HV-0035 Silverspoon:** Flies to (11.5,8.5,z10) adjacent Ket, keeps ward off and HP50/50, readies Cure Serious Wounds only if Ket falls below40 HP before next Silverspoon turn. Two doses remain unless triggered. Rev262; Round7 Ket.
+36. **HV-0036 Warding Line:** Expires end R6 and removed rev263.
+
+### Latest verified pending handoff — revision 263
+- **Same pending ID:** `FANTASIA-HALL-OF-FALSE-VICTORIES-H001`, no prior confirmed handoff, coverage START→HV-0036. Pending, not drafted or confirmed.
+- **Ket:** Round7 next; Small eagle at (11.5,7.5,z10); HP63/71, AC22 touch17, physical ward8/8, ki5/7. Triumph released behind Tilly and threatening, AoOs only, no attacks yet.
+- **Silverspoon:** (11.5,8.5,z10), HP50/50, ward OFF; Cure Serious2 including one readied if Ket drops below40.
+- **Aldric:** (11.5,6.5,z10), HP65/105, physical ward20/20, Shield spell active.
+- **Tilly:** (12.5,7.5,z10), HP32/85, physical ward14/14, 3 Mirror Images, entangled/glued.
+- **Terrain:** Warding Line expired, western conduit destroyed, eastern conduit active.
+- **Player-facing capsule:** Ket shouted that the professors would face his claws, released Triumph to threaten Tilly from behind, transformed into a smaller eagle and swept over the warding line to the professor's side. Aldric attempted to cast against him but his spell fizzled; Tilly struggled unsuccessfully against the adhesive binding her. Silverspoon flew into position beside Ket, ready to heal him if gravely wounded. The warding line faded at round's end. Do not reveal secret faculty stats, their remaining ability counts or private tactical considerations.
+- **Checkpoint unchanged:** Last confirmed cursor START; only H001 Pending is open. Do not allocate H002 until the exact sent exchange is archived and confirmed.
