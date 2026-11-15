@@ -113,3 +113,5 @@ Round7 Ket up. Ket eagle at (11.5,7.5,z10), HP63/71, physical shield8/8, ki5/7, 
 
 ### Current verified decision checkpoint rev281
 Round9 Ket up. Ket eagle (11.5,7.5,z10), 46/71 real HP, ward8/8 physical, ki5/7. Silverspoon adjacent (11.5,8.5,z10), HP50/50, ward off, one Cure Serious Wounds and one tanglefoot bag. Aldric (11.5,6.5,z10), HP49/105, ward20/20, Shield spell active, entangled 5 more rounds, Shocking Grasp charge used. Tilly (17.5,7.5,z0) **invisible** HP20/85 ward14/14, base Stealth+12, R8 total Stealth48, 0 mirror images, Silent Image casting underway; decoy visible at (18.5,7.5,z0). Pending residual entanglement duration TBD. No surrender.
+
+| HV-0047 | Ket R9: Three DM-reported attacks on adjacent Aldric, first two miss, third hits for 14 physical damage. Aldric physical ward 20→6/20 absorbs entire 14; Aldric real HP remains49/105. Ket's active physical ward R9 upkeep cost4 real HP 46→42/71, shield refreshed8/8. No ki expenditure specified, retains 5/7. Initiative advanced to Aldric R9. Board revision283. |
