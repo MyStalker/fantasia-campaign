@@ -151,3 +151,18 @@ Round12 Ket next: Small eagle at (11.5,7.5,z10), HP43/71 ward physical8/8, ki5/7
 
 ## Confirmed retcon to Round 11 Silverspoon — revision 296
 **HV-0060: Supercedes HV-0059 only.** DM replaces Silverspoon R11 successful Aid Another for Ket's AC with a fungal stun vial throw at Tilly. Silverspoon takes a five-foot step from (12.5,7.5,z10) to (13.5,7.5,z10), outside Aldric's threatened reach; throws fungal stun vial at visible Tilly (18.5,7.5,z0), second 20-ft range increment giving -2 to base +6 ranged touch. Rolled natural 1 (+4 total5): automatic MISS. No stun/save check, no Tilly damage, and no effect; fungal stun vials remaining1 of initial2. **Remove the +2 Aid Another AC bonus from Ket.** No other R11 turns are altered. Combat Round12 Ket remains next. Battleboard revision296. The fungal stun vial's homebrew save DC and condition remain undefined, to be adjudicated before a future successful hit. The original HV-0059 Aid Another roll is historical but VOID as a combat outcome.
+
+
+## FINAL CANONICAL ENDING — DM-ADJUDICATED ROUND 12
+
+| Event | Description |
+|---|---|
+| **HV-0061** | **Ket R12:** At start of Round12, active physical ward upkeep costs 4 real HP: Ket43→39/71, refreshed physical ward8/8. Ket turns his attack on Tilly (east teleport circle) and, by explicit DM ruling, **takes her down/incapacitates her**. Her active physical ward was OFF, Mirror Images zero, False Wounds exhausted. Board HP shown as **0/85 downed marker**; DM did not provide actual finishing damage, lethality, or numerical negative HP. Do not invent a roll, attack sequence, mode of delivery, or death. Ki remains5/7 unless later revised. |
+| **HV-0062** | **Encounter ends by Aldric's surrender:** Seeing Tilly fall, **Professor Aldric Voss surrenders**. No further Aldric, Tilly, or Silverspoon combat actions. Aldric HP24/105 with R11 Bulwark physical shield20/20 at surrender; no R12 upkeep deducted because R12 never reached his initiative. Tilly down/incapacitated; exact physical condition and stabilization to be settled in RP. Ket39/71 ward8/8, Silverspoon50/50 ward OFF, all at board revision297. This is the **only canonical surrender**, superseding the previously imagined premature surrender after the corrected Round7 mirror-image attack. |
+
+### Final confirmed encounter state (revision 297)
+- **Outcome:** Ket and Silverspoon victorious. Tilly down/incapacitated on eastern teleport circle (18.5,7.5,z0), HP shown 0/85 as downed display, no claim that she died. Aldric at (11.5,6.5,z10), surrendered, HP24/105, Bulwark shield20/20, Shield spell previously active, entangled from Silverspoon's tanglefoot. No new R12 staff attack or ward upkeep.
+- **Ket/Sky:** Small eagle (11.5,7.5,z10), HP39/71, physical shield8/8, ki5/7, Barkskin and Resist Energy (fire10) remain active unless elapsed durations adjudicated; Shield was dispelled earlier. He has not responded to surrender.
+- **Silverspoon:** (13.5,7.5,z10), HP50/50, ward OFF; Cure Serious0, Cure Moderate0, Cure Light0, fungal stun vial1, tanglefoot bag1. Last R11 vial missed on natural1. No R12 action taken.
+- **Terrain:** west illusion conduit destroyed, east conduit active; warding line expired. Teleportation circles remain as established. Tilly's decoy and mirror images gone. Tilly's ward OFF; Aldric ward active as last known. Loot and disposition unresolved.
+- **RP handoff:** Ket's finishing strike drops Tilly; Aldric calls the surrender to protect his fallen colleague. Preserve his grave, protective manner and Tilly's irreverent identity, without prematurely resolving survival, treatment, disarmament, loot, or the response Ket gives.
