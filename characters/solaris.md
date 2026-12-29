@@ -3,7 +3,7 @@
 **Status:** DM-confirmed character dossier (2026-12-29); original arc-planning profile not recovered. Unknown details below remain open.
 
 ## Identity and relationships
-- Anthropomorphic avian griffoness, princess of Cindara, daughter of the queen.
+- Anthropomorphic avian phoenix princess of Cindara, daughter of the queen; previously described as having griffon form.
 - Ket's committed romantic partner. Ket chose Solaris as his partner; she helped him recognize that he deserved a life beyond duty and grief.
 - Their mutually desired master/slave romantic relationship is expressed through collaring. The collar is a commitment between master and slave, a symbol of devotion between both, and a deeply affectionate gesture, with wedding-like emotional significance. Specific formal vows, rites, and legal consequences are not established here.
 - Solaris promised Ket his collar a week before the current scene. She intends to present him to her mother as her boyfriend; the collaring itself has not yet been played.
