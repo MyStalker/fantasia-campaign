@@ -1,21 +1,19 @@
-# Active RP Context — Before the Queen's Audience
+# Active RP Context — Nightvale Balcony
 
 **Campaign:** Fantasia, Portia's solo Pathfinder First Edition game.
-**Status:** The DM confirmed a significant scene transition and intervening outcomes on 2026-12-29. No verbatim finalized posts/player replies for those intervening scenes have been supplied; do not invent them.
-**Last archived verbatim exchange:** [The professors answer Sky's peace appeal, and Sky challenges Aldric](history/rp-nightvale-abjuration-first-confrontation.md#dm-sent-final--the-professors-answer-skys-peace-appeal). That encounter is now superseded as an active scene, not erased from history.
+**Latest confirmed exchange:** [Solaris presents the collar; Ket promises to live](history/rp-nightvale-balcony-collaring.md#portia-replied--a-promise-to-live).
+**Intervening events:** Ket defeated the professors, infiltrated the enemy airship, defeated the cavalry captain (the posted DM dialogue calls Ket the slayer of Sparta), broke his were-gryphon curse with Solaris's true love's kiss, and rested. Exact rolls, recovery and intermediate posts are not supplied.
 
-## Confirmed intervening outcomes (DM summary)
-- Ket defeated the professors, infiltrated the enemy airship, and defeated the cavalry captain.
-- Solaris and Ket's true love's kiss broke Ket's were-gryphon curse. Ket is in his true form again.
-- Ket rested in a brief scene immediately before the planned balcony scene.
-- Exact rolls, resource expenditures, intermediate dialogue, recovery outcomes and timeline details are not supplied; no assumptions about them.
+## Current scene
+- A balcony at Nightvale, before the imminent audience with Solaris's mother, the queen. Solaris has shut the doors for privacy. Pouring rain and crashing thunder; noon appears like night.
+- Solaris wishes to introduce Ket as her boyfriend. She has taken his promised collar from a jewelry box; the collar is leather, velvet-lined and enchanted, with unspecified magic properties.
+- The collar signifies an affectionate, mutually desired master/slave commitment of wedding-like significance. Solaris's characterization and motivations are documented in [her dossier](characters/solaris.md).
+- Ket has explicitly accepted, grasping Solaris's wrists and directing them towards his neck. He told her that he has been too willing to die for causes and that she has made him feel that his life and future are worth living.
 
-## Upcoming scene (DM direction; not yet played)
-- Ket and Princess Solaris are soon to meet Solaris's mother, the queen. On a nearby balcony, Solaris intends to offer the collar promised a week ago and subsequently present Ket as her boyfriend.
-- A collar is a commitment between master and slave, a symbol of mutual devotion and deeply affectionate gesture with wedding-like emotional significance. Do not invent specific rites, legal consequences or vows.
-- Solaris is passionate, practical, stylish, playful, assertive, and teasing. She resents oppressive expectations associated with being a phoenix, hates worship, lies and insincerity, and treasures Ket's sincere treatment and submission.
-- Solaris both seeks the queen's approval and rebels against her; she wants her own path and is tempted to spite her mother. Current conviction: justice without hesitation, which risks rash judgment. See [Solaris's dossier](characters/solaris.md).
-- Scene intent: tender romantic commitment, with Solaris's initiative and personality apparent. Do not decide Ket's acceptance or actions. The actual collaring has not been confirmed.
+## Latest actual player reply (pivotal excerpt)
+> "Princess Solaris, I won't die for you; I'll live for you. I'll take care of myself for you. I'll do my best to be happy for you. I'll live a life I thought was lost forever for you."  He gently grasped her wrists, directing them towards his neck.  "So go on. Make our future real."
 
-## Response boundary
-Draft an opening that sets the balcony scene and presents Solaris's promised collar; stop at meaningful opportunity for Ket to respond. Archive only finalized sent posts and actual replies.
+## Next response boundary (DM direction; not yet sent)
+Solaris tears up a little, turns away momentarily, then points down to guide him to his knees. Focus on emotional expression and the meticulous physical fastening of the leather, velvet-lined enchanted collar. No repeat of her recently established trust exposition; no invented enchantment effect or formal vow. Ket's explicit consent permits her to begin fastening, but do not fabricate his voluntary kneeling or additional responses. Actual completed collaring is not yet archived.
+
+No new numerical mechanics or resources have been confirmed in this exchange.
