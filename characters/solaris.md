@@ -12,15 +12,18 @@
 ## Personality and motivation
 - Passionate, practical, and a little extra; loves style in everything she does.
 - Childish in temperament, playful, assertive, and fond of teasing Ket. Typically initiates things with him and does not ask twice when convinced something is good for him. Preserve Ket's player agency, including voluntary participation in the ceremony.
-- Has long yearned for freedom.
+- Has long yearned for freedom from the oppressive expectations placed upon her as a phoenix. Hates being worshipped; she might even be charmed by someone who treats her rudely, so long as it is sincere.
+- Hates insincerity and lies more than anything. Ket was the first person she ever communicated with (DM wording; exact circumstances not yet documented). He treats her sincerely, and his submission is sincere rather than the placation she receives from others.
+- Her relationship with the queen combines approval-seeking and teenage-style rebellion. She wants to demonstrate she is following her own path above all, does not fully recognize what she actually wants, and sometimes looks for opportunities to spite her mother.
+- **Approved flaw:** her determination to enforce justice immediately can become impulsive judgment and an unwillingness to reconsider. Ket may help balance this with compassion.
 - Current motivation: enforce justice without hesitation, believing that hesitation allowed Nightvale Academy to become as bad as it did.
 
 ## Latest DM-confirmed continuity
 After defeating the professors, infiltrating the enemy airship and defeating the cavalry captain, Ket broke his were-gryphon curse through true love's kiss with Solaris and returned to his true form. He subsequently rested. The upcoming planned scene is a tender balcony moment before meeting the queen; no collaring outcome is yet confirmed.
 
 ## Open character questions
-- What has constrained her freedom, and how does her mother relate to those constraints?
+- Specific history of the expectations placed upon her as a phoenix, and how the queen has enforced them, remains open.
 - What does she fear or struggle with privately, beyond her established failing health?
-- How does she distinguish decisive justice from rash or unjust judgement?
+- How her impulsive pursuit of justice manifests in specific dilemmas remains to be explored.
 - What obligations and limits does Solaris recognize in the collar commitment beyond mutual devotion?
 - Exact personal backstory, speech examples, and specific religious ritual requirements remain undocumented.
