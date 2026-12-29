@@ -6,7 +6,7 @@
 - Anthropomorphic avian phoenix princess of Cindara, daughter of the queen; previously described as having griffon form.
 - Ket's committed romantic partner. Ket chose Solaris as his partner; she helped him recognize that he deserved a life beyond duty and grief.
 - Their mutually desired master/slave romantic relationship is expressed through collaring. The collar is a commitment between master and slave, a symbol of devotion between both, and a deeply affectionate gesture, with wedding-like emotional significance. Specific formal vows, rites, and legal consequences are not established here.
-- Solaris promised Ket his collar a week before the current scene. She intends to present him to her mother as her boyfriend; the collaring itself has not yet been played.
+- Solaris promised Ket his collar a week before the current scene. She intends to present him to her mother as her boyfriend; the balcony scene has begun and Ket has explicitly accepted the collar; its physical fastening is pending confirmed RP.
 - She has failing health and an exceptionally sophisticated ward that compensates for it. Exact diagnosis, stats and prognosis remain unrecorded.
 
 ## Personality and motivation
@@ -19,7 +19,7 @@
 - Current motivation: enforce justice without hesitation, believing that hesitation allowed Nightvale Academy to become as bad as it did.
 
 ## Latest DM-confirmed continuity
-After defeating the professors, infiltrating the enemy airship and defeating the cavalry captain, Ket broke his were-gryphon curse through true love's kiss with Solaris and returned to his true form. He subsequently rested. The upcoming planned scene is a tender balcony moment before meeting the queen; no collaring outcome is yet confirmed.
+After defeating the professors, infiltrating the enemy airship and defeating the cavalry captain, Ket broke his were-gryphon curse through true love's kiss with Solaris and returned to his true form. He subsequently rested. In the [confirmed balcony exchange](../history/rp-nightvale-balcony-collaring.md), Solaris presented the promised collar and Ket tenderly accepted it, promising to live for her, take care of himself and seek happiness rather than give his life for another cause. The collar is leather, velvet-lined and enchanted; exact properties remain unspecified. Physical fastening is pending confirmed RP.
 
 ## Open character questions
 - Specific history of the expectations placed upon her as a phoenix, and how the queen has enforced them, remains open.
