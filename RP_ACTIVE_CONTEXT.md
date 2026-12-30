@@ -17,6 +17,6 @@
 > "Alright, let's go meet this mother of yours."
 
 ## Next scene (planning only)
-- The queen is charismatic and decisive, intolerant of corruption, a moderate Arrest cultist incorporating much of Prometheus's teachings, and pushes Solaris too hard to succeed. She will be unhappy about Solaris's romantic involvement with a non-griffon and knows how to influence her daughter. See [queen's dossier](characters/queen-of-cindara.md).
+- Queen Morningstar is charismatic and decisive, intolerant of corruption, a moderate Arrest cultist incorporating much of Prometheus's teachings, and pushes Solaris too hard to succeed. She will be unhappy about Solaris's romantic involvement with a non-griffon and knows how to influence her through subtly implied disappointment, rather than explicit pressure that provokes rebellion. DM intends her to remark that Ket barely survived, did much of the work, and saved Nightvale as a false phoenix when she had expected Solaris to handle it herself. Intended direction: Solaris becomes more devoted to Arrest and increasingly overzealous about justice; Ket may notice or challenge the manipulation. No outcome yet confirmed. See [queen's dossier](characters/queen-of-cindara.md).
 - Solaris desires approval yet rebels against her mother, resents being worshipped and seeks her own path. See [Solaris dossier](characters/solaris.md).
 - DM asked for planning only, no RP post yet. Preserve Ket's player agency. No new numerical mechanics or resource changes confirmed.
