@@ -1,19 +1,22 @@
-# Active RP Context — Nightvale Balcony
+# Active RP Context — The Queen's Audience
 
 **Campaign:** Fantasia, Portia's solo Pathfinder First Edition game.
-**Latest confirmed exchange:** [Solaris presents the collar; Ket promises to live](history/rp-nightvale-balcony-collaring.md#portia-replied--a-promise-to-live).
-**Intervening events:** Ket defeated the professors, infiltrated the enemy airship, defeated the cavalry captain (the posted DM dialogue calls Ket the slayer of Sparta), broke his were-gryphon curse with Solaris's true love's kiss, and rested. Exact rolls, recovery and intermediate posts are not supplied.
+**Latest confirmed exchange:** [Solaris fastens Ket's collar; Ket is ready to meet the queen](history/rp-nightvale-balcony-collaring.md#portia-replied--ready-to-meet-the-queen).
+**Intervening events:** Ket defeated the professors, infiltrated the enemy airship and defeated the cavalry captain (called the slayer of Sparta in posted dialogue), broke his were-gryphon curse through Solaris's true love's kiss, and rested. Exact mechanics and intervening posts not supplied.
 
 ## Current scene
-- A balcony at Nightvale, before the imminent audience with Solaris's mother, the queen. Solaris has shut the doors for privacy. Pouring rain and crashing thunder; noon appears like night.
-- Solaris wishes to introduce Ket as her boyfriend. She has taken his promised collar from a jewelry box; the collar is leather, velvet-lined and enchanted, with unspecified magic properties.
-- The collar signifies an affectionate, mutually desired master/slave commitment of wedding-like significance. Solaris's characterization and motivations are documented in [her dossier](characters/solaris.md).
-- Ket has explicitly accepted, grasping Solaris's wrists and directing them towards his neck. He told her that he has been too willing to die for causes and that she has made him feel that his life and future are worth living.
+- Ket and Solaris are on the Nightvale balcony; rain and thunder obscure the noon daylight. Solaris has fastened the leather, velvet-lined enchanted collar and their romantic commitment is completed. Exact enchantment effects unknown.
+- Ket promised to live, care for himself and seek happiness rather than die for another cause. Solaris expressed affectionate delight and insisted he keep his promise. Ket accepted tearfully, inspected his collar and stood.
+- Solaris intends to introduce Ket as her boyfriend to her mother, the queen. No audience dialogue or arrival yet confirmed.
 
-## Latest actual player reply (pivotal excerpt)
-> "Princess Solaris, I won't die for you; I'll live for you. I'll take care of myself for you. I'll do my best to be happy for you. I'll live a life I thought was lost forever for you."  He gently grasped her wrists, directing them towards his neck.  "So go on. Make our future real."
+## Latest actual player reply
+> As she touched his cheeks, she would feel his fur wet with tears. Her pet sniffled and gave only an enthusiastic nod in answer. There was nothing more to say, nothing that they both didn't already know. The fox murred, pressing his face further into her hands. He rubbed his whiskers against her thigh before standing up.
+>
+> He ran a finger along the collar; already it felt like a part of him.
+>
+> "Alright, let's go meet this mother of yours."
 
-## Next response boundary (DM direction; not yet sent)
-Solaris tears up a little, turns away momentarily, then points down to guide him to his knees. Focus on emotional expression and the meticulous physical fastening of the leather, velvet-lined enchanted collar. No repeat of her recently established trust exposition; no invented enchantment effect or formal vow. Ket's explicit consent permits her to begin fastening, but do not fabricate his voluntary kneeling or additional responses. Actual completed collaring is not yet archived.
-
-No new numerical mechanics or resources have been confirmed in this exchange.
+## Next scene (planning only)
+- The queen is charismatic and decisive, intolerant of corruption, a moderate Arrest cultist incorporating much of Prometheus's teachings, and pushes Solaris too hard to succeed. She will be unhappy about Solaris's romantic involvement with a non-griffon and knows how to influence her daughter. See [queen's dossier](characters/queen-of-cindara.md).
+- Solaris desires approval yet rebels against her mother, resents being worshipped and seeks her own path. See [Solaris dossier](characters/solaris.md).
+- DM asked for planning only, no RP post yet. Preserve Ket's player agency. No new numerical mechanics or resource changes confirmed.
