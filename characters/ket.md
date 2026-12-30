@@ -50,3 +50,8 @@ The authoritative level-5 sheet has been transcribed (excluding one adult custom
 ## Silverspoon relationship — confirmed (2026-11-11)
 - Silverspoon is **not** Ket's rival; cousin **Silvertail** holds that role.
 - Ket discovered Silverspoon's hidden changeling origin; later shared a consensual romantic encounter with her and Solaris. Ket chose Solaris as his committed partner while Silverspoon remained his devoted friend with benefits. Silverspoon's luxurious airship, **Providence**, has effectively been the party's base since. Details: [Silverspoon dossier](silverspoon.md).
+
+## Restored true form and collaring — confirmed
+- The earlier were-gryphon curse information is historical: Solaris's true-love kiss broke the curse following the Nightvale faculty and cavalry confrontations, and Ket is back in his true form. Exact current mechanical resources are not yet supplied.
+- On the Nightvale balcony, Ket promised Solaris that he would live for her, take care of himself, seek happiness, and embrace a future rather than give his life for another cause. Solaris placed her promised enchanted, velvet-lined leather collar around his neck; he accepted with tears and affection and said he was ready to meet her mother. [Confirmed exchange](../history/rp-nightvale-balcony-collaring.md).
+- Collar enchantment properties and any mechanical effects remain unspecified.
