@@ -9,5 +9,10 @@
 - Nightvale was historically Arrest-aligned and opposed griffon slaveholding until Antha's corruption.
 - Cindaran griffons worship Arrest and phoenixes simultaneously.
 
+## Prometheus — confirmed teachings
+- Griffonic superiority over all other races; griffons have a duty to lead them and act with courage and chivalry.
+- Pride is a virtue; duty to the empire is above all else.
+- Queen Morningstar follows Arrest moderately while incorporating much of Prometheus's teaching. Exact reconciliation of the traditions and Prometheus's place in the divine hierarchy are not specified.
+
 ## Unknown
 Full doctrine, church hierarchy, Antha's ultimate plans, and how Ket reconciles assassination with the no-killing rule.
