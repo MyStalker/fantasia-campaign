@@ -19,7 +19,7 @@
 - **Headmistress Lavender:** Evil mind placed into former headmistress Olliander's body.
 
 ## Other significant characters
-- **Queen of Cindara:** Solaris's mother; charismatic, decisive, intolerant of corruption, moderate Arrest cultist influenced by Prometheus. [Dossier](queen-of-cindara.md).
+- **Queen Morningstar:** Queen of Cindara and Solaris's mother; charismatic, decisive, intolerant of corruption, moderate Arrest cultist influenced by Prometheus. [Dossier](queen-of-cindara.md).
 - **Princess Honey:** Details pending.
 - **Nectar:** Survived after Ket and Ariadne found alternative to mercy killing.
 - **Goldilocks:** Details pending.
