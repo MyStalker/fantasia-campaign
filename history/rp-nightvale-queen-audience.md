@@ -21,3 +21,31 @@ He glanced sideways at his princess.
 - Solaris introduced Ket as her boyfriend, visibly displaying his collar. Morningstar acknowledged the relationship, congratulated Ket, and subtly expressed disappointment in Solaris.
 - Morningstar is conducting a deep security review, with repercussions pending. Ket stated that he had discovered assistance rather than having it provided.
 - The queen has one quiet enslaved knight with a dark helmet without eye slits. Ket's reply mentions an audience/crowd; its composition and attendance are unspecified.
+
+## DM sent (final) — Untangling Nightvale's knot
+
+Morningstar: "Enchanting! Though you'll understand if I seek to build a system which venerates heroes without relying on such extraordinary efforts. My treasurer has yet to discover a reliable means of budgeting for miracles." She brushed a wing along her daughters flight feathers. They were quite the stark contrast, where Solaris was a lot of trouble in a small picture. Morningstar was a MILF who's divine visage likely struggled to fit on a coin. "But you've afforded us an opportunity to do precisely that, and I should very much like your opinion on where to begin."
+
+Morningstar's manner remained wonderfully personable, yet there was something about the way she regarded Ket that lent even her most casually posed questions considerable weight.
+
+Morningstar: "Tell me, what would Arrest have me do with the professors of Nightvale? Their assistants? Their slaves? Each played some part in sustaining this dreadful institution, though not all enjoyed the same freedoms in doing so. Where would you draw the distinction between the guilty and the innocent?" She tilted her head curiously. "How would you untangle this little knot of ours, Ket?"
+
+She turned towards her daughter with an expectant smile.
+
+Morningstar: "And you, my little sunbeam? I'd very much like to hear your thoughts on the matter."
+
+Solaris had been unusually quiet since her mother's earlier remarks. She straightened at the sudden attention, opened her beak, then glanced towards Ket, evidently hoping he'd answer first.
+
+## Portia replied — Correction and reinduction
+
+Ket inhaled through his nostrils before speaking. He had been expecting to have to handle the aftermath himself anyways, and so he had given the matter some thought already.
+
+"I think we should start from the top down," he stated. "There are definitely slaves and even perhaps a few students that deserve some punishment, but the professors and staff need correction the most urgently."
+
+He glanced at Solaris. He didn't want to do all of the talking if she had something to say.
+
+"Also, we need to remember the circumstances here. The professors were misled, tricked into manifesting Antha's perversion of Arrest's ways. They came here intending to be faithful to Arrest, or at least I hope they did. I'm not saying that absolves them. No, I think they each need to be reinducted."
+
+## Continuity update
+- Morningstar prefers institutions that honor heroes without relying on extraordinary effort, and asks Ket and Solaris how Arrest would judge professors, assistants, and slaves. Solaris defers to Ket for the initial answer.
+- Ket proposes top-down correction, prioritizing professors and staff, recognizing that some slaves/students may warrant punishment, and reinducting professors misled by Antha's perversion of Arrest. This is Ket's proposal, not a confirmed judgment or royal policy.
