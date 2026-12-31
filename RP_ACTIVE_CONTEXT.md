@@ -1,19 +1,25 @@
 # Active RP Context — The Queen's Audience
 
 **Campaign:** Fantasia, Portia's solo Pathfinder First Edition game.
-**Latest confirmed exchange:** [Ket argues for the strength of kindness](history/rp-nightvale-queen-audience.md#portia-replied--the-strength-of-kindness).
-**Previous scene:** [Solaris's completed collaring](history/rp-nightvale-balcony-collaring.md). Ket is in his true form, collar enchantment unspecified.
+**Latest confirmed exchange:** [The frightened fox act](history/rp-nightvale-queen-audience.md#portia-replied--a-frightened-fox-act).
+**Previous scene:** [Solaris's completed collaring](history/rp-nightvale-balcony-collaring.md). Collar enchantment unspecified.
 
 ## Current scene
-- Cleared-out Nightvale ballroom, storm-darkened noon; Morningstar has one quiet slave knight whose dark helmet lacks eye slits. Ket's earlier reply mentions a crowd, details unspecified.
-- Solaris introduced Ket as boyfriend. Morningstar praised Ket while implying disappointment in Solaris; deep security review underway.
-- Ket proposed top-down correction/reinduction. Solaris proposed stripping professors' titles, enslaving them, and requiring service to students to demonstrate devotion. Morningstar challenged apparent leniency and foreign/domestic perception given radical Celestia worship, deaths and Antha's escape from her reach.
-- Ket argued that kindness and trust defeated Nightvale's cruelty and should define its future. The proposals remain unadjudicated.
+- Nightvale ballroom; Morningstar has assigned Solaris the press conference tomorrow at dawn. The proposed faculty corrections remain unadjudicated.
+- Morningstar embraces Ket and Solaris, then suggests lunch and jokes about eating a fox. Solaris pecks her.
+- Ket is now in fox form by his own choice, hiding behind Solaris with a playful submissive whimper. No subsequent NPC reaction or scene transition has been sent yet.
 
-## Latest actual player reply (pivotal excerpt)
-> "But nonetheless I entered alone. And I got where we are now, I got the support I needed by opening my heart and putting trust in others. If you want my opinion, the difference you can tell parents and journalists is that Nightvale is now kind where it was once cruel."
+## Latest confirmed DM post
 
-## Next response direction (not yet played)
-- Morningstar assigns Solaris the press conference at dawn tomorrow, gently implying speaking clearly beforehand is preferable to being hounded by journalists despite Solaris's many plans. Then she visibly relaxes, puts her arms around both and asks who's hungry.
-- Morningstar hopes Solaris confronts her problems; accepts risk of overzealousness and painful failure. [Queen dossier](characters/queen-of-cindara.md); [Solaris dossier](characters/solaris.md); [faith canon](canon/arrest-and-church.md).
-- No Oobabooga for this scene. Preserve Ket's choices and archive only confirmed exchanges.
+Morningstar: "Well, the two of you seem to have your story together! There's a press conference tomorrow morning at dawn. I'll leave that in your capable hands, Sunbeam." Solaris looked rather taken aback, prompting her mother to give a little laugh. "I know, I know! You've probably got a fortnight's worth of mischief planned already. But wouldn't you rather spend it with this handsome young fox than entertaining journalists at every little stop along the way?"
+
+Morningstar's shoulders sank comfortably, and she stretched out both arms, wrapping one around her daughter and the other around Ket. She gave the pair an affectionate squeeze, evidently quite content to leave the affairs of Nightvale behind for the afternoon.
+
+Morningstar: "So! Who's hungry? Myself I could eat a fox..." Ket did not quite have the time to read her eyes before Solaris pecked her.
+
+## Latest actual player reply
+
+Ket wasn't truly intimidated by the queen's words, though he could not deny that her presence alone made his fur stand on edge. Still, mostly to mess with Solaris, he gave into the whimsy. Shifting into a fox, he scampered behind his mistress with his tail between his legs, letting out his best submissive whimper.
+
+## Pending
+- Await the next DM-sent post. The proposed soul-restoration chamber scene is not yet played.
