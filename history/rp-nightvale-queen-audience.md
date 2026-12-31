@@ -49,3 +49,32 @@ He glanced at Solaris. He didn't want to do all of the talking if she had someth
 ## Continuity update
 - Morningstar prefers institutions that honor heroes without relying on extraordinary effort, and asks Ket and Solaris how Arrest would judge professors, assistants, and slaves. Solaris defers to Ket for the initial answer.
 - Ket proposes top-down correction, prioritizing professors and staff, recognizing that some slaves/students may warrant punishment, and reinducting professors misled by Antha's perversion of Arrest. This is Ket's proposal, not a confirmed judgment or royal policy.
+
+## DM sent (final) — Solaris's harsher proposal and Morningstar's reality check
+
+Solaris: "Exactly! Though I'd strip them of their titles first. I don't care how many years they've spent studying magic or how many prayers they can recite, they've forfeited the privilege of teaching. They need a reminder that only slavehood can give them." She folded her arms, speaking with renewed conviction. "And if they're to be reinducted, they ought to demonstrate their devotion to Arrest through deeds, not words. They've done a tremendous injustice to those students. Let them spend the next few years making themselves useful to them!"
+
+Morningstar nodded appreciatively.
+
+Morningstar: "I'm pleased that neither of you would absolve them. Though removing a corrupt professor is considerably easier than ensuring their replacement isn't corrupt too." She returned her gaze to Ket. "Consider for a moment how your proposal might be received by the wider world, let alone my own kingdom. Radical Celestia worship landed us in this rather spectacular mess, and you're proposing that we reinduct those responsible into the worship of a Celestia. You and I appreciate the distinction, of course, but I fear it will be considerably less apparent to anyone looking in from the outside."
+
+The queen folded her wings neatly behind her back.
+
+Morningstar: "People are dead, my dears. And unless I've misunderstood you both, you're suggesting rather lenient punishments for those responsible. Antha remains beyond my reach, but her accomplices do not." She paused, affording them a moment to consider the predicament. "Suppose I have a journalist standing before me tomorrow morning. What story would you have me tell them? What happened at Nightvale, who will answer for it, and what has changed that might allow a mother to send her children to school and sleep soundly at night?"
+
+Solaris's brow furrowed. Evidently, she'd found condemning the professors considerably easier than determining what ought to become of their academy.
+
+## Portia replied — The strength of kindness
+
+Ket lowered his head in a subservient bow. This was a long shot, especially in Cindara, but he had to make the attempt.
+
+"Forgive me if I speak out of turn; your customs are still new to me," he apologized in advance. "Our punishments are lenient. But something I've learned when facing unbelievable cruelty from Antha is the strength of kindness. The old Nightvale was harsh, vindictive, downright medieval. Where did that get it? Brought to its knees in a mere week by a solo infiltrator. With a lot of help, yes,"
+
+He nodded at his phoenix.
+
+"But nonetheless I entered alone. And I got where we are now, I got the support I needed by opening my heart and putting trust in others. If you want my opinion, the difference you can tell parents and journalists is that Nightvale is now kind where it was once cruel."
+
+## Continuity update
+- Solaris proposed stripping professors of titles and enslaving them as a reminder, requiring them to work for those they wronged and demonstrate devotion by deeds. This is her stated proposal, not a sentence or enacted policy.
+- Morningstar challenged the public legitimacy of reinduction into Celestia worship and seemingly lenient punishment after deaths; Antha remains beyond her reach. She asked what story journalists and parents should hear.
+- Ket admitted the proposed punishments are lenient and argued that kindness and trust enabled his victory over Nightvale's cruelty. He proposes that the changed academy be kind where it once was cruel. No policy has been enacted.
