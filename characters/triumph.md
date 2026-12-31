@@ -15,7 +15,7 @@
 - Takes considerable pride in being a weapon and in having been tested in battle. Cares how other black blades perceive her and does not want to be thought a novice.
 - Vain but insecure; appreciates being properly maintained and treated as a treasure, though Solaris's enthusiasm can overwhelm her.
 - Comfortable around Ket, desires Ariadne's company, and is somewhat intimidated by Solaris.
-- Eccentric physical comedy: lounges in a lavish chair in her spiritual space, reads newspapers, wags her blade like a tail; capable of combining practical competence with ridiculous antics (including a cigarette held at the blade tip in the DM's upcoming chamber direction).
+- Eccentric physical comedy: lounges in a lavish chair in her spiritual space, reads newspapers, wags her blade like a tail; capable of combining practical competence with ridiculous antics (including smoking a cigarette inside the reflection of her blade in the confirmed mirror-chamber scene).
 - **Defining devilish trait (explicit DM direction):** extraordinarily adept at justifying herself and portraying wicked or questionable behavior in the best possible light. She can do genuinely vile things and then downplay or rationalize them so compellingly, with such a relatable personality, that others find it difficult to remember she is a devil. Do not sanitize her actions merely because her account is charming; distinguish her self-serving framing from objective events. Her likability and moral danger coexist. She need not constantly insist on being evil or make every conversation sinister.
 
 ## Motivations and character theme
@@ -39,5 +39,5 @@
 - The supplied introduction does not establish the precise origin of Triumph, the full terms of her binding, or all her spiritual abilities.
 
 ## Continuity safeguard
-The latest DM-directed scene involves Silvertail's reassembled soul and is a planned scene until the DM-sent post is confirmed. Silvertail is Ket's cousin, not Silverspoon. Do not infer a completed resurrection or a new body.
+Silvertail's reassembled soul is confirmed to appear sleeping in a weak magic mirror. Triumph explains a little essence could wake her; no essence expenditure or awakening has yet occurred. Silvertail is Ket's cousin, not Silverspoon. Do not infer a completed resurrection or a new body. [Scene chronicle](../history/rp-nightvale-silvertail-restoration.md).
 
