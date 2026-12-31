@@ -18,6 +18,7 @@ This archive reconstructs the DM's chat accounts, not a verified transcript. Nig
 - [Ariadne](characters/ariadne.md)
 - [Silvertail](characters/silvertail.md)
 - [Beatrice](characters/beatrice.md)
+- [Triumph](characters/triumph.md)
 - [Character registry](characters/registry.md)
 - [Timeline](history/timeline.md)
 - [Nightvale uprising](history/nightvale-uprising.md)
