@@ -78,3 +78,19 @@ He nodded at his phoenix.
 - Solaris proposed stripping professors of titles and enslaving them as a reminder, requiring them to work for those they wronged and demonstrate devotion by deeds. This is her stated proposal, not a sentence or enacted policy.
 - Morningstar challenged the public legitimacy of reinduction into Celestia worship and seemingly lenient punishment after deaths; Antha remains beyond her reach. She asked what story journalists and parents should hear.
 - Ket admitted the proposed punishments are lenient and argued that kindness and trust enabled his victory over Nightvale's cruelty. He proposes that the changed academy be kind where it once was cruel. No policy has been enacted.
+
+## DM sent (final) — The press conference and lunch
+
+Morningstar: "Well, the two of you seem to have your story together! There's a press conference tomorrow morning at dawn. I'll leave that in your capable hands, Sunbeam." Solaris looked rather taken aback, prompting her mother to give a little laugh. "I know, I know! You've probably got a fortnight's worth of mischief planned already. But wouldn't you rather spend it with this handsome young fox than entertaining journalists at every little stop along the way?"
+
+Morningstar's shoulders sank comfortably, and she stretched out both arms, wrapping one around her daughter and the other around Ket. She gave the pair an affectionate squeeze, evidently quite content to leave the affairs of Nightvale behind for the afternoon.
+
+Morningstar: "So! Who's hungry? Myself I could eat a fox..." Ket did not quite have the time to read her eyes before Solaris pecked her.
+
+## Portia replied — A frightened fox act
+
+Ket wasn't truly intimidated by the queen's words, though he could not deny that her presence alone made his fur stand on edge. Still, mostly to mess with Solaris, he gave into the whimsy. Shifting into a fox, he scampered behind his mistress with his tail between his legs, letting out his best submissive whimper.
+
+## Continuity update
+- Morningstar assigned Solaris the press conference at dawn tomorrow. No final faculty policy or sentence was announced in this exchange.
+- Morningstar embraced the pair and suggested lunch; Solaris pecked her in response to her fox joke. Ket voluntarily shifted into fox form and playfully hid behind Solaris.
