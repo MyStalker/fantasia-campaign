@@ -9,7 +9,7 @@
 - **Ariadne:** Starspawn spider-girl Sha'ir familiar and guide. [Dossier](ariadne.md).
 - **Pumpkin:** Important adventuring companion; details pending.
 - **Solaris:** Cindaran princess, Ket's committed partner. Passionate, practical, stylish, assertive; presently motivated to enforce justice without hesitation. [Dossier](solaris.md).
-- **Triumph:** Important adventuring companion; details pending.
+- **Triumph:** Devil inhabiting Ket's sentient rapier; playful, proud, easily flustered and extraordinarily adept at rationalizing wicked actions. Aspires to become the family's treasured heirloom and guardian. [Dossier](triumph.md).
 - **Bigwig:** Important adventuring companion; details pending.
 - **Beatrice:** Recently joined group; doctor, beloved professor, noncombat companion. [Dossier](beatrice.md).
 
