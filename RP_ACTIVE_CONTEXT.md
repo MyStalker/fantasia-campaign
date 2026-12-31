@@ -1,25 +1,38 @@
-# Active RP Context — The Queen's Audience
+# Active RP Context — Silvertail's Restored Soul
 
 **Campaign:** Fantasia, Portia's solo Pathfinder First Edition game.
-**Latest confirmed exchange:** [The frightened fox act](history/rp-nightvale-queen-audience.md#portia-replied--a-frightened-fox-act).
-**Previous scene:** [Solaris's completed collaring](history/rp-nightvale-balcony-collaring.md). Collar enchantment unspecified.
+**Latest confirmed exchange:** [Asking Ariadne](history/rp-nightvale-silvertail-restoration.md#portia-replied--asking-ariadne).
+**Previous scene:** [Morningstar's audience](history/rp-nightvale-queen-audience.md); Solaris is assigned tomorrow's dawn press conference.
 
 ## Current scene
-- Nightvale ballroom; Morningstar has assigned Solaris the press conference tomorrow at dawn. The proposed faculty corrections remain unadjudicated.
-- Morningstar embraces Ket and Solaris, then suggests lunch and jokes about eating a fox. Solaris pecks her.
-- Ket is now in fox form by his own choice, hiding behind Solaris with a playful submissive whimper. No subsequent NPC reaction or scene transition has been sent yet.
+- Chamber deep beneath Nightvale. Silvertail's soul has been reassembled and appears thin but whole, sleeping in a weak ornate magical mirror. She lacks a body.
+- Triumph hovers nearby, smoking inside her blade. Nihal (purple crow-like griffoness priestess) supports Beatrice, who fell asleep standing. Ariadne clings to Ket's neck and objects to the idea of giving essence.
+- Triumph says a little essence could wake Silvertail. Ket places a hand on the mirror and respectfully asks Ariadne for help, offering her the option to refuse. No essence expenditure, awakening, or resurrection yet confirmed.
+- Relevant dossiers: [Triumph](characters/triumph.md), [Silvertail](characters/silvertail.md), [Ariadne](characters/ariadne.md), [Beatrice](characters/beatrice.md).
 
 ## Latest confirmed DM post
 
-Morningstar: "Well, the two of you seem to have your story together! There's a press conference tomorrow morning at dawn. I'll leave that in your capable hands, Sunbeam." Solaris looked rather taken aback, prompting her mother to give a little laugh. "I know, I know! You've probably got a fortnight's worth of mischief planned already. But wouldn't you rather spend it with this handsome young fox than entertaining journalists at every little stop along the way?"
+Solaris promptly scooped up her fox, cradling him protectively against her chest and giving her mother a particularly indignant look. Morningstar gave a deep, delighted coo before strutting down the hall, evidently quite pleased with herself.
 
-Morningstar's shoulders sank comfortably, and she stretched out both arms, wrapping one around her daughter and the other around Ket. She gave the pair an affectionate squeeze, evidently quite content to leave the affairs of Nightvale behind for the afternoon.
+----------------------------------------------------------------
 
-Morningstar: "So! Who's hungry? Myself I could eat a fox..." Ket did not quite have the time to read her eyes before Solaris pecked her.
+Triumph: "-so yeah, she was looking rocky. Thankfully souls are tougher than they look..." The devil was midway through her explanation as the chamber door opened, deep beneath Nightvale. She hovered beside an ornate magical mirror with a lit cigarette joining her inside of her blade. Nearby stood Nihal, barely holding up Beatrice, who had somehow managed to fall asleep standing upright.
+
+Within the mirror lay a sleeping Silvertail. She looked terribly thin, but for the first time since their ordeal had begun, she was whole.
+
+Triumph: "She's all there, master! Every little bit of her accounted for. Now, unless we're planning to spend the rest of our lives consulting your cousin only when you brush those teeth in the morning." She flicked a little ash from her blade. "We ought to discuss getting her a body." She stretched. "This mirrors a real weak one, but with a little essence we could wake her up and ask what she thinks..." The devil did not even look at ariadne, who grabbed the back of her masters neck like a pet who diden't want to go to the vet. "That's your sollution to everything! You just want to drain me dry!"
 
 ## Latest actual player reply
 
-Ket wasn't truly intimidated by the queen's words, though he could not deny that her presence alone made his fur stand on edge. Still, mostly to mess with Solaris, he gave into the whimsy. Shifting into a fox, he scampered behind his mistress with his tail between his legs, letting out his best submissive whimper.
+Ket only half heard the demon's words. He approached the mirror, laying a hand on its surface.
+
+"Silver..." he murmured.
+
+The sha'ir turned to look at his faithful familiar. He sighed, feeling guilty about what he was about to ask.
+
+"Ariadne, I've asked a lot from you this past week, so you can say no. But... I want to talk to her..."
 
 ## Pending
-- Await the next DM-sent post. The proposed soul-restoration chamber scene is not yet played.
+- Response to Ket's request; choice of eventual body remains unresolved. The DM's next scene direction is not yet played.
+- DM has suspended SillyTavern fusion for now.
+
